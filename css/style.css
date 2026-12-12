@@ -1,0 +1,177 @@
+:root {
+  --sun: #FFC928;
+  --orange: #FF7A1A;
+  --teal: #00766E;
+  --ink: #07363B;
+
+  --page: #FFFFFF;
+  --text: var(--ink);
+  --hero: var(--sun);
+  --hero-text: var(--ink);
+  --panel: #E3F5F2;
+  --button: var(--teal);
+  --button-text: #FFFFFF;
+  --focus: var(--ink);
+
+  /* Rounded system type on iPhone; the phone's own clean sans on Android. */
+  --font: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, Roboto, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #06282C;
+    --text: #F2FBF9;
+    --hero: #0B3B41;
+    --hero-text: var(--sun);
+    --panel: #10474D;
+    --button: var(--sun);
+    --button-text: var(--ink);
+    --focus: var(--sun);
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--page);
+  color: var(--text);
+  font: 500 1.25rem/1.45 var(--font);
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, p, ol { margin: 0; }
+
+button {
+  font: inherit;
+  font-weight: 800;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
+
+/* Opening screen */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: 2rem;
+  text-align: center;
+  background: var(--sun);
+  color: var(--ink);
+  transition: opacity .3s;
+}
+.splash.leaving { opacity: 0; pointer-events: none; }
+.splash-name { font-size: clamp(2.25rem, 11vw, 3.5rem); font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+.splash-tagline { font-size: 1.5rem; font-weight: 700; }
+
+/* Home */
+.hero {
+  padding: calc(1.75rem + env(safe-area-inset-top)) max(1.5rem, env(safe-area-inset-right)) 2rem max(1.5rem, env(safe-area-inset-left));
+  background: var(--hero);
+  color: var(--hero-text);
+}
+.hero-inner, .below { max-width: 36rem; margin-inline: auto; }
+.app-name {
+  font-size: clamp(3.25rem, 17vw, 6rem);
+  font-weight: 900;
+  line-height: .92;
+  letter-spacing: -.035em;
+  overflow-wrap: break-word;
+}
+.tagline { margin-top: .75rem; font-size: clamp(1.4rem, 6.4vw, 2rem); font-weight: 700; line-height: 1.2; }
+
+.watch { display: block; width: min(82vw, 21rem); height: auto; margin: 1.25rem auto 0; }
+.watch-case { fill: var(--hero-text); }
+.watch-rim { stroke: var(--hero-text); }
+.watch-hand {
+  transform-origin: 256px 286px;
+  animation: one-lap 1.6s cubic-bezier(.3, 0, .15, 1) 1.1s both;
+}
+@keyframes one-lap { from { transform: rotate(-315deg); } to { transform: rotate(45deg); } }
+
+.below {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.75rem max(1.5rem, env(safe-area-inset-right)) calc(2.5rem + env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left));
+}
+.lead { font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
+
+.install { padding: 1.5rem; border-radius: 1.5rem; background: var(--panel); }
+.install h2 { font-size: 1.6rem; font-weight: 900; line-height: 1.15; }
+.install p { margin-top: .75rem; }
+.install ol { margin-top: .75rem; padding-left: 1.6rem; }
+.install li + li { margin-top: .6rem; }
+.install li::marker { font-weight: 900; }
+
+.phone-choice { display: flex; gap: .75rem; margin-top: 1rem; }
+.phone-choice button {
+  flex: 1;
+  min-height: 3.5rem;
+  border: 3px solid var(--button);
+  border-radius: 1rem;
+  background: transparent;
+}
+.phone-choice button[aria-pressed="true"] { background: var(--button); color: var(--button-text); }
+
+.big-button {
+  width: 100%;
+  min-height: 4.5rem;
+  margin-top: 1rem;
+  border: 0;
+  border-radius: 1.25rem;
+  background: var(--button);
+  color: var(--button-text);
+  font-size: 1.4rem;
+}
+
+.offline { display: flex; align-items: center; gap: .75rem; font-weight: 700; }
+.offline::before {
+  content: "";
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid currentColor;
+  border-radius: 50%;
+}
+.offline[data-ready="true"]::before { background: #19B37D; }
+
+.update-bar {
+  position: sticky;
+  z-index: 5;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem calc(1rem + env(safe-area-inset-bottom));
+  background: var(--ink);
+  color: #FFFFFF;
+}
+.update-bar button { flex: none; min-height: 3.25rem; padding: 0 1.25rem; border: 0; border-radius: 1rem; background: var(--sun); color: var(--ink); }
+
+/* Phone turned sideways */
+@media (orientation: landscape) and (max-height: 520px) {
+  .hero-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1.5rem; max-width: 52rem; }
+  .watch { grid-column: 2; grid-row: 1 / span 2; width: min(34vw, 70vh); margin: 0; }
+  .app-name { align-self: end; font-size: clamp(2.5rem, 8vw, 4.5rem); }
+  .tagline { align-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .watch-hand { animation: none; transform: rotate(45deg); }
+  .splash { transition: none; }
+}
