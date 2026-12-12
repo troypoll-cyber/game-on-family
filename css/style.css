@@ -333,7 +333,7 @@ h1:focus { outline: none; }
 }
 .card.covered { background: var(--ink); color: #FFFFFF; }
 .cover-text { font-size: 1.75rem; font-weight: 800; line-height: 1.3; }
-.card-word { font-size: clamp(3rem, 15vw, 6rem); font-weight: 900; line-height: 1.05; letter-spacing: -.02em; overflow-wrap: break-word; }
+.card-word { font-size: clamp(3rem, 15vw, 6rem); font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
 .card-word.long { font-size: clamp(2.4rem, 11vw, 4.5rem); }
 .choice-intro, .choice-or { font-size: 1.4rem; font-weight: 800; }
 .choice { font-size: clamp(2rem, 9.6vw, 3.25rem); font-weight: 900; line-height: 1.15; }
@@ -656,7 +656,7 @@ label.second-button:focus-within { outline: 4px solid var(--focus); outline-offs
 .paper i { position: absolute; top: -2rem; width: .9rem; height: 1.4rem; border: 2px solid var(--ink); animation: fall 3s linear infinite; }
 @keyframes fall { to { transform: translateY(110vh) rotate(720deg); } }
 
-/* Forehead Guess, Hot Potato, Fishbowl and Werewolf */
+/* Forehead Guess, Hot Potato, Fishbowl, Werewolf and caller games */
 .on-turn { height: 100dvh; min-height: 0; }
 .on-turn .card { min-height: 0; overflow: hidden; }
 .fitted { flex: none; overflow-wrap: normal; }
@@ -665,6 +665,11 @@ label.second-button:focus-within { outline: 4px solid var(--focus); outline-offs
 .count-down { min-height: 1em; font-size: 8rem; font-weight: 900; line-height: 1; }
 .card.big-answer.got { background: #19B37D; }
 .card.big-answer.pass { background: var(--ink); color: #FFFFFF; }
+
+.caller.go { background: #19B37D; }
+.caller.stop { background: #B3261E; color: #FFFFFF; }
+.score-strip.many { flex-wrap: wrap; }
+.score-strip.many button { flex: 1 0 22%; }
 
 .potato-screen { --accent: var(--orange); }
 .potato { font-size: 9rem; line-height: 1; animation: wobble .6s ease-in-out infinite alternate; }

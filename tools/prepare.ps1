@@ -41,8 +41,8 @@ foreach ($game in $games) {
     foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin', 'play') { $problems += "$name uses an unknown tool: $tool" } }
     if ($game.scoreBy -and $game.scoreBy -notin 'players', 'teams') { $problems += "$name needs scoreBy to be players or teams." }
     if ($null -ne $game.timer -and $game.timer -isnot [int]) { $problems += "$name needs a timer in whole seconds." }
-    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf') { $problems += "$name uses an unknown play setting: $($game.play)" }
-    if ($game.play -in 'turns', 'tilt', 'potato' -and -not $game.deck) { $problems += "$name needs a deck for its play setting." }
+    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five') { $problems += "$name uses an unknown play setting: $($game.play)" }
+    if ($game.play -in 'turns', 'tilt', 'potato', 'five' -and -not $game.deck) { $problems += "$name needs a deck for its play setting." }
     if (('play' -in $game.tools) -ne [bool]($game.play -and $game.play -notin 'turns', 'tilt')) { $problems += "$name needs both the play tool and a play setting." }
     if ('deck' -in $game.tools -and -not $game.deck) { $problems += "$name has the deck tool but doesn't say which deck." }
     if ($game.deck -and -not (Test-Path (Join-Path $root "data/decks/$($game.deck).json"))) { $problems += "$name uses a missing deck: $($game.deck)" }

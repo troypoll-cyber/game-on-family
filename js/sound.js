@@ -1,4 +1,6 @@
 // Beeps made by the phone itself, so there are no sound files to download.
+import { randomItem } from './util.js';
+
 let audio = null;
 
 // Phones only allow sound after a tap, so call this from a button press.
@@ -40,6 +42,63 @@ export function buzz() {
   [0, 0.16, 0.32, 0.48].forEach((delay) => beep(165, delay, 0.15, 0.9));
   beep(110, 0.64, 0.8, 0.9);
   navigator.vibrate?.([700, 100, 700]);
+}
+
+// A made-up dance beat. Each number is a step up from the lowest note, and
+// null is a rest. Returns a function that stops the music at once.
+const TUNES = [
+  [0, null, 0, 12, null, 0, 10, null, 0, null, 3, null, 5, null, 7, 10],
+  [0, null, 7, null, 0, 12, null, 7, 5, null, 5, 12, null, 5, 3, null],
+  [0, 0, null, 12, 0, null, 10, 7, 8, 8, null, 12, 10, null, 7, 3],
+  [0, null, 4, null, 7, null, 9, null, 10, null, 9, null, 7, null, 4, null],
+];
+export function playBeat() {
+  if (!audio) return () => {};
+  const out = audio.createGain();
+  out.gain.value = 0.8;
+  out.connect(audio.destination);
+  const tune = randomItem(TUNES);
+  const lowest = randomItem([98, 110, 123.5]);
+  const step = 15 / (112 + Math.random() * 22);
+
+  const note = (type, from, to, start, length, volume) => {
+    const tone = audio.createOscillator();
+    const gain = audio.createGain();
+    tone.type = type;
+    tone.frequency.setValueAtTime(from, start);
+    tone.frequency.exponentialRampToValueAtTime(to, start + length);
+    gain.gain.setValueAtTime(volume, start);
+    gain.gain.exponentialRampToValueAtTime(0.001, start + length);
+    tone.connect(gain).connect(out);
+    tone.start(start);
+    tone.stop(start + length);
+  };
+
+  let at = audio.currentTime + 0.05;
+  let place = 0;
+  // Always stays a little ahead, so a busy phone doesn't skip a beat.
+  const fill = () => {
+    if (at < audio.currentTime) at = audio.currentTime + 0.05;
+    while (at < audio.currentTime + 0.5) {
+      if (place % 4 === 0) note('sine', 160, 45, at, 0.18, 0.9);
+      if (place % 8 === 4) note('square', 320, 120, at, 0.09, 0.18);
+      if (place % 4 === 2) note('square', 7000, 6000, at, 0.03, 0.07);
+      const up = tune[place % tune.length];
+      if (up !== null) {
+        const pitch = lowest * 2 ** (up / 12);
+        note('sawtooth', pitch, pitch, at, step * 1.6, 0.22);
+        if (place % 32 >= 16) note('triangle', pitch * 4, pitch * 4, at, step * 1.4, 0.25);
+      }
+      at += step;
+      place += 1;
+    }
+  };
+  fill();
+  const filling = setInterval(fill, 100);
+  return () => {
+    clearInterval(filling);
+    out.disconnect();
+  };
 }
 
 export const cheer = () => [523, 659, 784, 1047].forEach((pitch, i) => beep(pitch, i * 0.13, i === 3 ? 0.6 : 0.2, 0.6));

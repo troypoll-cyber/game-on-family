@@ -418,5 +418,475 @@
     "tools": ["play", "timer"],
     "play": "werewolf",
     "timer": 120
+  },
+  {
+    "id": "freeze-dance",
+    "name": "Freeze Dance",
+    "icon": "🕺",
+    "modes": ["family", "party"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Be the last dancer who never moves during a freeze.",
+    "setup": [
+      "Clear some space to dance and turn the phone's volume up.",
+      "Choose one person to be the judge, or watch each other."
+    ],
+    "steps": [
+      "Tap Play, then Start, and put the phone down. Dance when the beat starts.",
+      "The beat stops at a surprise moment. Freeze!",
+      "Anyone still moving is out and becomes a judge.",
+      "Dance again when the beat comes back.",
+      "The last dancer still in wins."
+    ],
+    "variations": [
+      "No one is out: anyone caught moving does 3 jumping jacks and keeps dancing.",
+      "Animal freeze: before each song, choose an animal. Freeze in that shape.",
+      "Pairs: dance with a partner and freeze holding hands."
+    ],
+    "tools": ["play"],
+    "play": "freeze"
+  },
+  {
+    "id": "sardines",
+    "name": "Sardines",
+    "icon": "🥫",
+    "modes": ["family", "party"],
+    "age": 4,
+    "players": { "min": 4, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Don't be the last one to find the hiding spot.",
+    "setup": [
+      "Agree on where hiding is allowed, and which spots are off limits.",
+      "Use Who first to choose the first hider. This is hide and seek backwards: one person hides and everyone else looks."
+    ],
+    "steps": [
+      "Everyone but the hider closes their eyes and counts to 50 together.",
+      "The hider finds a spot with room for more people.",
+      "Everyone splits up and searches alone.",
+      "Found the hider? Wait until no one is looking, then quietly squeeze in beside them.",
+      "The spot gets fuller and fuller. Try not to giggle!",
+      "The last person to find everyone loses the round. The first person to find the hider hides next."
+    ],
+    "variations": [
+      "In the dark: turn the lights low and carry one small flashlight each.",
+      "Little ones: search in pairs so no one is alone.",
+      "Beat the clock: the hider wins if anyone is still searching after 5 minutes."
+    ],
+    "tools": ["first", "timer"],
+    "timer": 300
+  },
+  {
+    "id": "two-truths",
+    "name": "Two Truths and a Lie",
+    "icon": "🤥",
+    "modes": ["family", "dinner", "road-trip", "party"],
+    "age": 8,
+    "players": { "min": 3, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "Fool the most people, and catch the most lies.",
+    "setup": [
+      "Give everyone a minute to think of two true things about themselves and one that's made up."
+    ],
+    "steps": [
+      "The first player says all three, in any order, with a straight face.",
+      "Everyone else can ask one question each.",
+      "Count to three and hold up 1, 2 or 3 fingers for the one you think is the lie.",
+      "The player tells the truth.",
+      "Score 1 point for spotting the lie. The player scores 1 point for each person they fooled.",
+      "When everyone has had a turn, the high score wins. Ask to hear the stories behind the true ones!"
+    ],
+    "variations": [
+      "One and one: younger players tell one truth and one lie.",
+      "Theme round: make everyone's three about school, vacations or food.",
+      "About us: tell two truths and a lie about someone else in the family."
+    ],
+    "tools": ["score", "first"],
+    "scoreBy": "players"
+  },
+  {
+    "id": "picture-telephone",
+    "name": "Picture Telephone",
+    "icon": "📞",
+    "modes": ["family", "party"],
+    "age": 8,
+    "players": { "min": 4, "max": 12 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home"],
+    "supplies": ["paper"],
+    "win": "No winner. The fun is seeing how mixed up it gets.",
+    "setup": [
+      "Give everyone a pencil and a small stack of paper, with one sheet for each player.",
+      "Sit in a circle."
+    ],
+    "steps": [
+      "Everyone writes a short, silly phrase on their top sheet, such as \"a bear driving a bus.\"",
+      "Pass your whole stack to the left.",
+      "Read the phrase you got, move that sheet to the back, and draw it. No letters or numbers.",
+      "Pass left again. Now look at the drawing, move it to the back, and write what you think it shows.",
+      "Keep going, drawing then writing, until your own stack comes back to you.",
+      "Take turns showing each stack in order, from the first phrase to the last."
+    ],
+    "variations": [
+      "Speedy: allow only 60 seconds for each drawing.",
+      "Young artists: whisper the phrase to anyone who can't read it yet.",
+      "Eyes closed: make one round of drawings without looking."
+    ],
+    "tools": ["timer"],
+    "timer": 60
+  },
+  {
+    "id": "five-second-categories",
+    "name": "5-Second Categories",
+    "icon": "⚡",
+    "modes": ["family", "road-trip", "party"],
+    "age": 8,
+    "players": { "min": 2, "max": 10 },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "Name 3 things in 5 seconds more often than anyone else.",
+    "setup": [
+      "Tap Play and choose who's playing.",
+      "In the car, a passenger reads for everyone. The driver can answer but never holds the phone."
+    ],
+    "steps": [
+      "Hand the phone to the person next to you. They're your reader.",
+      "The reader reads the category out loud, then taps Go.",
+      "Name 3 things that fit before 5 seconds run out.",
+      "Got all 3? You score 1 point. If the group says an answer doesn't fit, it doesn't count.",
+      "Pass the turn to the next player.",
+      "Play until everyone has had 5 turns. The high score wins."
+    ],
+    "variations": [
+      "Steal it: if you miss, the next player can try the same category with new answers.",
+      "Young players: name 2 things instead of 3.",
+      "No repeats: an answer anyone has already used tonight doesn't count."
+    ],
+    "tools": ["play"],
+    "deck": "five-second",
+    "play": "five"
+  },
+  {
+    "id": "sketch-it",
+    "name": "Sketch It",
+    "icon": "✏️",
+    "modes": ["family", "party"],
+    "age": 8,
+    "players": { "min": 4, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["home"],
+    "supplies": ["paper"],
+    "win": "Your team guesses the most drawings.",
+    "setup": [
+      "Split into two teams. Put paper and a pencil where everyone can see.",
+      "Tap Play and pick a level: easy, medium or tricky."
+    ],
+    "steps": [
+      "One player takes the phone and peeks at the word.",
+      "Start the 60-second turn and draw. No talking, letters, numbers or pointing.",
+      "Teammates call out guesses the whole time.",
+      "Right guess? Tap Got it for 1 point and draw the next word. Stuck? Tap Skip.",
+      "When time is up, check the words and pass the phone to the other team.",
+      "After everyone has drawn, the team with the most points wins."
+    ],
+    "variations": [
+      "Wrong hand: draw with the hand you don't write with.",
+      "Both teams guess: the first team to get it scores.",
+      "One line: never lift your pencil off the paper."
+    ],
+    "tools": ["deck", "score", "teams"],
+    "deck": "sketch-it",
+    "play": "turns",
+    "timer": 60,
+    "scoreBy": "teams"
+  },
+  {
+    "id": "simon-says",
+    "name": "Simon Says",
+    "icon": "🫡",
+    "modes": ["family", "party"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Be the last one who only does what Simon says.",
+    "setup": [
+      "Stand where everyone has room to move.",
+      "Choose a person to be Simon, or tap Play and let the phone call so everyone can play."
+    ],
+    "steps": [
+      "Simon gives a command. If it starts with \"Simon says,\" do it right away.",
+      "If it doesn't start with \"Simon says,\" don't move at all!",
+      "You're out if you do a trick command, or miss a real one.",
+      "The commands come faster and faster.",
+      "The last one still in wins and gets to be Simon next."
+    ],
+    "variations": [
+      "No one is out: keep count of your own slips, and the fewest wins.",
+      "Opposite Simon: only do it when Simon doesn't say \"Simon says.\"",
+      "Tricky Simon: Simon does one move while saying another."
+    ],
+    "tools": ["play"],
+    "play": "simon"
+  },
+  {
+    "id": "red-light-green-light",
+    "name": "Red Light, Green Light",
+    "icon": "🚦",
+    "modes": ["family"],
+    "age": 4,
+    "players": { "min": 3, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["outside"],
+    "supplies": [],
+    "win": "Be first to reach the finish line.",
+    "setup": [
+      "Mark a start line and a finish line, about 20 big steps apart. Stay well away from roads.",
+      "Choose a caller to stand at the finish, or tap Play and let the phone call the lights there."
+    ],
+    "steps": [
+      "Everyone lines up at the start.",
+      "\"Green light\" means move toward the finish.",
+      "\"Red light\" means stop right where you are.",
+      "Still moving after a red light? Go back to the start.",
+      "The first one across the finish line wins and can be the next caller."
+    ],
+    "variations": [
+      "Yellow light: a person calling can add it. It means move in slow motion.",
+      "Animal lights: hop, crawl or waddle on every green light.",
+      "Backwards: walk backwards the whole way."
+    ],
+    "tools": ["play"],
+    "play": "lights"
+  },
+  {
+    "id": "spoons",
+    "name": "Spoons",
+    "icon": "🥄",
+    "modes": ["cards", "family", "party"],
+    "age": 8,
+    "players": { "min": 3, "max": 10 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home"],
+    "supplies": ["cards"],
+    "win": "Grab a spoon, and don't be the one left without.",
+    "setup": [
+      "Put spoons in the middle of the table, one fewer than the number of players.",
+      "Shuffle and deal 4 cards to each player. The dealer keeps the rest in a pile.",
+      "With more than 8 players, shuffle two decks together."
+    ],
+    "steps": [
+      "You want four of a kind, such as four 7s. Never hold more than 4 cards for long.",
+      "The dealer picks up a card, keeps it or swaps it, and passes one card face down to the left.",
+      "Each player picks up the card, then passes one on. Everyone plays at the same time, fast!",
+      "The last player puts their extra card in a discard pile. If the dealer's pile runs out, shuffle the discards.",
+      "Got four of a kind? Grab a spoon. As soon as one spoon is gone, anyone can grab one.",
+      "Whoever misses out gets a letter of the word SPOON. Spell it all and you're out.",
+      "Deal again. The last player left wins."
+    ],
+    "variations": [
+      "Quiet grab: take your spoon as sneakily as you can and keep passing cards.",
+      "Far spoons: put them across the room so you have to run.",
+      "Quick game: you're out the first time you miss a spoon."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "slapjack",
+    "name": "Slapjack",
+    "icon": "🖐️",
+    "modes": ["cards", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": 6 },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "out"],
+    "supplies": ["cards"],
+    "win": "Win all the cards by slapping the jacks.",
+    "setup": [
+      "Deal the whole deck face down. It's fine if some players get one more.",
+      "Keep your cards in a pile in front of you. No looking!"
+    ],
+    "steps": [
+      "Take turns flipping your top card onto a pile in the middle. Flip it away from you, so you don't see it first.",
+      "When a jack lands, slap it! The first hand down wins the whole pile.",
+      "Add the cards to the bottom of your pile. The next player starts a new middle pile.",
+      "Slapped something that isn't a jack? Give one card to whoever flipped it.",
+      "Out of cards? You can still slap the next jack to get back in. Miss it and you're out.",
+      "The player who wins all the cards wins the game."
+    ],
+    "variations": [
+      "Short game: set a 5-minute timer, and the most cards wins.",
+      "Double trouble: you can also slap two of the same number in a row.",
+      "Gentle version: touch the pile with one finger and say \"Jack!\""
+    ],
+    "tools": ["timer", "first"],
+    "timer": 300
+  },
+  {
+    "id": "crazy-eights",
+    "name": "Crazy Eights",
+    "icon": "🎱",
+    "modes": ["cards", "family"],
+    "age": 8,
+    "players": { "min": 2, "max": 6 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "out"],
+    "supplies": ["cards"],
+    "win": "Be first to get rid of all your cards.",
+    "setup": [
+      "Deal 7 cards each for 2 players, or 5 each for 3 or more.",
+      "Put the rest face down as the draw pile. Turn the top card over beside it. If it's an 8, bury it and turn another."
+    ],
+    "steps": [
+      "On your turn, play one card that matches the top card by suit or by number.",
+      "An 8 is wild. Play it any time, then name the suit the next player has to match.",
+      "Can't play? Draw until you can, up to 3 cards. Still stuck? Your turn is over.",
+      "If the draw pile runs out, shuffle the played cards, leaving the top one.",
+      "Say \"Last card!\" when you have one left.",
+      "The first player with no cards wins the round."
+    ],
+    "variations": [
+      "Keep score: the winner gets 50 points for each 8 left in other hands, 10 for each face card, and the number on the rest. First to 100 wins.",
+      "Action cards: a queen skips the next player, and a 2 makes them draw two.",
+      "Little ones: lay your cards face up and help each other."
+    ],
+    "tools": ["score", "first"],
+    "scoreBy": "players"
+  },
+  {
+    "id": "speed",
+    "name": "Speed",
+    "icon": "💨",
+    "modes": ["cards"],
+    "age": 8,
+    "players": { "min": 2, "max": 2 },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "out"],
+    "supplies": ["cards"],
+    "win": "Be first to play all your cards. There are no turns!",
+    "setup": [
+      "Sit across from each other. Deal 20 cards to each player, face down.",
+      "Pick up your top 5 as your hand. The other 15 are your draw pile.",
+      "Lay the last 12 in a row between you: a stack of 5, two single cards, then another stack of 5. All face down."
+    ],
+    "steps": [
+      "Together, flip the two single cards in the middle. Go!",
+      "Both play at once. Put a card on either middle pile if it's one higher or one lower. On a 7, play a 6 or an 8.",
+      "Kings and aces connect, so an ace goes on a king or a 2.",
+      "Keep your hand at 5 cards by drawing from your own pile.",
+      "Both stuck? Together, flip a new card from each side stack onto the middle piles.",
+      "Side stacks empty? Shuffle each middle pile, turn it face down as a new side stack, and keep going.",
+      "The first player with an empty hand and an empty draw pile shouts \"Speed!\" and wins."
+    ],
+    "variations": [
+      "Doubles: you can also play a card that matches the number.",
+      "Best of 5: the first to win 3 rounds is the champion.",
+      "Slow speed: take turns while you're learning."
+    ],
+    "tools": ["score"],
+    "scoreBy": "players"
+  },
+  {
+    "id": "garbage",
+    "name": "Garbage",
+    "icon": "🗑️",
+    "modes": ["cards", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": 4 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "out"],
+    "supplies": ["cards"],
+    "win": "Be first to fill your spots from ace to 10.",
+    "setup": [
+      "Deal 10 cards to each player. With 3 or 4 players, shuffle two decks together.",
+      "Without looking, lay yours face down in two rows of 5. The top row is spots 1 to 5, and the bottom row is 6 to 10.",
+      "Put the rest in a draw pile, and turn one card over to start the discards."
+    ],
+    "steps": [
+      "Draw a card, or take the top discard.",
+      "An ace to a 10 goes in its own spot, face up. An ace is spot 1.",
+      "Pick up the face-down card that was there. If it fits an empty spot, place it and keep going.",
+      "Jacks are wild and can go in any spot. If you find the real card later, swap it in and move the jack.",
+      "Queens and kings are garbage. So is any card whose spot is already filled. Discard it, and your turn is over.",
+      "The first player to fill all 10 spots wins the round."
+    ],
+    "variations": [
+      "Full game: each time you win, you get one fewer spot in the next round. The first to win with just 1 spot wins it all.",
+      "Number helpers: put numbered slips above the spots for little ones.",
+      "Wild kings: let kings be wild too for a faster game."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "war",
+    "name": "War",
+    "icon": "🃏",
+    "modes": ["cards", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": 4 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "out"],
+    "supplies": ["cards"],
+    "win": "Win all the cards, or have the most when time runs out.",
+    "setup": [
+      "Deal the whole deck face down, with the same number for everyone. Set any extras aside.",
+      "Keep your cards in a face-down pile. Aces are high, and 2s are low."
+    ],
+    "steps": [
+      "Count to three. Everyone flips their top card at once.",
+      "The highest card wins them all. Put them at the bottom of your pile.",
+      "A tie for highest? It's war! The tied players each put 3 cards face down and 1 face up.",
+      "The highest new card wins everything on the table. Tied again? Do it again.",
+      "Not enough cards for a war? Use your last card as the face-up one.",
+      "Play until one person has all the cards, or the timer ends."
+    ],
+    "variations": [
+      "Peace: the lowest card wins instead.",
+      "Math war: flip two cards each and add them up. Face cards are worth 10, and aces are 11.",
+      "Quick war: put only 1 card face down instead of 3."
+    ],
+    "tools": ["timer"],
+    "timer": 900
+  },
+  {
+    "id": "rummy",
+    "name": "Rummy",
+    "icon": "🧩",
+    "modes": ["cards"],
+    "age": 8,
+    "players": { "min": 2, "max": 6 },
+    "minutes": { "min": 30, "max": 60 },
+    "places": ["home", "out"],
+    "supplies": ["cards"],
+    "win": "Be first to 100 points by matching up all your cards.",
+    "setup": [
+      "Deal 10 cards each for 2 players, 7 each for 3 or 4, and 6 each for 5 or 6.",
+      "Put the rest face down as the draw pile, and turn the top card over to start the discards."
+    ],
+    "steps": [
+      "You're collecting sets and runs. A set is 3 or 4 of the same number. A run is 3 or more in a row of the same suit, such as the 4, 5 and 6 of hearts.",
+      "Start each turn by drawing the top card from either pile.",
+      "Then you can lay sets and runs face up on the table. Aces are low.",
+      "You can also add cards to sets and runs already on the table, even someone else's.",
+      "End your turn by discarding one card.",
+      "Draw pile empty? Turn the discards over to make a new one, leaving the top card.",
+      "The first player with no cards left wins the round, and scores the cards left in everyone else's hands. Face cards are 10, aces are 1, and the rest are worth their number.",
+      "Deal again. The first player to 100 points wins."
+    ],
+    "variations": [
+      "Short game: play to 50 points, or just one round.",
+      "All at once: wait to lay anything down until you can go out in one turn. It scores double.",
+      "Wild 2s: let 2s stand in for any card."
+    ],
+    "tools": ["score", "first"],
+    "scoreBy": "players"
   }
 ]

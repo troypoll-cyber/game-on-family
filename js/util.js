@@ -55,4 +55,15 @@ export function fitText(word) {
   } while (size > 22 && (word.scrollWidth > word.clientWidth || word.offsetHeight > tallest));
 }
 
+// Shrinks a card's big words just enough that a long one isn't split in two.
+export function keepWhole(card) {
+  const word = card.querySelector('.card-word');
+  if (!word) return;
+  let size = parseFloat(getComputedStyle(word).fontSize);
+  while (size > 22 && word.scrollWidth > word.clientWidth) {
+    size *= 0.95;
+    word.style.fontSize = `${size}px`;
+  }
+}
+
 export const backButton = '<button type="button" class="back" data-back>Back</button>';

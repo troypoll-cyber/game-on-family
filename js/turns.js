@@ -7,7 +7,7 @@ import { addPoints, getBoard, makeTeams, newBoard, setTurn, zeroScores } from '.
 import { good, pass, tick, unlockSound } from './sound.js';
 import { watchTilt } from './tilt.js';
 import { clockText, resetTimer, setTimer, startTimer, timeLeft, watchTimer } from './timer.js';
-import { backButton, esc, fitText, store } from './util.js';
+import { backButton, esc, fitText, keepWhole, store } from './util.js';
 
 export function renderTurns(root, { game, deck, color }) {
   const cards = openDeck(game.deck, deck);
@@ -105,6 +105,7 @@ export function renderTurns(root, { game, deck, color }) {
   function fit() {
     const word = box.querySelector('#word');
     if (word) fitText(word);
+    else keepWhole(box);
   }
 
   function drawDone() {

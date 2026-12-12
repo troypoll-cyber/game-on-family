@@ -1,0 +1,28 @@
+{
+  "name": "5-Second Categories prompts",
+  "type": "word",
+  "secret": true,
+  "cover": "",
+  "cards": [
+    "farm animals", "animals with stripes", "animals with tails", "animals that swim", "animals that can fly",
+    "animals smaller than a shoe", "animals bigger than a car", "pets", "bugs", "dinosaurs",
+    "animal sounds", "birds", "red foods", "green foods", "yellow foods",
+    "crunchy foods", "foods you eat with a spoon", "foods you eat with your hands", "soups", "cheeses",
+    "pizza toppings", "cereals", "desserts", "things you put on a burger", "things you put on toast",
+    "drinks", "vegetables", "fruits", "things in a kitchen drawer", "things in a bathroom",
+    "things in a garage", "things under a bed", "things with buttons", "things with a zipper", "things with wings",
+    "things with wheels", "things with teeth", "things with a screen", "things that are soft", "things that are sharp",
+    "things that are sticky", "things that melt", "things that bounce", "things that float", "things that spin",
+    "things that glow", "things that smell good", "things that are loud", "things that are heavy", "things that come in pairs",
+    "things you can climb", "things you can fold", "things you can open", "things you can throw", "things you can break",
+    "things you do before bed", "things you do in the morning", "things you do at school", "things you do in the snow", "things you do at the beach",
+    "things you lose all the time", "things you plug in", "things you turn off", "things you read", "things you wear in winter",
+    "things you wear in summer", "things you take camping", "things you see at the zoo", "things you see at a parade", "things you see in the sky",
+    "things you find in the ocean", "things you find in a desk", "things you find in a purse", "things at a playground", "things at a wedding",
+    "things a baby does", "things a dog does", "ways to travel", "ways to say hello", "ways to say goodbye",
+    "sports with a ball", "sports without a ball", "games you play outside", "dance moves", "instruments",
+    "songs for little kids", "movies with animals in them", "cartoon characters", "superheroes", "villains",
+    "jobs that need a uniform", "jobs that need a hat", "kinds of shoes", "kinds of trees", "kinds of flowers",
+    "states that start with M", "countries", "words that rhyme with cat", "words that rhyme with tree", "excuses for not cleaning your room"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Sketch It words",
+  "type": "word",
+  "secret": true,
+  "cover": "Pass the phone to whoever is drawing. No peeking!",
+  "groups": [
+    {
+      "name": "Easy",
+      "cards": [
+        "Sun", "Moon", "Star", "Cloud", "Rainbow", "Tree", "Flower", "Apple", "Banana", "Carrot",
+        "Pizza", "Ice cream", "Cupcake", "Egg", "Cheese", "House", "Door", "Window", "Bed", "Chair",
+        "Table", "Lamp", "Cup", "Spoon", "Fork", "Car", "Bus", "Train", "Boat", "Airplane",
+        "Bicycle", "Truck", "Rocket", "Ball", "Balloon", "Kite", "Teddy bear", "Drum", "Book", "Pencil",
+        "Scissors", "Key", "Clock", "Hat", "Shoe", "Sock", "Shirt", "Glasses", "Umbrella", "Mitten",
+        "Cat", "Dog", "Fish", "Bird", "Snake", "Spider", "Butterfly", "Snail", "Turtle", "Rabbit",
+        "Pig", "Duck", "Mouse", "Whale", "Bee", "Hand", "Foot", "Nose", "Smile", "Ear",
+        "Snowman", "Robot", "Ghost", "Crown", "Heart", "Ladder", "Bridge", "Fence", "Candle", "Mushroom"
+      ]
+    },
+    {
+      "name": "Medium",
+      "cards": [
+        "Campfire", "Tent", "Treasure chest", "Pirate ship", "Castle", "Dragon", "Mermaid", "Unicorn", "Dinosaur", "Scarecrow",
+        "Windmill", "Lighthouse", "Igloo", "Waterfall", "Volcano", "Desert island", "Beach towel", "Sandcastle", "Swimming pool", "Diving board",
+        "Roller coaster", "Ferris wheel", "Merry-go-round", "Trampoline", "Seesaw", "Skateboard", "Roller skates", "Sled", "Fishing pole", "Bowling pin",
+        "Basketball hoop", "Trophy", "Hot air balloon", "Helicopter", "Submarine", "Tractor", "Fire truck", "Traffic light", "Garbage truck", "Wheelbarrow",
+        "Toothbrush", "Bathtub", "Toilet", "Washing machine", "Ceiling fan", "Fireplace", "Bunk bed", "Alarm clock", "Light switch", "Garden hose",
+        "Birthday cake", "Popcorn", "Hot dog", "Spaghetti", "Watermelon", "Pineapple", "Lollipop", "Lemonade stand", "Picnic", "Toaster",
+        "Octopus", "Giraffe", "Porcupine", "Kangaroo", "Jellyfish", "Peacock", "Beehive", "Bird nest", "Spider web", "Dog house"
+      ]
+    },
+    {
+      "name": "Tricky",
+      "cards": [
+        "Gravity", "Echo", "Shadow", "Dream", "Sunburn", "Hiccups", "Brain freeze", "Stage fright", "Growing up", "Bad hair day",
+        "Traffic jam", "Rush hour", "Lost luggage", "Flat tire", "Speed bump", "Dead end", "Shortcut", "Road trip", "Jet lag", "Time machine",
+        "Family tree", "Surprise party", "Leftovers", "Midnight snack", "Food fight", "Secret recipe", "Burnt toast", "Spilled milk", "Power outage", "Leaky roof",
+        "Haunted house", "Outer space", "North Pole", "Underground", "Upside down", "Inside out", "Tug of war", "Photo finish", "Home run", "Finish line",
+        "Password", "Wake-up call", "Group photo", "Sleepwalking", "Deep breath", "Cold shoulder", "Butterflies in your stomach", "Raining cats and dogs", "Piece of cake", "Couch potato"
+      ]
+    }
+  ]
+}

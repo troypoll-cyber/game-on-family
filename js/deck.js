@@ -3,7 +3,7 @@ import { keepAwake } from './awake.js';
 import { cardHtml, levelChips, openDeck } from './cards.js';
 import { findGame, findMode, loadDeck } from './data.js';
 import { renderTurns } from './turns.js';
-import { backButton, esc } from './util.js';
+import { backButton, esc, keepWhole } from './util.js';
 
 export async function renderDeck(root, { id, isCurrent }) {
   const game = findGame(id);
@@ -50,6 +50,7 @@ export async function renderDeck(root, { id, isCurrent }) {
       return;
     }
     cardBox.innerHTML = cardHtml(deck, shown[place]);
+    keepWhole(cardBox);
     actions.innerHTML = `
       ${deck.secret
         ? '<button type="button" class="second-button" data-do="hide">Hide it</button>'

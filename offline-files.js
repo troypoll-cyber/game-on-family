@@ -1,18 +1,21 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '5981b88cbf81';
+self.OFFLINE_VERSION = '384b81fbbaae';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
   'css/style.css',
   'data/bingo.json',
   'data/decks/charades.json',
+  'data/decks/five-second.json',
   'data/decks/forehead-guess.json',
   'data/decks/hot-potato.json',
+  'data/decks/sketch-it.json',
   'data/decks/would-you-rather.json',
   'data/fancy-cars.json',
   'data/games.json',
   'data/modes.json',
   'data/plates.json',
+  'data/simon-says.json',
   'data/werewolf.json',
   'img/apple-touch-icon.png',
   'img/icon-192.png',
@@ -39,8 +42,10 @@ self.OFFLINE_FILES = [
   'js/photo.js',
   'js/play/alphabet.js',
   'js/play/bingo.js',
+  'js/play/caller.js',
   'js/play/fancy.js',
   'js/play/fishbowl.js',
+  'js/play/five.js',
   'js/play/index.js',
   'js/play/plates.js',
   'js/play/potato.js',
