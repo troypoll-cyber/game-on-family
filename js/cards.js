@@ -33,7 +33,17 @@ export const levelChips = (deck) => (deck.groups.length < 2 ? '' : `
     ${deck.groups.map((group, i) => `<button type="button" class="chip" data-group="${i}">${esc(group.name)}</button>`).join('')}
   </div>`);
 
+// A "forbidden" card is one line: the word, a colon, then what you can't say.
+export const cardName = (deck, card) => (deck.type === 'forbidden' ? card.split(':')[0] : card);
+
 export function cardHtml(deck, card) {
+  if (deck.type === 'question') return `<p class="choice">${esc(card)}</p>`;
+  if (deck.type === 'forbidden') {
+    const [word, not] = card.split(':');
+    return `
+      <p class="card-word">${esc(word)}</p>
+      <div class="not-words"><p>Don't say</p>${not.split(',').map((one) => `<p>${esc(one.trim())}</p>`).join('')}</div>`;
+  }
   if (deck.type === 'choice') {
     return `
       <p class="choice-intro">Would you rather</p>

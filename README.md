@@ -31,7 +31,8 @@ another one (with a comma between them), and change the words.
 | `deck` | Only with the `deck` tool: a file name in `data/decks`, without `.json` |
 | `timer` | Optional: seconds to set the timer to, such as `60` |
 | `scoreBy` | Optional: `teams` or `players` |
-| `play` | Optional: `turns` shows the cards in timed team turns with scores, and `tilt` is the same with the phone on a forehead. Some games have a special screen: `plates`, `alphabet`, `fancy`, `bingo`, `fishbowl`, `potato`, `werewolf`, `freeze`, `simon`, `lights`, `five` |
+| `play` | Optional: `turns` shows the cards in timed team turns with scores, and `tilt` is the same with the phone on a forehead. Some games have a special screen: `plates`, `alphabet`, `fancy`, `bingo`, `fishbowl`, `potato`, `werewolf`, `freeze`, `simon`, `lights`, `five`, `guess`, `hangman`, `questions` |
+| `picture` | Optional: a drawing in `img`, with `pictureWords` to describe it for anyone who can't see it |
 
 Bingo squares are in `data/bingo.json`, and the fancy car brands and points are in
 `data/fancy-cars.json`. The Werewolf roles and story are in `data/werewolf.json`,
@@ -81,6 +82,6 @@ they are.
 - [x] 5a. Car games: Plate Hunt, Alphabet Hunt, Fancy Cars, Road Trip Bingo
 - [x] 5b. Forehead Guess, Fishbowl, Werewolf, Hot Potato
 - [x] 6a. Card games and the rest of the family games
-- [ ] 6b. The rest of the road trip, dinner table and party games
+- [x] 6b. The rest of the road trip, dinner table and party games
 - [ ] 6c. Date night games and the joke decks
 - [ ] 7. Airplane mode test on real phones

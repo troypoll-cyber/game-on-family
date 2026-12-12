@@ -41,9 +41,10 @@ foreach ($game in $games) {
     foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin', 'play') { $problems += "$name uses an unknown tool: $tool" } }
     if ($game.scoreBy -and $game.scoreBy -notin 'players', 'teams') { $problems += "$name needs scoreBy to be players or teams." }
     if ($null -ne $game.timer -and $game.timer -isnot [int]) { $problems += "$name needs a timer in whole seconds." }
-    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five') { $problems += "$name uses an unknown play setting: $($game.play)" }
-    if ($game.play -in 'turns', 'tilt', 'potato', 'five' -and -not $game.deck) { $problems += "$name needs a deck for its play setting." }
+    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five', 'guess', 'hangman', 'questions') { $problems += "$name uses an unknown play setting: $($game.play)" }
+    if ($game.play -in 'turns', 'tilt', 'potato', 'five', 'questions' -and -not $game.deck) { $problems += "$name needs a deck for its play setting." }
     if (('play' -in $game.tools) -ne [bool]($game.play -and $game.play -notin 'turns', 'tilt')) { $problems += "$name needs both the play tool and a play setting." }
+    if ($game.picture -and (-not $game.pictureWords -or -not (Test-Path (Join-Path $root "img/$($game.picture)")))) { $problems += "$name needs its picture in img, and pictureWords to describe it." }
     if ('deck' -in $game.tools -and -not $game.deck) { $problems += "$name has the deck tool but doesn't say which deck." }
     if ($game.deck -and -not (Test-Path (Join-Path $root "data/decks/$($game.deck).json"))) { $problems += "$name uses a missing deck: $($game.deck)" }
 }
@@ -53,7 +54,8 @@ foreach ($file in Get-ChildItem (Join-Path $root 'data/decks') -Filter *.json) {
     $groups = if ($deck.groups) { $deck.groups } else { @([pscustomobject]@{ name = 'All'; cards = $deck.cards }) }
     foreach ($group in $groups) {
         if (@($group.cards).Count -eq 0) { $problems += "Deck $($file.Name) has no cards in '$($group.name)'." }
-        $same = $group.cards | ForEach-Object { if ($deck.type -eq 'choice') { "$($_.a) / $($_.b)" } else { $_ } } | Group-Object | Where-Object Count -gt 1
+        $same = $group.cards | ForEach-Object { if ($deck.type -eq 'choice') { "$($_.a) / $($_.b)" } elseif ($deck.type -eq 'forbidden') { $_.Split(':')[0] } else { $_ } } | Group-Object | Where-Object Count -gt 1
+        if ($deck.type -eq 'forbidden') { foreach ($card in $group.cards) { if ($card -notmatch '^[^:]+:([^,:]+,){3}[^,:]+$') { $problems += "Deck $($file.Name) needs a word, a colon and 4 words with commas: $card" } } }
         foreach ($repeat in $same) { $problems += "Deck $($file.Name) repeats: $($repeat.Name)" }
     }
 }

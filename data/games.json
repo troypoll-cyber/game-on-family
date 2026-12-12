@@ -888,5 +888,504 @@
     ],
     "tools": ["score", "first"],
     "scoreBy": "players"
+  },
+  {
+    "id": "i-spy",
+    "name": "I Spy",
+    "icon": "🔍",
+    "modes": ["road-trip", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["car", "home", "outside", "out"],
+    "supplies": [],
+    "win": "Guess what the spotter sees.",
+    "setup": [
+      "Choose the first spotter. The youngest is a good pick.",
+      "In a moving car, choose things inside the car or far ahead, so they don't zoom past."
+    ],
+    "steps": [
+      "The spotter silently chooses something everyone can see.",
+      "They say, \"I spy with my little eye, something...\" and give one clue, such as its color.",
+      "Take turns guessing. The spotter answers only yes or no.",
+      "Stuck after a round of guesses? The spotter adds another clue.",
+      "Whoever guesses it is the next spotter."
+    ],
+    "variations": [
+      "Letters: give the first letter instead of the color.",
+      "Shapes and sizes: use clues like \"something round\" or \"something bigger than me.\"",
+      "I hear: close your eyes and choose a sound instead. Not for the driver!"
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "fortunately-unfortunately",
+    "name": "Fortunately, Unfortunately",
+    "icon": "🎢",
+    "modes": ["road-trip", "family", "dinner"],
+    "age": 8,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["car", "home", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. Make the wildest story you can together.",
+    "setup": [
+      "Choose a hero for the story. It can be someone in the family, a pet or anyone you like."
+    ],
+    "steps": [
+      "The first player starts with one sentence, such as \"Grandpa woke up and went for a walk.\"",
+      "The next player adds something bad that starts with \"Unfortunately.\" \"Unfortunately, there was a bear at the door.\"",
+      "The next player turns it around with \"Fortunately.\" \"Fortunately, the bear only wanted pancakes.\"",
+      "Keep switching between good and bad as you go around.",
+      "When the story gets too silly to go on, the next player gives it an ending."
+    ],
+    "variations": [
+      "Quick thinking: count to five, and anyone who can't answer starts the next story.",
+      "Rhyme time: each new sentence has to rhyme with the last one.",
+      "True start: begin with something that really happened today."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "cows-on-my-side",
+    "name": "Cows on My Side",
+    "icon": "🐄",
+    "modes": ["road-trip"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["car"],
+    "supplies": [],
+    "win": "Have the most cows when you arrive.",
+    "setup": [
+      "Split into two teams: the left side of the car and the right side.",
+      "Give the phone to a passenger and tap Scores."
+    ],
+    "steps": [
+      "Watch out your own side of the car.",
+      "See cows? Be first to shout \"Cows on my side!\" and count them fast before they're gone.",
+      "Your team gets 1 point for each cow you counted.",
+      "Pass a cemetery? The other team can shout \"Your cows are gone!\" Your score goes back to zero if it was on your side.",
+      "Only what you can really see counts. The driver settles arguments.",
+      "The team with the most cows at the end of the drive wins."
+    ],
+    "variations": [
+      "Bonus animals: horses are worth 2, and a lone white cow is worth 5.",
+      "City cows: no farms? Count dogs or yellow cars instead.",
+      "Safe barn: pass a red barn on your side, and your next cemetery doesn't count."
+    ],
+    "tools": ["score"],
+    "scoreBy": "teams"
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "icon": "👻",
+    "modes": ["road-trip", "dinner"],
+    "age": 12,
+    "players": { "min": 2, "max": 8 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["car", "home", "outside", "out"],
+    "supplies": [],
+    "win": "Be the last one who hasn't spelled GHOST.",
+    "setup": [
+      "Choose who goes first.",
+      "Tap Scores to keep track. Each point is one letter of GHOST, so 5 points means you're out."
+    ],
+    "steps": [
+      "The first player says any letter.",
+      "Take turns adding one letter to the end. You always need a real word in mind.",
+      "Don't finish a word! Complete a real word of 4 letters or more and you get a letter of GHOST.",
+      "Think the last player has no real word in mind? Challenge them instead of adding a letter.",
+      "If they can name a word that starts with those letters, you get a letter of GHOST. If they can't, they do.",
+      "After each round, the next player starts a new word.",
+      "Spell GHOST and you're out. The last player left wins."
+    ],
+    "variations": [
+      "Shorter game: play to BOO, so 3 letters and you're out.",
+      "Younger spellers: play in pairs, and allow words of 5 letters or more.",
+      "Both ends: you can add a letter to the front or the back."
+    ],
+    "tools": ["score", "first"],
+    "scoreBy": "players"
+  },
+  {
+    "id": "hum-that-tune",
+    "name": "Hum That Tune",
+    "icon": "🎵",
+    "modes": ["road-trip", "family", "party"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["car", "home", "outside"],
+    "supplies": [],
+    "win": "Name the most songs.",
+    "setup": [
+      "Turn off the music and choose the first hummer.",
+      "Pick songs that most of you know. Movie songs and holiday songs work well."
+    ],
+    "steps": [
+      "The hummer thinks of a song and hums it. No words!",
+      "Everyone else calls out the name of the song.",
+      "The first right answer gets 1 point. So does the hummer.",
+      "No one knows after two tries? The hummer sings one word as a hint.",
+      "Whoever guessed it hums next. If no one did, pass to the next person.",
+      "The first player to 10 points wins."
+    ],
+    "variations": [
+      "Three notes: hum just the first 3 notes, then add one more at a time.",
+      "Teams: hum for your own team and see how many they get in 60 seconds.",
+      "Change it up: whistle it, clap the rhythm, or sing it as \"la la la.\""
+    ],
+    "tools": ["score", "timer"],
+    "timer": 60,
+    "scoreBy": "players"
+  },
+  {
+    "id": "geography",
+    "name": "Geography",
+    "icon": "🌍",
+    "modes": ["road-trip", "dinner"],
+    "age": 8,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["car", "home", "outside", "out"],
+    "supplies": [],
+    "win": "Be the last one who can name a place.",
+    "setup": [
+      "Agree on what counts: cities, states, countries, rivers and mountains are all fair.",
+      "Choose who goes first."
+    ],
+    "steps": [
+      "The first player names any place, such as Ohio.",
+      "The next player names a place that starts with the last letter. Ohio ends in O, so Oregon works.",
+      "Keep going around. No place can be used twice.",
+      "Not sure a place is real? Ask the player where it is.",
+      "Can't think of one by the count of 10? You're out of the round.",
+      "The last player left wins."
+    ],
+    "variations": [
+      "No one is out: see how long a chain you can build together.",
+      "Other chains: use animals, foods or movies instead.",
+      "Harder: only countries, or only places you've been."
+    ],
+    "tools": ["first", "timer"],
+    "timer": 10
+  },
+  {
+    "id": "guess-in-10",
+    "name": "Guess in 10",
+    "icon": "🔟",
+    "modes": ["road-trip", "family", "dinner"],
+    "age": 8,
+    "players": { "min": 2, "max": 8 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["car", "home", "outside", "out"],
+    "supplies": [],
+    "win": "Figure out secrets with the fewest questions.",
+    "setup": [
+      "Tap Play and choose who's playing.",
+      "The first secret keeper thinks of an animal, a place or a person everyone knows, and says which kind it is."
+    ],
+    "steps": [
+      "Take turns asking questions that can be answered yes or no.",
+      "Tap Count a question after each one. You only get 10.",
+      "A guess counts as a question too, so think before you blurt it out.",
+      "Got it right? Tap Got it! The points are 11 minus the questions used, so a right guess on question 4 scores 7.",
+      "No one got it in 10? The keeper tells the secret, and nobody scores.",
+      "The next player becomes the keeper. After everyone has kept 2 secrets, the high score wins."
+    ],
+    "variations": [
+      "Team brain: everyone guesses together and tries to beat your best total.",
+      "Younger players: the keeper gives one free clue before the first question.",
+      "Family only: every secret is a person, place or pet from your own lives."
+    ],
+    "tools": ["play"],
+    "play": "guess"
+  },
+  {
+    "id": "hangman",
+    "name": "Hangman",
+    "icon": "🎈",
+    "modes": ["road-trip", "family"],
+    "age": 8,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["car", "home", "outside", "out"],
+    "supplies": [],
+    "win": "Guess the secret word before you run out of balloons.",
+    "setup": [
+      "Play on the phone, or use paper and draw a blank for each letter.",
+      "One person is the word keeper. Everyone else looks away while they type or write."
+    ],
+    "steps": [
+      "Take turns guessing one letter at a time.",
+      "If the letter is in the word, it fills in everywhere it belongs.",
+      "If it isn't, a balloon pops. On paper, draw 7 balloons and cross one out.",
+      "Think you know it? Say the whole word on your turn. A wrong guess also pops a balloon, so choose any letter you know is wrong.",
+      "Guess the word before all 7 balloons pop and the guessers win.",
+      "Whoever solved it keeps the next word."
+    ],
+    "variations": [
+      "Family words: only use people, places and jokes from your family.",
+      "Quick start: the keeper gives away the first letter.",
+      "Solo challenge: one person guesses alone while everyone else cheers."
+    ],
+    "tools": ["play", "first"],
+    "play": "hangman"
+  },
+  {
+    "id": "question-jar",
+    "name": "Question Jar",
+    "icon": "🫙",
+    "modes": ["dinner", "road-trip", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 60 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. Just good questions and better answers.",
+    "setup": [
+      "Tap Cards and choose a group: Just for fun, Tell us a story or Think about it.",
+      "Put the phone in the middle of the table, or let a passenger read."
+    ],
+    "steps": [
+      "One person reads the question out loud.",
+      "Everyone who wants to answers. It's always fine to pass.",
+      "Listen all the way to the end, then ask one more question about what they said.",
+      "When everyone is done, the next person reads a new card."
+    ],
+    "variations": [
+      "Guess first: before someone answers, guess what they'll say.",
+      "One a night: make it a habit with a single question at dinner.",
+      "Your own jar: take turns making up a question that isn't in the cards."
+    ],
+    "tools": ["deck"],
+    "deck": "question-jar"
+  },
+  {
+    "id": "story-chain",
+    "name": "Story Chain",
+    "icon": "⛓️",
+    "modes": ["dinner", "road-trip", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. Build a story no one could make alone.",
+    "setup": [
+      "Choose who starts. Ask everyone to name one thing that has to show up in the story."
+    ],
+    "steps": [
+      "The first player says one sentence to begin: \"Once there was a goat who hated Mondays.\"",
+      "The next player adds one sentence that continues the story.",
+      "Keep going around, one sentence each.",
+      "Work in everyone's thing before the story ends.",
+      "After three or four times around, the person who started gives it a last line."
+    ],
+    "variations": [
+      "One word each: tell the whole story a single word at a time.",
+      "Cliffhanger: stop in the middle of a sentence and let the next person finish it.",
+      "Choose a style: tell it as a mystery, a fairy tale or the evening news."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "hot-seat",
+    "name": "Hot Seat",
+    "icon": "🔥",
+    "modes": ["dinner", "party", "family"],
+    "age": 8,
+    "players": { "min": 3, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. Find out something new about everyone.",
+    "setup": [
+      "Choose who sits in the hot seat first.",
+      "Agree that anyone can say \"pass\" and no one will push."
+    ],
+    "steps": [
+      "Start a 2-minute timer, or skip the timer and let everyone ask one question.",
+      "Everyone else takes turns asking the person in the hot seat a question.",
+      "Out of ideas? Tap Cards and read one.",
+      "Answer honestly and quickly. You get two passes.",
+      "When time is up, the group says one thing they learned.",
+      "The next person takes the hot seat. Keep going until everyone has had a turn."
+    ],
+    "variations": [
+      "One word only: every answer has to be a single word.",
+      "Guess who: everyone writes down how they think the person will answer, then compares.",
+      "Birthday seat: the birthday person gets an extra-long turn."
+    ],
+    "tools": ["deck", "timer", "first"],
+    "deck": "hot-seat",
+    "timer": 120
+  },
+  {
+    "id": "couch-game",
+    "name": "The Couch Game",
+    "icon": "🛋️",
+    "modes": ["party"],
+    "age": 8,
+    "players": { "min": 8, "max": null },
+    "minutes": { "min": 30, "max": 60 },
+    "places": ["home"],
+    "supplies": ["paper"],
+    "win": "Fill all 4 couch seats with players from your team.",
+    "picture": "couch-game.svg",
+    "pictureWords": "Two teams, A and B, sit mixed together. Four players share the couch, and the rest sit in chairs that finish the circle. One chair is empty. The player to the left of the empty seat calls a name, and whoever holds that name moves to the empty seat.",
+    "setup": [
+      "Split into two even teams. Wear something to tell them apart, such as hats or rolled sleeves.",
+      "Use a couch with room for 4, plus enough chairs to finish the circle with one seat left empty.",
+      "Sit 2 players from each team on the couch. Everyone else mixes up around the circle.",
+      "Everyone writes their own name on a slip of paper. Shuffle the slips and give one to each person.",
+      "Read your slip and keep it hidden. That's your secret name for now."
+    ],
+    "steps": [
+      "The player to the left of the empty seat calls out the name of anyone in the game.",
+      "Whoever is holding the slip with that name moves to the empty seat. That may not be the person whose name was called!",
+      "The mover and the caller swap slips, so both have a new secret name. Keep them hidden.",
+      "Now there's a new empty seat. The player to the left of it calls next.",
+      "You can't call the name that was just called.",
+      "Remember who has which slip. Use it to move your own team onto the couch, and the other team off it.",
+      "The first team with all 4 couch seats wins."
+    ],
+    "variations": [
+      "First game: play a few practice turns with the slips face up.",
+      "Bigger group: use a 3-seat couch to keep it quick, or play until a team wins twice.",
+      "Silent team: no talking or signals between teammates."
+    ],
+    "tools": ["teams", "first"]
+  },
+  {
+    "id": "love-your-neighbor",
+    "name": "Do You Love Your Neighbor?",
+    "icon": "🪑",
+    "modes": ["party", "family"],
+    "age": 8,
+    "players": { "min": 7, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "No winner. Just don't get stuck in the middle.",
+    "setup": [
+      "Put chairs in a circle, one fewer than the number of players. Leave space to run.",
+      "One person stands in the middle. Everyone else sits."
+    ],
+    "steps": [
+      "The person in the middle walks up to someone and asks, \"Do you love your neighbor?\"",
+      "If they say \"No,\" the two people beside them have to swap seats. The middle person tries to steal one.",
+      "If they say \"Yes,\" they add, \"but I don't love people who...\" and name something, such as \"are wearing blue.\"",
+      "Everyone that fits has to get up and find a new seat. You can't sit back down in your own, or in the seat right next to it.",
+      "The middle person runs for a seat too.",
+      "Whoever is left standing goes to the middle and asks next."
+    ],
+    "variations": [
+      "Keep it kind: only name clothes, hobbies and things people have done, never how someone looks.",
+      "True for me: you can only name something that's also true about you.",
+      "Slow motion: no running, only fast walking. Good for small rooms."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "signs",
+    "name": "Signs",
+    "icon": "🤟",
+    "modes": ["party", "family"],
+    "age": 8,
+    "players": { "min": 6, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. Pass the signs without getting caught.",
+    "setup": [
+      "Sit in a circle. Everyone makes up a small hand sign, such as tugging an ear or tapping their nose.",
+      "Go around twice so everyone can show and learn the signs.",
+      "One person is It and stands in the middle with their eyes closed."
+    ],
+    "steps": [
+      "Silently choose who starts with the signal. It opens their eyes.",
+      "Whoever has the signal secretly passes it: do your own sign, then the sign of the person you want to send it to.",
+      "That person has to notice and do their own sign to accept it. Now they have the signal.",
+      "Keep passing it around while It looks for anyone making a sign.",
+      "If It points at the person who has the signal, they trade places.",
+      "If It guesses wrong, keep playing. Act natural!"
+    ],
+    "variations": [
+      "Distractions: people without the signal can make pretend signs.",
+      "Two signals: pass two at once in a big group.",
+      "Faces only: every sign has to be a face, with no hands."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "question-game",
+    "name": "Question Game",
+    "icon": "❓",
+    "modes": ["party", "family"],
+    "age": 12,
+    "players": { "min": 3, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "outside", "car"],
+    "supplies": [],
+    "win": "Keep the conversation going using only questions.",
+    "setup": [
+      "Line up. The first two people face each other and everyone else watches.",
+      "Choose someone to hold the phone and be the judge. Tap Play for a scene."
+    ],
+    "steps": [
+      "The judge reads the scene and taps Start. The first player asks a question to begin.",
+      "The other player answers with another question that fits the scene. \"Did you hear that?\" \"Why are you whispering?\"",
+      "The judge taps the screen after each question to start the clock again.",
+      "You're out if you make a statement, wait too long, repeat a question or laugh too hard to talk.",
+      "The next person in line steps in, with a new scene.",
+      "Last the longest without going out and you're the champion."
+    ],
+    "variations": [
+      "Teams: score 1 point each time the other team's player goes out.",
+      "Characters: use funny voices the whole time.",
+      "Other rules: try a scene where every sentence has to start with the next letter of the alphabet."
+    ],
+    "tools": ["play", "score"],
+    "deck": "question-game",
+    "play": "questions",
+    "scoreBy": "players"
+  },
+  {
+    "id": "dont-say-it",
+    "name": "Don't Say It",
+    "icon": "🤐",
+    "modes": ["party", "family"],
+    "age": 8,
+    "players": { "min": 4, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Your team guesses the most words.",
+    "setup": [
+      "Split into two teams and sit so the teams are mixed.",
+      "Tap Play. The clue giver holds the phone, and someone from the other team watches over their shoulder."
+    ],
+    "steps": [
+      "Start the 60-second turn. Get your team to say the big word.",
+      "You can't say that word, any part of it, or any of the 4 words below it.",
+      "No acting, rhyming or \"sounds like\" clues. Only talking.",
+      "Right guess? Tap Got it for 1 point.",
+      "Said a forbidden word? The other team calls it out. Tap Skip and move on.",
+      "When time is up, check the words and pass the phone to the other team.",
+      "After everyone has given clues, the team with the most points wins."
+    ],
+    "variations": [
+      "Easier: only the first 2 forbidden words count.",
+      "Tougher: the other team gets a point each time you slip.",
+      "All together: one person gives clues and everyone guesses. Whoever gets it goes next."
+    ],
+    "tools": ["deck", "score", "teams"],
+    "deck": "dont-say-it",
+    "play": "turns",
+    "timer": 60,
+    "scoreBy": "teams"
   }
 ]

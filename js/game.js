@@ -44,6 +44,7 @@ export function renderGame(root, { id, query, go }) {
         <div><dt>You need</dt><dd>${supplyWords(game)}</dd></div>
         <div class="wide"><dt>Good for</dt><dd>${placeWords(game)}</dd></div>
       </dl>
+      ${game.picture ? `<img class="game-picture" src="img/${esc(game.picture)}" alt="${esc(game.pictureWords)}">` : ''}
       <h2>Set up</h2>
       <ul>${items(game.setup)}</ul>
       <h2>How to play</h2>

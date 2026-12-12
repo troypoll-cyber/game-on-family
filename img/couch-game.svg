@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 372" font-family="ui-rounded, system-ui, -apple-system, Roboto, 'Segoe UI', sans-serif" font-weight="800" fill="#07363B" text-anchor="middle">
+  <rect width="360" height="372" rx="20" fill="#E3F5F2"/>
+  <text x="180" y="30" font-size="17">Fill the couch with your team</text>
+
+  <!-- The couch -->
+  <rect x="62" y="44" width="236" height="30" rx="14" fill="#07363B"/>
+  <rect x="50" y="56" width="260" height="58" rx="16" fill="#07363B"/>
+  <g font-size="18">
+    <g fill="#FF9A4D"><circle cx="90" cy="86" r="21"/><circle cx="210" cy="86" r="21"/></g>
+    <g fill="#45C9B9"><circle cx="150" cy="86" r="21"/><circle cx="270" cy="86" r="21"/></g>
+    <text x="90" y="92">A</text><text x="150" y="92">B</text><text x="210" y="92">A</text><text x="270" y="92">B</text>
+  </g>
+
+  <!-- The chairs -->
+  <g font-size="18">
+    <g fill="#FF9A4D"><circle cx="316" cy="152" r="21"/><circle cx="262" cy="262" r="21"/><circle cx="52" cy="212" r="21"/></g>
+    <g fill="#45C9B9"><circle cx="308" cy="212" r="21"/><circle cx="98" cy="262" r="21"/><circle cx="44" cy="152" r="21"/></g>
+    <text x="316" y="158">A</text><text x="308" y="218">B</text><text x="262" y="268">A</text>
+    <text x="98" y="268">B</text><text x="52" y="218">A</text><text x="44" y="158">B</text>
+  </g>
+
+  <!-- The empty seat and the caller -->
+  <circle cx="180" cy="284" r="20" fill="#FFFFFF" stroke="#07363B" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="98" cy="262" r="26" fill="none" stroke="#07363B" stroke-width="4"/>
+  <text x="180" y="326" font-size="15">Empty seat</text>
+  <text x="180" y="176" font-size="15">Whoever holds the name</text>
+  <text x="180" y="195" font-size="15">moves to the empty seat</text>
+  <path d="M286 222 C250 236 226 246 206 266" fill="none" stroke="#07363B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M220 264 L204 268 L207 252" fill="none" stroke="#07363B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="308" font-size="15">This player</text>
+  <text x="84" y="326" font-size="15">calls a name</text>
+  <text x="180" y="356" font-size="15">A and B are the two teams</text>
+</svg>

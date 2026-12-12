@@ -1,7 +1,7 @@
 // Timed team turns with a deck: word, countdown and score on one screen.
 // A game uses this when its data has "play": "turns". With "play": "tilt" the
 // guesser holds the phone on their forehead and tips it to answer.
-import { cardHtml, levelChips, openDeck } from './cards.js';
+import { cardHtml, cardName, levelChips, openDeck } from './cards.js';
 import { finishGame } from './finish.js';
 import { addPoints, getBoard, makeTeams, newBoard, setTurn, zeroScores } from './scores.js';
 import { good, pass, tick, unlockSound } from './sound.js';
@@ -117,7 +117,7 @@ export function renderTurns(root, { game, deck, color }) {
         <ul class="turn-words">
           ${words.map((word, i) => `
             <li><button type="button" data-word="${i}" aria-pressed="${word.got}">
-              <span>${esc(word.card)}</span><span>${word.got ? 'Got it' : 'No point'}</span>
+              <span>${esc(cardName(deck, word.card))}</span><span>${word.got ? 'Got it' : 'No point'}</span>
             </button></li>`).join('')}
         </ul>
       </div>

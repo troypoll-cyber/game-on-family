@@ -6,14 +6,18 @@ import { renderCaller } from './caller.js';
 import { renderFancy } from './fancy.js';
 import { renderFive } from './five.js';
 import { renderFishbowl } from './fishbowl.js';
+import { renderGuess } from './guess.js';
+import { renderHangman } from './hangman.js';
 import { renderPlates } from './plates.js';
 import { renderPotato } from './potato.js';
+import { renderQuestions } from './questions.js';
 import { renderWerewolf } from './werewolf.js';
 
 const playScreens = {
   plates: renderPlates, alphabet: renderAlphabet, fancy: renderFancy, bingo: renderBingo,
   fishbowl: renderFishbowl, potato: renderPotato, werewolf: renderWerewolf,
   freeze: renderCaller, simon: renderCaller, lights: renderCaller, five: renderFive,
+  guess: renderGuess, hangman: renderHangman, questions: renderQuestions,
 };
 
 export function renderPlay(root, context) {
