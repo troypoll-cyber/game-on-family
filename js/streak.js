@@ -106,7 +106,7 @@ export async function renderLog(root, { id, query, go, goBack, isCurrent }) {
       <div><label for="date">When?</label>
         <input id="date" type="date" required max="${today()}" value="${esc(old?.date ?? today())}"></div>
       <div><label for="note">Anything to remember? (optional)</label>
-        <textarea id="note" rows="3" maxlength="500" autocapitalize="sentences">${esc(old?.note ?? '')}</textarea></div>
+        <textarea id="note" rows="3" maxlength="2000" autocapitalize="sentences">${esc(old?.note ?? '')}</textarea></div>
       <div>
         <img class="photo-preview" id="preview" alt="Your photo" hidden>
         <div class="add-row">

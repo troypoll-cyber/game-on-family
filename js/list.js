@@ -1,6 +1,6 @@
 // A list of games for one mode (or all), with the filters on top.
 import { findMode } from './data.js';
-import { clearFilters, describeFilters, getFilter, matchingGames, pickGame, questions, setFilter } from './filters.js';
+import { clearFilters, describeFilters, getFilter, matchingGames, pickable, pickGame, questions, setFilter } from './filters.js';
 import { backButton, esc } from './util.js';
 import { ageWords, playerWords, timeWords } from './words.js';
 
@@ -61,7 +61,8 @@ export function renderList(root, { id, query, go }) {
     const pick = root.querySelector('#pick');
     pick.disabled = matches.length === 0;
     if (matches.length === 0) pick.textContent = 'No games fit';
-    else pick.textContent = matches.length === 1 ? 'Show us the game' : `Pick from ${matches.length} games`;
+    else if (matches.length === 1) pick.textContent = 'Show us the game';
+    else pick.textContent = pickable(id).length < matches.length ? 'Pick a family game' : `Pick from ${matches.length} games`;
   }
 
   root.querySelector('.filters').addEventListener('click', (event) => {

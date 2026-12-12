@@ -1,0 +1,58 @@
+{
+  "name": "$20 date missions",
+  "type": "question",
+  "secret": false,
+  "cover": "",
+  "groups": [
+    {
+      "name": "Stay home",
+      "cards": [
+        "Build a blanket fort and watch a movie inside it. Spend the $20 on your favorite movie snacks.",
+        "Recreate your first date at home, right down to the food and the music.",
+        "Make pizza from scratch. Each of you tops one half for the other.",
+        "Hold a tasting night. Buy four kinds of one thing, such as chocolate, and rank them with your eyes closed.",
+        "Write each other a one-page letter by candlelight, then read them out loud.",
+        "Have a picnic on the living room floor. No phones, no screens, no table.",
+        "Make a playlist together with one song for each year you've known each other, then dance to it.",
+        "Cook a dish from a country you've never been to, and plan a pretend trip there while it cooks.",
+        "Look through your oldest photos together. Choose three to print or frame.",
+        "Set up a fancy restaurant at home. Dress up, light candles and write a menu.",
+        "Paint or draw the same scene side by side. Hang both on the fridge.",
+        "Have a dessert-first night. Make one together and eat it before dinner.",
+        "Stargaze from the yard or a window. Bring cocoa and make up your own constellations.",
+        "Do a puzzle together. The last piece wins a foot rub.",
+        "Teach each other one thing you can do and the other can't.",
+        "Hold a two-person game night. The loser of each round answers a deep question.",
+        "Read the first chapter of a book out loud to each other, trading pages.",
+        "Make a time capsule with notes to your future selves. Choose the year you'll open it.",
+        "Turn the bathroom or bedroom into a spa for the night, and trade back rubs.",
+        "Bake cookies and leave half of them on a neighbor's doorstep."
+      ]
+    },
+    {
+      "name": "Go out",
+      "cards": [
+        "Go to a thrift store with $10 each. Buy each other a gift that tells a story.",
+        "Pack a sunrise breakfast and find the best view within 20 minutes.",
+        "Order one appetizer at one place, one main at another and share a dessert at a third. Keep it under $20.",
+        "Visit a bookstore. Each of you picks out a book for the other, then buy one to share.",
+        "Take a walk and let a coin choose every turn: heads is left, tails is right.",
+        "Go to a farmers market and make dinner from whatever $20 buys.",
+        "Go back to the place where you first met, or somewhere like it, and tell the story again.",
+        "Be tourists in your own town. Visit a place you've always driven past.",
+        "Hike somewhere new and bring a snack that neither of you has tried.",
+        "Find a free concert, art show or ball game, and split a treat.",
+        "Get ice cream, park somewhere pretty and ask each other ten questions.",
+        "Go on a photo hunt. Take pictures of ten things that remind you of each other.",
+        "Spend $20 on flowers or treats and give them away to strangers together.",
+        "Play mini golf or go bowling. The winner plans the next date.",
+        "Rent or borrow bikes and ride to a snack stop.",
+        "Visit a pet shelter and say hello to the animals. Leave the $20 as a gift.",
+        "Find the oldest diner around, order pie and coffee, and people-watch.",
+        "Walk along water, such as a lake, river or beach, and collect one small keepsake each.",
+        "Buy a loaf of bread, some cheese and fruit, and have a picnic at sunset.",
+        "Drive with no map for 30 minutes, then eat at the first local place you see. Stick to $20."
+      ]
+    }
+  ]
+}

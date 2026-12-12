@@ -3,11 +3,13 @@ import { findGame, findMode } from '../data.js';
 import { renderAlphabet } from './alphabet.js';
 import { renderBingo } from './bingo.js';
 import { renderCaller } from './caller.js';
+import { renderDreams } from './dreams.js';
 import { renderFancy } from './fancy.js';
 import { renderFive } from './five.js';
 import { renderFishbowl } from './fishbowl.js';
 import { renderGuess } from './guess.js';
 import { renderHangman } from './hangman.js';
+import { renderKnow } from './know.js';
 import { renderPlates } from './plates.js';
 import { renderPotato } from './potato.js';
 import { renderQuestions } from './questions.js';
@@ -18,6 +20,7 @@ const playScreens = {
   fishbowl: renderFishbowl, potato: renderPotato, werewolf: renderWerewolf,
   freeze: renderCaller, simon: renderCaller, lights: renderCaller, five: renderFive,
   guess: renderGuess, hangman: renderHangman, questions: renderQuestions,
+  know: renderKnow, dreams: renderDreams,
 };
 
 export function renderPlay(root, context) {

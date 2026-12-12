@@ -7,9 +7,10 @@ async function loadJson(file) {
 
 export let games = [];
 export let modes = [];
+export let jokes = [];
 
 export async function loadData() {
-  [games, modes] = await Promise.all([loadJson('data/games.json'), loadJson('data/modes.json')]);
+  [games, modes, jokes] = await Promise.all(['games', 'modes', 'jokes'].map(loadList));
 }
 
 // Loads a list that only one game needs, such as the 50 states.

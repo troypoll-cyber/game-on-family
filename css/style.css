@@ -198,6 +198,12 @@ button:disabled { opacity: .45; cursor: default; }
 .mode-name { margin-top: auto; font-size: 1.35rem; font-weight: 900; line-height: 1.1; }
 .mode-count { margin-top: .2rem; font-size: 1.05rem; font-weight: 600; }
 
+.joke-tile { min-height: 8rem; }
+.below .section-title { margin-top: 0; }
+.joke { width: 100%; border: 0; color: var(--ink); align-items: center; }
+.joke .choice { display: block; }
+.joke .choice-a { margin-top: 1.5rem; }
+
 /* Top of the list and game screens */
 .bar-header {
   padding: calc(.75rem + env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 1.5rem max(1.25rem, env(safe-area-inset-left));

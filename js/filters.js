@@ -78,9 +78,18 @@ export function matchingGames(modeId = 'all') {
   return games.filter((game) => (modeId === 'all' || game.modes.includes(modeId)) && fits(game));
 }
 
+// Games for adults only come up when someone asks for them, so a child who taps
+// "Pick a game for us" never lands on a date night game.
+export function pickable(modeId = 'all') {
+  const matches = matchingGames(modeId);
+  if (modeId !== 'all' || chosen.age) return matches;
+  const forEveryone = matches.filter((game) => game.age < 18);
+  return forEveryone.length ? forEveryone : matches;
+}
+
 // Picks at random, giving every matching game a turn before any repeats.
 export function pickGame(modeId = 'all') {
-  const matches = matchingGames(modeId);
+  const matches = pickable(modeId);
   if (matches.length === 0) return null;
 
   let { seen, last } = store.get('picks', { seen: [], last: null });

@@ -1,6 +1,6 @@
 // One game's rules. Every game uses this same layout.
 import { findGame, findMode } from './data.js';
-import { pickGame, matchingGames } from './filters.js';
+import { pickable, pickGame } from './filters.js';
 import { finishGame } from './finish.js';
 import { findTool } from './tools/list.js';
 import { backButton, esc } from './util.js';
@@ -26,7 +26,7 @@ export function renderGame(root, { id, query, go }) {
   if (!game) return false;
 
   const pickedFrom = query.get('pick');
-  const canPickAgain = pickedFrom !== null && matchingGames(pickedFrom).length > 1;
+  const canPickAgain = pickedFrom !== null && pickable(pickedFrom).length > 1;
   const toolButtons = game.tools.map((name) => toolButton(game, name)).join('');
 
   root.innerHTML = `

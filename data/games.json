@@ -1387,5 +1387,195 @@
     "play": "turns",
     "timer": 60,
     "scoreBy": "teams"
+  },
+  {
+    "id": "how-well-do-you-know-me",
+    "name": "How Well Do You Know Me",
+    "icon": "💞",
+    "modes": ["date-night"],
+    "age": 18,
+    "players": { "min": 2, "max": 2 },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "Guess the most answers about each other.",
+    "setup": [
+      "Sit facing each other and tap Play.",
+      "Want to keep each other honest? Grab paper and write your answers down."
+    ],
+    "steps": [
+      "One of you reads the question out loud. It's about you, so lock in your answer and keep it secret.",
+      "Your partner says their best guess.",
+      "Tell them the real answer, and the story behind it.",
+      "Close enough? They get 1 point. You decide, so be kind.",
+      "Swap places for the next question.",
+      "After 5 questions each, the high score wins. The other one gets a hug."
+    ],
+    "variations": [
+      "Dinner stakes: whoever falls behind does the dishes.",
+      "Double date: two couples each keep their own score and compare.",
+      "Then and now: answer for yourself today, and for the year you met."
+    ],
+    "tools": ["play"],
+    "deck": "know-me",
+    "play": "know"
+  },
+  {
+    "id": "deep-question-deck",
+    "name": "Deep Question Deck",
+    "icon": "🌊",
+    "modes": ["date-night"],
+    "age": 18,
+    "players": { "min": 2, "max": 2 },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. End the night closer than you started.",
+    "setup": [
+      "Find a quiet spot where no one will interrupt you.",
+      "Tap Cards and start with Light. Move to Deeper and Deepest when you're both ready."
+    ],
+    "steps": [
+      "One of you reads a question out loud, then sets the phone down.",
+      "The other answers first. Take your time. Quiet is fine.",
+      "Listen without fixing, defending or interrupting.",
+      "Say back one thing you heard, then give your own answer.",
+      "Take turns reading. Either of you can skip any card, no reason needed.",
+      "Finish by telling each other one thing you're thankful for."
+    ],
+    "variations": [
+      "Three and done: one card from each level, and that's the night.",
+      "Walk and talk: ask one question for each block.",
+      "Save it for later: pick one question to think about until your next date."
+    ],
+    "tools": ["deck"],
+    "deck": "deep-questions"
+  },
+  {
+    "id": "blind-portraits",
+    "name": "Blind Portraits",
+    "icon": "🎨",
+    "modes": ["date-night", "family"],
+    "age": 8,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "outside", "out"],
+    "supplies": ["paper"],
+    "win": "No winner. The worse the portrait, the better the laugh.",
+    "setup": [
+      "Sit face to face, each with paper and a pen.",
+      "Set the timer for 1 minute."
+    ],
+    "steps": [
+      "Start the timer. Draw each other's faces at the same time.",
+      "Keep your eyes on the other person. No looking down at your paper!",
+      "Try to keep your pen on the page the whole time.",
+      "When time is up, count to three and show your portraits together.",
+      "Give each portrait a fancy title and sign it.",
+      "Say one thing you noticed about their face while you were drawing."
+    ],
+    "variations": [
+      "Wrong hand: draw with the hand you don't write with.",
+      "Out loud: one person describes a face and the other draws it with their eyes closed.",
+      "Keep them: tap We played and add a photo of your portraits to the Memory Log."
+    ],
+    "tools": ["timer"],
+    "timer": 60
+  },
+  {
+    "id": "dream-board",
+    "name": "Dream Board",
+    "icon": "🌟",
+    "modes": ["date-night"],
+    "age": 18,
+    "players": { "min": 2, "max": 2 },
+    "minutes": { "min": 30, "max": 60 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "No winner. Dream up a future you both want.",
+    "setup": [
+      "Get comfortable and put the phone to one side. Talk first, type later.",
+      "Agree that no dream is too big, too small or too expensive to say out loud."
+    ],
+    "steps": [
+      "Start with 1 year from now. Take turns finishing the sentence, \"A year from now, I'd love for us to...\"",
+      "Ask questions. What would it look like? Why does it matter to you?",
+      "Choose the dreams you both love, then tap Play and write them down.",
+      "Do the same for 5 years and 10 years.",
+      "Choose one small step you can take this week.",
+      "Save your board to the Memory Log, and look back at it on your next anniversary."
+    ],
+    "variations": [
+      "Draw it: sketch your dreams on one big sheet of paper, then log a photo.",
+      "One theme: dream about only home, travel, family or work.",
+      "Check in: read an old board together and celebrate what came true."
+    ],
+    "tools": ["play"],
+    "play": "dreams"
+  },
+  {
+    "id": "cook-off-challenge",
+    "name": "Cook-Off Challenge",
+    "icon": "🍳",
+    "modes": ["date-night", "family"],
+    "age": 12,
+    "players": { "min": 2, "max": 4 },
+    "minutes": { "min": 30, "max": 60 },
+    "places": ["home"],
+    "supplies": [],
+    "win": "Earn the most points from your fellow chefs.",
+    "setup": [
+      "You need a kitchen and whatever food you already have.",
+      "Tap Cards for the secret ingredient. Don't have it, or someone can't eat it? Tap Next.",
+      "Split up the counter and the stove so everyone has room."
+    ],
+    "steps": [
+      "Set the timer for 30 minutes. Everyone makes their own dish that uses the secret ingredient.",
+      "Share the kitchen, but keep your recipe a secret.",
+      "When time is up, stop cooking and put your dish on a plate. Turn off the stove!",
+      "Sit down and taste every dish together. Each chef says what inspired theirs.",
+      "Judge each other's dishes, never your own. Give 1 to 5 points each for taste, looks and creativity.",
+      "Add up the points in Scores. The high score wins, and the other chefs wash up."
+    ],
+    "variations": [
+      "Team kitchen: cook one dish together and beat the clock.",
+      "Two ingredients: draw two cards and use both.",
+      "No stove: make snacks or sandwiches in 10 minutes."
+    ],
+    "tools": ["deck", "timer", "score"],
+    "deck": "secret-ingredients",
+    "timer": 1800,
+    "scoreBy": "players"
+  },
+  {
+    "id": "twenty-dollar-date",
+    "name": "$20 Date Challenge",
+    "icon": "💵",
+    "modes": ["date-night"],
+    "age": 18,
+    "players": { "min": 2, "max": 2 },
+    "minutes": { "min": 60, "max": 60 },
+    "places": ["home", "outside", "out"],
+    "supplies": [],
+    "win": "Pull off a great date for $20 or less.",
+    "setup": [
+      "Set aside $20, and not a penny more.",
+      "Tap Cards and choose Stay home or Go out."
+    ],
+    "steps": [
+      "Draw a card. That's your mission.",
+      "You can skip up to two cards. The third one is the date!",
+      "Plan it together in 5 minutes: when, where and what you need.",
+      "Go do it, and stay within the $20.",
+      "Put your phones away, except for one photo.",
+      "At the end, share your favorite moment, then tap We played to log it."
+    ],
+    "variations": [
+      "Surprise: one of you draws the card and plans it all in secret.",
+      "$5 version: try the same mission with only $5.",
+      "Date jar: whatever is left of the $20 goes toward a bigger date."
+    ],
+    "tools": ["deck"],
+    "deck": "twenty-dollar-dates"
   }
 ]

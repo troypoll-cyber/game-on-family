@@ -1,4 +1,4 @@
-import { modes, games } from './data.js';
+import { games, jokes, modes } from './data.js';
 import { clearFilters, describeFilters, pickGame } from './filters.js';
 import { setUpInstall } from './install.js';
 import { paintOfflineStatus } from './offline.js';
@@ -46,6 +46,12 @@ function modeTile(mode) {
     </a>`;
 }
 
+const jokeTile = (deck) => `
+  <a class="mode-tile joke-tile" href="#/jokes/${esc(deck.id)}" style="--accent:${esc(deck.color)}">
+    <span class="mode-icon" aria-hidden="true">${esc(deck.icon)}</span>
+    <span class="mode-name">${esc(deck.name)}</span>
+  </a>`;
+
 export function renderHome(root, { config, go }) {
   root.innerHTML = `
     <header class="hero${firstVisit ? ' first-visit' : ''}">
@@ -62,6 +68,10 @@ export function renderHome(root, { config, go }) {
     <div class="below">
       ${streakCard()}
       <nav class="mode-tiles" aria-label="Kinds of games">${modes.map(modeTile).join('')}</nav>
+      <section>
+        <h2 class="section-title">Need a laugh?</h2>
+        <div class="mode-tiles">${jokes.map(jokeTile).join('')}</div>
+      </section>
       <section class="install" id="install" hidden></section>
       <p class="offline" id="offline-status" role="status"></p>
     </div>`;

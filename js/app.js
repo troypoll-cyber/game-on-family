@@ -6,6 +6,7 @@ import { loadData } from './data.js';
 import { renderDeck } from './deck.js';
 import { renderGame } from './game.js';
 import { renderHome } from './home.js';
+import { renderJokes } from './jokes.js';
 import { renderList } from './list.js';
 import { loadMemories } from './memories.js';
 import { setUpOffline } from './offline.js';
@@ -33,7 +34,7 @@ const toolScreens = {
 const renderTool = (root, context) => (toolScreens[context.id] ?? (() => false))(root, context);
 const screens = {
   '': renderHome, games: renderList, game: renderGame, deck: renderDeck, tools: renderTools, tool: renderTool,
-  play: renderPlay, streak: renderStreak, log: renderLog, settings: renderSettings,
+  play: renderPlay, jokes: renderJokes, streak: renderStreak, log: renderLog, settings: renderSettings,
 };
 
 let config;
