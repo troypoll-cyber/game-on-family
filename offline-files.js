@@ -1,5 +1,5 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = 'd2110e1c18f0';
+self.OFFLINE_VERSION = '933ca21d1201';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
@@ -14,6 +14,8 @@ self.OFFLINE_FILES = [
   'img/icon-maskable-512.png',
   'index.html',
   'js/app.js',
+  'js/awake.js',
+  'js/cards.js',
   'js/config.js',
   'js/data.js',
   'js/deck.js',
@@ -23,6 +25,18 @@ self.OFFLINE_FILES = [
   'js/install.js',
   'js/list.js',
   'js/offline.js',
+  'js/players.js',
+  'js/scores.js',
+  'js/sound.js',
+  'js/timer.js',
+  'js/tools/chance.js',
+  'js/tools/first.js',
+  'js/tools/list.js',
+  'js/tools/players.js',
+  'js/tools/score.js',
+  'js/tools/teams.js',
+  'js/tools/timer.js',
+  'js/turns.js',
   'js/util.js',
   'js/words.js',
 ];

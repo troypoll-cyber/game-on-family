@@ -23,9 +23,17 @@
 
   <main id="app"></main>
 
-  <div id="update-bar" class="update-bar" hidden>
-    <span>A new version is ready.</span>
-    <button id="update-button" type="button">Update now</button>
+  <a id="timer-pill" class="timer-pill" href="#/tool/timer" hidden></a>
+
+  <div class="bottom">
+    <div id="update-bar" class="update-bar" hidden>
+      <span>A new version is ready.</span>
+      <button id="update-button" type="button">Update now</button>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="Main">
+      <a href="#/" data-tab="home"><span aria-hidden="true">🏠</span>Home</a>
+      <a href="#/tools" data-tab="tools"><span aria-hidden="true">🧰</span>Tools</a>
+    </nav>
   </div>
 
   <noscript>This app needs JavaScript turned on.</noscript>

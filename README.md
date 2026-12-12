@@ -26,8 +26,11 @@ another one (with a comma between them), and change the words.
 | `minutes` | `min` and `max`. Use `60` for an hour or more |
 | `places` | Any of `home`, `car`, `outside`, `out` |
 | `supplies` | `[]` for nothing, or `paper`, `cards` |
-| `tools` | Any of `deck`, `score`, `timer`, `first`, `teams` |
+| `tools` | Any of `deck`, `score`, `timer`, `first`, `teams`, `dice`, `coin` |
 | `deck` | Only with the `deck` tool: a file name in `data/decks`, without `.json` |
+| `timer` | Optional: seconds to set the timer to, such as `60` |
+| `scoreBy` | Optional: `teams` or `players` |
+| `play` | Optional: `turns` shows the cards in timed team turns with scores |
 
 Cards live in `data/decks`. Add a new line to the list, in quotes, with a comma
 between cards. The preparation step below finds most mistakes and says where
@@ -69,7 +72,7 @@ they are.
 
 - [x] 1. App shell, install, offline and hosting: https://troypoll-cyber.github.io/game-on-family/
 - [x] 2. Game format, home, filters, game screen and card decks, with 5 games
-- [ ] 3. Scorekeeper, timer and pickers
+- [x] 3. Scorekeeper, timer, pickers, dice, coin and timed team turns
 - [ ] 4. Family streak, Memory Log, export and import
 - [ ] 5. Special game screens
 - [ ] 6. All 50 games and every deck

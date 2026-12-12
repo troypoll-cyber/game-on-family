@@ -7,13 +7,26 @@ import { renderGame } from './game.js';
 import { renderHome } from './home.js';
 import { renderList } from './list.js';
 import { setUpOffline } from './offline.js';
+import { clockText, isGameTimer, isRunning, timeLeft, watchTimer } from './timer.js';
+import { renderCoin, renderDice } from './tools/chance.js';
+import { renderFirst } from './tools/first.js';
+import { renderTools } from './tools/list.js';
+import { renderPlayers } from './tools/players.js';
+import { renderScore } from './tools/score.js';
+import { renderTeams } from './tools/teams.js';
+import { renderTimer } from './tools/timer.js';
 
 const SPLASH_MS = 1100;
 const root = document.getElementById('app');
 
 // Each screen returns false if it can't find what was asked for. It may return
 // a function, which runs when someone leaves the screen.
-const screens = { '': renderHome, games: renderList, game: renderGame, deck: renderDeck };
+const toolScreens = {
+  score: renderScore, timer: renderTimer, first: renderFirst, teams: renderTeams,
+  dice: renderDice, coin: renderCoin, players: renderPlayers,
+};
+const renderTool = (root, context) => (toolScreens[context.id] ?? (() => false))(root, context);
+const screens = { '': renderHome, games: renderList, game: renderGame, deck: renderDeck, tools: renderTools, tool: renderTool };
 
 let config;
 let cleanUp = null;
@@ -52,7 +65,13 @@ async function showScreen() {
 
   const [path, search] = location.hash.replace(/^#\/?/, '').split('?');
   const [name, id] = path.split('/');
-  document.body.dataset.screen = name || 'home';
+  const screenName = name || 'home';
+  document.body.dataset.screen = screenName;
+  document.querySelectorAll('[data-tab]').forEach((tab) => {
+    if (tab.dataset.tab === screenName) tab.setAttribute('aria-current', 'page');
+    else tab.removeAttribute('aria-current');
+  });
+  paintTimerPill();
 
   const isCurrent = () => thisVisit === visit;
   let result;
@@ -83,6 +102,15 @@ async function showScreen() {
   }
 }
 
+// A running timer stays visible on every screen but its own.
+function paintTimerPill() {
+  const pill = document.getElementById('timer-pill');
+  const show = isRunning() && !isGameTimer() && !location.hash.startsWith('#/tool/timer');
+  pill.hidden = !show;
+  document.body.classList.toggle('timer-showing', show);
+  if (show) pill.textContent = clockText(timeLeft());
+}
+
 function hideSplash() {
   const splash = document.getElementById('splash');
   splash.classList.add('leaving');
@@ -96,6 +124,7 @@ document.querySelectorAll('[data-app-tagline]').forEach((el) => { el.textContent
 history.scrollRestoration = 'manual';
 window.addEventListener('scroll', () => scrollSpots.set(depth, window.scrollY), { passive: true });
 window.addEventListener('hashchange', showScreen);
+watchTimer(paintTimerPill);
 document.addEventListener('click', (event) => {
   if (event.target.closest('[data-back]')) goBack();
 });

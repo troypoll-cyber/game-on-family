@@ -38,6 +38,10 @@ foreach ($game in $games) {
     foreach ($mode in $game.modes) { if ($mode -notin $modes.id) { $problems += "$name uses an unknown mode: $mode" } }
     foreach ($place in $game.places) { if ($place -notin 'home', 'car', 'outside', 'out') { $problems += "$name uses an unknown place: $place" } }
     foreach ($item in $game.supplies) { if ($item -notin 'paper', 'cards') { $problems += "$name uses an unknown supply: $item" } }
+    foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin') { $problems += "$name uses an unknown tool: $tool" } }
+    if ($game.scoreBy -and $game.scoreBy -notin 'players', 'teams') { $problems += "$name needs scoreBy to be players or teams." }
+    if ($null -ne $game.timer -and $game.timer -isnot [int]) { $problems += "$name needs a timer in whole seconds." }
+    if ($game.play -and ($game.play -ne 'turns' -or -not $game.deck)) { $problems += "$name has a play setting that won't work. Use turns, with a deck." }
     if ('deck' -in $game.tools -and -not $game.deck) { $problems += "$name has the deck tool but doesn't say which deck." }
     if ($game.deck -and -not (Test-Path (Join-Path $root "data/decks/$($game.deck).json"))) { $problems += "$name uses a missing deck: $($game.deck)" }
 }

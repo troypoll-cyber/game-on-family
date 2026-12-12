@@ -2,7 +2,7 @@
   "name": "Charades words",
   "type": "word",
   "secret": true,
-  "cover": "Pass the phone to whoever is acting. Everyone else, no peeking!",
+  "cover": "Pass the phone to whoever is acting. No peeking!",
   "groups": [
     {
       "name": "Easy",

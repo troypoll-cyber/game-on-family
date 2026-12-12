@@ -11,16 +11,16 @@
     "supplies": [],
     "win": "Your team guesses the most words from silent acting.",
     "setup": [
-      "Split into two teams. With 3 players, skip teams and take turns acting for everyone.",
+      "Split into two teams. Only 3 of you? Tap Scores, choose Players, and take turns acting for everyone.",
       "Agree on how many turns each person gets. Two is a good start.",
-      "Open the word deck and pick a level: easy, medium or tricky."
+      "Tap Play and pick a level: easy, medium or tricky."
     ],
     "steps": [
       "One player takes the phone and peeks at the word. No one else looks.",
-      "Start a 60-second turn. The actor acts out the word with no talking, no sounds and no pointing at things in the room.",
+      "Start the 60-second turn. The actor acts out the word with no talking, no sounds and no pointing at things in the room.",
       "Teammates shout guesses. The other team watches and enjoys the show.",
-      "Right guess? Score 1 point and go to the next word. Keep going until time is up.",
-      "Pass the phone to the other team and swap roles.",
+      "Right guess? Tap Got it for 1 point and act out the next word. Stuck? Tap Skip. Keep going until time is up.",
+      "Check the words together, then pass the phone to the other team.",
       "When everyone has had their turns, the team with the most points wins."
     ],
     "variations": [
@@ -28,8 +28,11 @@
       "All together: no teams. Whoever guesses the word acts next.",
       "Double trouble: two people act out the same word together."
     ],
-    "tools": ["deck", "timer", "score", "teams"],
-    "deck": "charades"
+    "tools": ["deck", "score", "teams"],
+    "deck": "charades",
+    "play": "turns",
+    "timer": 60,
+    "scoreBy": "teams"
   },
   {
     "id": "would-you-rather",
