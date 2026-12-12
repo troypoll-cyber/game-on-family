@@ -23,6 +23,13 @@ export const store = {
       console.warn('Could not save', key, error);
     }
   },
+  keys: () => Object.keys(localStorage).filter((key) => key.startsWith(PREFIX)).map((key) => key.slice(PREFIX.length)),
+  all() {
+    return Object.fromEntries(this.keys().map((key) => [key, this.get(key, null)]));
+  },
+  clear() {
+    this.keys().forEach((key) => localStorage.removeItem(PREFIX + key));
+  },
 };
 
 export const randomItem = (items) => items[Math.floor(Math.random() * items.length)];

@@ -10,7 +10,8 @@ Open `app.webmanifest` and edit the first three settings:
 - `short_name`: the name under the phone icon (keep it under about 12 letters)
 - `description`: the tagline
 
-Then publish again (below).
+Then publish again (below). Anyone can also change the name and tagline for just
+their own phone in the app's Settings.
 
 ## Add or change a game
 
@@ -73,7 +74,7 @@ they are.
 - [x] 1. App shell, install, offline and hosting: https://troypoll-cyber.github.io/game-on-family/
 - [x] 2. Game format, home, filters, game screen and card decks, with 5 games
 - [x] 3. Scorekeeper, timer, pickers, dice, coin and timed team turns
-- [ ] 4. Family streak, Memory Log, export and import
+- [x] 4. Family streak, Memory Log with photos, Settings, export and import
 - [ ] 5. Special game screens
 - [ ] 6. All 50 games and every deck
 - [ ] 7. Airplane mode test on real phones

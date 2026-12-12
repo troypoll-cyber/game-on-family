@@ -1,12 +1,16 @@
 // Starts the app and moves between screens. The part of the address after #
 // says which screen to show, such as #/game/charades.
+import { closeQuestions, say } from './ask.js';
 import { loadConfig } from './config.js';
 import { loadData } from './data.js';
 import { renderDeck } from './deck.js';
 import { renderGame } from './game.js';
 import { renderHome } from './home.js';
 import { renderList } from './list.js';
+import { loadMemories } from './memories.js';
 import { setUpOffline } from './offline.js';
+import { renderSettings } from './settings.js';
+import { renderLog, renderStreak } from './streak.js';
 import { clockText, isGameTimer, isRunning, timeLeft, watchTimer } from './timer.js';
 import { renderCoin, renderDice } from './tools/chance.js';
 import { renderFirst } from './tools/first.js';
@@ -26,7 +30,10 @@ const toolScreens = {
   dice: renderDice, coin: renderCoin, players: renderPlayers,
 };
 const renderTool = (root, context) => (toolScreens[context.id] ?? (() => false))(root, context);
-const screens = { '': renderHome, games: renderList, game: renderGame, deck: renderDeck, tools: renderTools, tool: renderTool };
+const screens = {
+  '': renderHome, games: renderList, game: renderGame, deck: renderDeck, tools: renderTools, tool: renderTool,
+  streak: renderStreak, log: renderLog, settings: renderSettings,
+};
 
 let config;
 let cleanUp = null;
@@ -53,6 +60,7 @@ async function showScreen() {
   const thisVisit = ++visit;
   cleanUp?.();
   cleanUp = null;
+  closeQuestions();
 
   // Number each step, so Back knows whether there is anywhere to go back to.
   const returning = history.state?.depth !== undefined;
@@ -77,7 +85,7 @@ async function showScreen() {
   let result;
   try {
     result = await (screens[name] ?? (() => false))(root, {
-      id: decodeURIComponent(id ?? ''), query: new URLSearchParams(search), config, go, isCurrent,
+      id: decodeURIComponent(id ?? ''), query: new URLSearchParams(search), config, go, goBack, isCurrent,
     });
   } catch (error) {
     console.error('Could not show this screen', error);
@@ -131,6 +139,8 @@ document.addEventListener('click', (event) => {
 
 try {
   await loadData();
+  // The games still work if this phone won't open its database.
+  await loadMemories().catch((error) => console.error('Could not open the Memory Log', error));
   await showScreen();
 } catch (error) {
   console.error('Could not load the games', error);
@@ -142,4 +152,9 @@ try {
     </div>`;
 }
 setTimeout(hideSplash, SPLASH_MS);
+const waiting = sessionStorage.getItem('game-on:message');
+if (waiting) {
+  sessionStorage.removeItem('game-on:message');
+  say(waiting);
+}
 setUpOffline();

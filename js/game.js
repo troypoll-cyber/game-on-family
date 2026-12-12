@@ -1,6 +1,7 @@
 // One game's rules. Every game uses this same layout.
 import { findGame, findMode } from './data.js';
 import { pickGame, matchingGames } from './filters.js';
+import { finishGame } from './finish.js';
 import { findTool } from './tools/list.js';
 import { backButton, esc } from './util.js';
 import { ageWords, placeWords, playerWords, supplyWords, timeWords } from './words.js';
@@ -47,7 +48,12 @@ export function renderGame(root, { id, query, go }) {
       ${game.tools.includes('deck') ? '' : '<p class="look-up">Everyone know the rules? Put the phone down and play.</p>'}
       ${game.variations.length ? `<h2>Mix it up</h2><ul>${items(game.variations)}</ul>` : ''}
     </article>
-    ${toolButtons ? `<nav class="action-bar tool-bar" aria-label="Tools for this game">${toolButtons}</nav>` : ''}`;
+    <nav class="action-bar tool-bar" aria-label="Tools for this game">
+      ${toolButtons}
+      <button type="button" class="tool-button" id="done"><span aria-hidden="true">🎉</span>We played</button>
+    </nav>`;
+
+  root.querySelector('#done').addEventListener('click', () => finishGame(game));
 
   root.querySelector('#again')?.addEventListener('click', () => {
     const next = pickGame(pickedFrom);

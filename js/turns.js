@@ -1,7 +1,8 @@
 // Timed team turns with a deck: word, countdown and score on one screen.
 // A game uses this when its data has "play": "turns".
 import { cardHtml, levelChips, openDeck } from './cards.js';
-import { addPoints, getBoard, makeTeams, newBoard, setTurn } from './scores.js';
+import { finishGame } from './finish.js';
+import { addPoints, getBoard, makeTeams, newBoard, setTurn, zeroScores } from './scores.js';
 import { clockText, resetTimer, setTimer, startTimer, timeLeft, watchTimer } from './timer.js';
 import { backButton, esc } from './util.js';
 
@@ -45,7 +46,10 @@ export function renderTurns(root, { game, deck, color }) {
             <span>${esc(s.name)}</span><strong>${s.score}</strong>
           </button>`).join('')}
       </div>
-      <div class="deck-actions"><button type="button" class="pick-button" data-do="start">Start ${seconds} seconds</button></div>`;
+      <div class="deck-actions">
+        ${board.log.length ? '<button type="button" class="second-button" data-do="finish">Finish</button>' : ''}
+        <button type="button" class="pick-button" data-do="start">Start ${seconds} seconds</button>
+      </div>`;
     box.querySelectorAll('[data-group]').forEach((chip) => {
       chip.setAttribute('aria-pressed', String(Number(chip.dataset.group) === cards.group));
     });
@@ -88,6 +92,12 @@ export function renderTurns(root, { game, deck, color }) {
     draw();
   }
 
+  async function endGame() {
+    if (!await finishGame(game, board)) return;
+    board = zeroScores(game.id);
+    if (!left) draw();
+  }
+
   screen.addEventListener('click', (event) => {
     const button = event.target.closest('button');
     if (!button || button.dataset.back !== undefined) return;
@@ -109,6 +119,9 @@ export function renderTurns(root, { game, deck, color }) {
       const word = words[Number(dataset.word)];
       word.got = !word.got;
       board = addPoints(game.id, board.turn, word.got ? 1 : -1);
+    } else if (dataset.do === 'finish') {
+      endGame();
+      return;
     } else if (dataset.do === 'next') {
       board = setTurn(game.id, (board.turn + 1) % board.sides.length);
       stage = 'ready';

@@ -1,5 +1,6 @@
 // Scorekeeper for saved players or teams.
 import { findGame } from '../data.js';
+import { finishGame } from '../finish.js';
 import { drawWhoIsPlaying, playingNow } from '../players.js';
 import { addPoints, getBoard, makeTeams, newBoard, removeBoard, undoPoints, zeroScores } from '../scores.js';
 import { esc, store } from '../util.js';
@@ -75,11 +76,14 @@ export function renderScore(root, { query }) {
           <span>Count by</span>
           ${STEPS.map((n) => `<button type="button" class="chip" data-step="${n}">${n}</button>`).join('')}
         </div>
-        <button type="button" class="quiet-button" id="change">Change who's playing</button>
+        <div class="quiet-row">
+          <button type="button" class="quiet-button" id="reset">Set scores to 0</button>
+          <button type="button" class="quiet-button" id="change">Change who's playing</button>
+        </div>
       </div>
       <div class="action-bar">
-        <button type="button" class="second-button half" id="undo">Undo</button>
-        <button type="button" class="second-button half" id="reset">New game</button>
+        <button type="button" class="second-button" id="undo">Undo</button>
+        <button type="button" class="pick-button" id="finish">Finish game</button>
       </div>`;
 
     const draw = () => {
@@ -102,6 +106,11 @@ export function renderScore(root, { query }) {
     root.querySelector('#undo').addEventListener('click', () => { undoPoints(key); draw(); });
     root.querySelector('#reset').addEventListener('click', () => {
       if (okToClear('Set every score back to 0?')) { zeroScores(key); draw(); }
+    });
+    root.querySelector('#finish').addEventListener('click', async () => {
+      if (!await finishGame(game, getBoard(key))) return;
+      zeroScores(key);
+      if (root.querySelector('#finish')) draw();
     });
     root.querySelector('#change').addEventListener('click', () => {
       if (okToClear('Changing players clears these scores. Go ahead?')) { removeBoard(key); setUp(); }

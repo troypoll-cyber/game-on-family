@@ -2,6 +2,7 @@ import { modes, games } from './data.js';
 import { clearFilters, describeFilters, pickGame } from './filters.js';
 import { setUpInstall } from './install.js';
 import { paintOfflineStatus } from './offline.js';
+import { streakCard } from './streak.js';
 import { esc } from './util.js';
 
 const ticks = Array.from({ length: 12 }, (_, i) =>
@@ -59,6 +60,7 @@ export function renderHome(root, { config, go }) {
       </div>
     </header>
     <div class="below">
+      ${streakCard()}
       <nav class="mode-tiles" aria-label="Kinds of games">${modes.map(modeTile).join('')}</nav>
       <section class="install" id="install" hidden></section>
       <p class="offline" id="offline-status" role="status"></p>
