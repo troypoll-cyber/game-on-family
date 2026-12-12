@@ -45,7 +45,7 @@ Then publish again (below).
 
 ## Build progress
 
-- [x] 1. App shell, install and offline (hosting still to switch on)
+- [x] 1. App shell, install, offline and hosting: https://troypoll-cyber.github.io/game-on-family/
 - [ ] 2. Game format, home, filters and game screen with 5 games
 - [ ] 3. Scorekeeper, timer and pickers
 - [ ] 4. Family streak, Memory Log, export and import
