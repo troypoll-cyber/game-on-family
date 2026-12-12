@@ -86,4 +86,4 @@ they are.
 - [x] 6a. Card games and the rest of the family games
 - [x] 6b. The rest of the road trip, dinner table and party games
 - [x] 6c. Date night games and the joke decks
-- [ ] 7. Airplane mode test on real phones
+- [x] 7. Airplane mode test on real phones
