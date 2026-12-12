@@ -8,7 +8,7 @@ import { ageWords, placeWords, playerWords, supplyWords, timeWords } from './wor
 
 function toolButton(game, id) {
   if (id === 'deck') {
-    return `<a class="tool-button main" href="#/deck/${esc(game.id)}"><span aria-hidden="true">🃏</span>${game.play === 'turns' ? 'Play' : 'Cards'}</a>`;
+    return `<a class="tool-button main" href="#/deck/${esc(game.id)}"><span aria-hidden="true">🃏</span>${game.play ? 'Play' : 'Cards'}</a>`;
   }
   if (id === 'play') {
     return `<a class="tool-button main" href="#/play/${esc(game.id)}"><span aria-hidden="true">▶️</span>Play</a>`;

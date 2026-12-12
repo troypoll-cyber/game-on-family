@@ -34,4 +34,25 @@ export const store = {
 
 export const randomItem = (items) => items[Math.floor(Math.random() * items.length)];
 
+export function shuffle(list) {
+  const mixed = [...list];
+  for (let i = mixed.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [mixed[i], mixed[j]] = [mixed[j], mixed[i]];
+  }
+  return mixed;
+}
+
+// Makes a word as big as its card allows, without splitting it.
+export function fitText(word) {
+  const card = word.parentElement;
+  const { paddingTop, paddingBottom } = getComputedStyle(card);
+  const tallest = card.clientHeight - parseFloat(paddingTop) - parseFloat(paddingBottom);
+  let size = 220;
+  do {
+    size *= 0.94;
+    word.style.fontSize = `${size}px`;
+  } while (size > 22 && (word.scrollWidth > word.clientWidth || word.offsetHeight > tallest));
+}
+
 export const backButton = '<button type="button" class="back" data-back>Back</button>';

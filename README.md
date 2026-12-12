@@ -31,10 +31,11 @@ another one (with a comma between them), and change the words.
 | `deck` | Only with the `deck` tool: a file name in `data/decks`, without `.json` |
 | `timer` | Optional: seconds to set the timer to, such as `60` |
 | `scoreBy` | Optional: `teams` or `players` |
-| `play` | Optional: `turns` shows the cards in timed team turns with scores. Some games have a special screen: `plates`, `alphabet`, `fancy`, `bingo` |
+| `play` | Optional: `turns` shows the cards in timed team turns with scores, and `tilt` is the same with the phone on a forehead. Some games have a special screen: `plates`, `alphabet`, `fancy`, `bingo`, `fishbowl`, `potato`, `werewolf` |
 
 Bingo squares are in `data/bingo.json`, and the fancy car brands and points are in
-`data/fancy-cars.json`. Cards live in `data/decks`. Add a new line to the list, in quotes, with a comma
+`data/fancy-cars.json`. The Werewolf roles and story are in `data/werewolf.json`.
+Cards live in `data/decks`. Add a new line to the list, in quotes, with a comma
 between cards. The preparation step below finds most mistakes and says where
 they are.
 
@@ -77,6 +78,6 @@ they are.
 - [x] 3. Scorekeeper, timer, pickers, dice, coin and timed team turns
 - [x] 4. Family streak, Memory Log with photos, Settings, export and import
 - [x] 5a. Car games: Plate Hunt, Alphabet Hunt, Fancy Cars, Road Trip Bingo
-- [ ] 5b. Forehead Guess, Fishbowl, Werewolf, Hot Potato
+- [x] 5b. Forehead Guess, Fishbowl, Werewolf, Hot Potato
 - [ ] 6. All 50 games and every deck
 - [ ] 7. Airplane mode test on real phones

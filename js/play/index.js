@@ -3,9 +3,15 @@ import { findGame, findMode } from '../data.js';
 import { renderAlphabet } from './alphabet.js';
 import { renderBingo } from './bingo.js';
 import { renderFancy } from './fancy.js';
+import { renderFishbowl } from './fishbowl.js';
 import { renderPlates } from './plates.js';
+import { renderPotato } from './potato.js';
+import { renderWerewolf } from './werewolf.js';
 
-const playScreens = { plates: renderPlates, alphabet: renderAlphabet, fancy: renderFancy, bingo: renderBingo };
+const playScreens = {
+  plates: renderPlates, alphabet: renderAlphabet, fancy: renderFancy, bingo: renderBingo,
+  fishbowl: renderFishbowl, potato: renderPotato, werewolf: renderWerewolf,
+};
 
 export function renderPlay(root, context) {
   const game = findGame(context.id);

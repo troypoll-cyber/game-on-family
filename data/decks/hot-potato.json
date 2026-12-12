@@ -1,0 +1,18 @@
+{
+  "name": "Hot Potato categories",
+  "type": "word",
+  "secret": false,
+  "cover": "",
+  "cards": [
+    "Animals", "Colors", "Fruits", "Vegetables", "Pizza toppings",
+    "Ice cream flavors", "Breakfast foods", "Sandwich fillings", "Things you drink", "Desserts",
+    "Things in the fridge", "Things in a bathroom", "Things in a backpack", "Things with wheels", "Things that fly",
+    "Things that are cold", "Things that are hot", "Things that are round", "Things that are green", "Things that are sticky",
+    "Things that make noise", "Things that smell bad", "Things at the beach", "Things at a birthday party", "Things you pack for a trip",
+    "Things you plug in", "Things you wear on your head", "Sports", "Board and card games", "Musical instruments",
+    "Songs everyone knows", "Movies", "Cartoon characters", "Superheroes", "Books and stories",
+    "Jobs", "School subjects", "Farm animals", "Sea creatures", "Bugs",
+    "Zoo animals", "States", "Cities", "Countries", "Holidays and special days",
+    "Parts of the body", "Girls' names", "Boys' names", "Chores", "Excuses for being late"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Forehead Guess words",
+  "type": "word",
+  "secret": true,
+  "cover": "Pass the phone to the guesser. They hold it on their forehead, screen facing out.",
+  "groups": [
+    {
+      "name": "Animals",
+      "cards": [
+        "Elephant", "Giraffe", "Penguin", "Kangaroo", "Octopus", "Butterfly", "Crocodile", "Hippo", "Flamingo", "Squirrel",
+        "Hedgehog", "Dolphin", "Shark", "Jellyfish", "Owl", "Parrot", "Peacock", "Rooster", "Goat", "Sheep",
+        "Cow", "Pig", "Horse", "Donkey", "Zebra", "Lion", "Tiger", "Cheetah", "Gorilla", "Monkey",
+        "Sloth", "Koala", "Panda", "Polar bear", "Wolf", "Fox", "Raccoon", "Skunk", "Beaver", "Moose",
+        "Camel", "Llama", "Rabbit", "Hamster", "Turtle", "Frog", "Snake", "Lobster", "Snail", "Bumblebee"
+      ]
+    },
+    {
+      "name": "Food",
+      "cards": [
+        "Pizza", "Spaghetti", "Hamburger", "Hot dog", "Taco", "Pancakes", "Waffle", "Bacon", "Scrambled eggs", "Cereal",
+        "Popcorn", "Pretzel", "Potato chips", "French fries", "Ice cream cone", "Birthday cake", "Doughnut", "Cookie", "Brownie", "Cupcake",
+        "Marshmallow", "Lollipop", "Chocolate", "Jelly beans", "Peanut butter", "Grilled cheese", "Meatball", "Sushi", "Salad", "Soup",
+        "Corn on the cob", "Broccoli", "Carrot", "Onion", "Mushroom", "Pumpkin", "Pickle", "Avocado", "Banana", "Watermelon",
+        "Pineapple", "Strawberry", "Coconut", "Lemon", "Cherry", "Grapes", "Milkshake", "Lemonade", "Hot chocolate", "Ketchup"
+      ]
+    },
+    {
+      "name": "Around the house",
+      "cards": [
+        "Toothbrush", "Pillow", "Blanket", "Bathtub", "Toilet paper", "Mirror", "Hair dryer", "Shampoo", "Towel", "Soap",
+        "Couch", "Lamp", "Remote control", "Bookshelf", "Clock", "Candle", "Vacuum cleaner", "Broom", "Trash can", "Laundry basket",
+        "Washing machine", "Iron", "Coat hanger", "Umbrella", "Shoelace", "Backpack", "Doorbell", "Key", "Window", "Curtains",
+        "Stairs", "Ladder", "Hammer", "Flashlight", "Light bulb", "Extension cord", "Refrigerator", "Toaster", "Microwave", "Blender",
+        "Frying pan", "Dishwasher", "Teapot", "Spoon", "Scissors", "Tape", "Crayon", "Calendar", "Garden hose", "Mailbox"
+      ]
+    },
+    {
+      "name": "Jobs and people",
+      "cards": [
+        "Firefighter", "Police officer", "Teacher", "Doctor", "Dentist", "Nurse", "Vet", "Farmer", "Chef", "Baker",
+        "Waiter", "Barber", "Mail carrier", "Bus driver", "Pilot", "Astronaut", "Scientist", "Detective", "Judge", "Lifeguard",
+        "Librarian", "Janitor", "Plumber", "Electrician", "Carpenter", "Painter", "Photographer", "Movie star", "Singer", "Drummer",
+        "Magician", "Clown", "Ballerina", "Cowboy", "Pirate", "Ninja", "Knight", "Queen", "Superhero", "Wizard",
+        "Mermaid", "Vampire", "Zombie", "Caveman", "Referee", "Cheerleader", "Race car driver", "Babysitter", "Grandma", "Newborn baby"
+      ]
+    },
+    {
+      "name": "Places",
+      "cards": [
+        "Beach", "Zoo", "Library", "Hospital", "Airport", "Grocery store", "Movie theater", "School bus", "Playground", "Swimming pool",
+        "Farm", "Circus", "Museum", "Castle", "Haunted house", "Campground", "Desert", "Jungle", "Volcano", "Waterfall",
+        "Cave", "Island", "The moon", "North Pole", "Igloo", "Treehouse", "Lighthouse", "Submarine", "Elevator", "Parking lot",
+        "Car wash", "Gas station", "Train station", "Bowling alley", "Ice rink", "Water park", "Roller coaster", "Football stadium", "Golf course", "Gym",
+        "Bakery", "Pet store", "Toy store", "Hair salon", "Fire station", "Courtroom", "Bank", "Hotel", "Attic", "Classroom"
+      ]
+    },
+    {
+      "name": "Act it out",
+      "cards": [
+        "Brushing your teeth", "Riding a bike", "Walking the dog", "Changing a diaper", "Mowing the lawn", "Washing dishes", "Playing the piano", "Playing guitar", "Conducting a band", "Taking a selfie",
+        "Swimming", "Surfing", "Skiing", "Ice skating", "Bowling", "Golfing", "Fishing", "Boxing", "Karate", "Yoga",
+        "Jumping rope", "Lifting weights", "Shooting a basketball", "Swinging a bat", "Climbing a ladder", "Rowing a boat", "Flying a kite", "Blowing bubbles", "Juggling", "Hula hooping",
+        "Sneezing", "Snoring", "Crying", "Laughing", "Tiptoeing", "Moonwalking", "Arm wrestling", "Giving a high five", "Blowing out candles", "Opening a present",
+        "Flipping pancakes", "Eating spaghetti", "Painting a wall", "Building a snowman", "Having a snowball fight", "Putting on socks", "Tying a shoe", "Looking for lost keys", "Stepping on a toy brick", "Driving a car"
+      ]
+    }
+  ]
+}

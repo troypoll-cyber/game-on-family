@@ -528,7 +528,7 @@ input {
 @media (prefers-reduced-motion: reduce) {
   .first-visit .watch-hand { animation: none; }
   .splash, .coin, .finger { transition: none; }
-  .flash { animation: none; }
+  .flash, .potato { animation: none; }
   .paper { display: none; }
 }
 
@@ -656,6 +656,39 @@ label.second-button:focus-within { outline: 4px solid var(--focus); outline-offs
 .paper i { position: absolute; top: -2rem; width: .9rem; height: 1.4rem; border: 2px solid var(--ink); animation: fall 3s linear infinite; }
 @keyframes fall { to { transform: translateY(110vh) rotate(720deg); } }
 
+/* Forehead Guess, Hot Potato, Fishbowl and Werewolf */
+.on-turn { height: 100dvh; min-height: 0; }
+.on-turn .card { min-height: 0; overflow: hidden; }
+.fitted { flex: none; overflow-wrap: normal; }
+.no-buttons .back { visibility: hidden; }
+.no-buttons .turn-clock { margin-inline: auto; }
+.count-down { min-height: 1em; font-size: 8rem; font-weight: 900; line-height: 1; }
+.card.big-answer.got { background: #19B37D; }
+.card.big-answer.pass { background: var(--ink); color: #FFFFFF; }
+
+.potato-screen { --accent: var(--orange); }
+.potato { font-size: 9rem; line-height: 1; animation: wobble .6s ease-in-out infinite alternate; }
+@keyframes wobble { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+.potato-list { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.potato-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.5rem; padding: .25rem 1.25rem; border-radius: 1.25rem; background: var(--side); color: var(--ink); font-size: 1.4rem; font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; }
+.potato-list .out { background: var(--panel); color: var(--text); text-decoration: line-through; }
+.potato-list strong { display: flex; flex: none; gap: .35rem; }
+.potato-list i { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 3px solid currentColor; border-radius: .6rem; font-style: normal; font-weight: 900; opacity: .35; }
+.potato-list .got { border-color: var(--ink); background: var(--ink); color: #FFFFFF; opacity: 1; }
+
+.who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.who-grid button { min-width: 0; min-height: 4.25rem; padding: .4rem; border: 5px solid transparent; border-radius: 1.1rem; background: var(--side); color: var(--ink); font-size: 1.3rem; line-height: 1.1; overflow-wrap: anywhere; }
+.who-grid button[aria-pressed="true"] { border-color: #FFFFFF; box-shadow: 0 0 0 4px var(--ink), 0 0 0 8px var(--sun); }
+.covered { --focus: #FFFFFF; }
+
+.bowl-name label { display: block; margin-bottom: .4rem; font-weight: 800; }
+.problem:not(:empty) { padding: 1rem; border-radius: 1rem; background: var(--orange); color: var(--ink); font-weight: 800; }
+
+.night { background: #041A1D; color: #FFFFFF; --text: #FFFFFF; --button: var(--sun); --button-text: var(--ink); --focus: #FFFFFF; }
+.role-icon { font-size: 5rem; line-height: 1.1; }
+.role-text { font-size: 1.4rem; font-weight: 700; line-height: 1.3; }
+.role-list { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; font-size: 1.3rem; font-weight: 700; }
+
 @media (orientation: landscape) and (max-height: 520px) {
   .mode-tiles { grid-template-columns: repeat(3, 1fr); }
   .bar-header { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; padding-top: calc(.4rem + env(safe-area-inset-top)); padding-bottom: .6rem; }
@@ -678,6 +711,10 @@ label.second-button:focus-within { outline: 4px solid var(--focus); outline-offs
   .score-strip button::before { margin: 0; }
   .score-strip strong { font-size: 1.4rem; }
   .plate-map { width: min(100%, 24rem); }
+  .count-down { font-size: 4rem; }
+  .potato { font-size: 5rem; }
+  .role-icon { font-size: 2.5rem; }
+  .who-grid { grid-template-columns: repeat(4, 1fr); }
   .plate-list { grid-template-columns: repeat(3, 1fr); }
   .letter-list:not(.alone) { grid-template-columns: repeat(3, 1fr); }
   .letter-card, .alone .letter-card { min-height: 10rem; }

@@ -281,5 +281,142 @@
     ],
     "tools": ["play"],
     "play": "bingo"
+  },
+  {
+    "id": "forehead-guess",
+    "name": "Forehead Guess",
+    "icon": "🙈",
+    "modes": ["family", "party"],
+    "age": 8,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 15, "max": 30 },
+    "places": ["home", "outside", "out"],
+    "supplies": [],
+    "win": "Guess the most words on your own forehead.",
+    "setup": [
+      "Split into two teams. Only a few of you? Tap Scores and choose Players.",
+      "Tap Play and pick a kind of word.",
+      "On an iPhone, say yes when it asks to use motion. That's how it feels the phone tilt."
+    ],
+    "steps": [
+      "The guesser holds the phone on their forehead with the screen facing out. They can't look!",
+      "Teammates see the word and give clues. Talk, act or make sounds, but don't say any part of the word.",
+      "Right guess? The guesser tilts the phone down toward the floor for 1 point.",
+      "Stuck? Tilt it up toward the ceiling to pass.",
+      "Hold the phone upright again to see the next word. Keep going until time is up.",
+      "Check the words together, then the other team takes a turn."
+    ],
+    "variations": [
+      "No tilting: choose Tap buttons, and a friend taps for the guesser.",
+      "Little ones: use Animals and let everyone make the sounds.",
+      "Silent clues: act everything out with no talking."
+    ],
+    "tools": ["deck", "score", "teams"],
+    "deck": "forehead-guess",
+    "play": "tilt",
+    "timer": 60,
+    "scoreBy": "teams"
+  },
+  {
+    "id": "hot-potato",
+    "name": "Hot Potato",
+    "icon": "🥔",
+    "modes": ["family", "party"],
+    "age": 4,
+    "players": { "min": 3, "max": null },
+    "minutes": { "min": 5, "max": 15 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Be the last one without all three letters: H, O, T.",
+    "setup": [
+      "Sit or stand in a circle, close enough to hand the phone to each other.",
+      "Tap Play and choose who's playing.",
+      "Choose Just pass it, or Name something first for a harder game."
+    ],
+    "steps": [
+      "Tap Start passing. The phone starts to tick, and nobody knows when it will buzz.",
+      "Hand the phone to the next person, one at a time. No throwing!",
+      "Playing with categories? Name something that fits before you pass it. No repeats.",
+      "When it buzzes, whoever is holding it gets a letter. Tap their name.",
+      "Get all three letters, H-O-T, and you're out.",
+      "The last one still in wins."
+    ],
+    "variations": [
+      "No one is out: play five rounds, and the fewest letters wins. Good for little ones.",
+      "Switch it up: change direction every time someone says \"Hot!\"",
+      "Silly pass: pass it with your elbows, behind your back or standing on one foot."
+    ],
+    "tools": ["play"],
+    "deck": "hot-potato",
+    "play": "potato"
+  },
+  {
+    "id": "fishbowl",
+    "name": "Fishbowl",
+    "icon": "🐠",
+    "modes": ["party"],
+    "age": 8,
+    "players": { "min": 4, "max": null },
+    "minutes": { "min": 30, "max": 60 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Guess the most names across all three rounds.",
+    "setup": [
+      "Tap Play and choose who's playing. The phone makes two teams.",
+      "Pass the phone around. Everyone secretly adds famous people, real or made up.",
+      "Pick names most of the group will know. The same names come back in every round."
+    ],
+    "steps": [
+      "One player takes the phone and gives clues to their own team for 60 seconds.",
+      "Round 1: describe the person. Say anything except the name or any part of it.",
+      "Round 2: say just one word for each name.",
+      "Round 3: act it out with no talking and no sounds.",
+      "Tap Got it for each right guess, or Skip to come back to a name later.",
+      "When the bowl is empty, every name goes back in for the next round.",
+      "After round 3, the team with the most points wins."
+    ],
+    "variations": [
+      "Family bowl: add people you all know instead of famous ones.",
+      "Round 4: give clues from under a blanket.",
+      "Mixed ages: pair a younger player with a grown-up when adding names and giving clues."
+    ],
+    "tools": ["play"],
+    "play": "fishbowl",
+    "timer": 60
+  },
+  {
+    "id": "werewolf",
+    "name": "Werewolf",
+    "icon": "🐺",
+    "modes": ["party"],
+    "age": 8,
+    "players": { "min": 5, "max": 16 },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "The village finds every werewolf, or the werewolves outnumber the village.",
+    "setup": [
+      "Sit in a circle where everyone can reach the middle.",
+      "Tap Play and choose who's playing. The phone can tell the story, or one of you can read it and not play.",
+      "Pass the phone around so each person can secretly see their role."
+    ],
+    "steps": [
+      "Night: everyone closes their eyes. The phone calls each role to wake up, one at a time.",
+      "The werewolves silently choose someone to chase out of the village.",
+      "The seer picks one person and learns if they are a werewolf.",
+      "The healer picks one person to keep safe.",
+      "Morning: everyone opens their eyes and finds out who is gone. Players who are out stay quiet.",
+      "Talk it over. Anyone can say anything, even things that aren't true!",
+      "Count to three and all point at who you think is a werewolf. Most votes is out. A tie means nobody goes.",
+      "Keep going until every werewolf is out or the werewolves are half of the players left."
+    ],
+    "variations": [
+      "First game? Play one practice night with everyone's eyes open.",
+      "Keep it secret: don't read out the role of anyone who leaves.",
+      "Speedy village: set a 2-minute limit for each day's talk."
+    ],
+    "tools": ["play", "timer"],
+    "play": "werewolf",
+    "timer": 120
   }
 ]

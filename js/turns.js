@@ -1,18 +1,29 @@
 // Timed team turns with a deck: word, countdown and score on one screen.
-// A game uses this when its data has "play": "turns".
+// A game uses this when its data has "play": "turns". With "play": "tilt" the
+// guesser holds the phone on their forehead and tips it to answer.
 import { cardHtml, levelChips, openDeck } from './cards.js';
 import { finishGame } from './finish.js';
 import { addPoints, getBoard, makeTeams, newBoard, setTurn, zeroScores } from './scores.js';
+import { good, pass, tick, unlockSound } from './sound.js';
+import { watchTilt } from './tilt.js';
 import { clockText, resetTimer, setTimer, startTimer, timeLeft, watchTimer } from './timer.js';
-import { backButton, esc } from './util.js';
+import { backButton, esc, fitText, store } from './util.js';
 
 export function renderTurns(root, { game, deck, color }) {
   const cards = openDeck(game.deck, deck);
   const seconds = game.timer ?? 60;
+  const onForehead = game.play === 'tilt';
   let board = getBoard(game.id) ?? newBoard(game.id, makeTeams(2));
   let stage = 'ready';
   let words = [];       // This turn: { card, got }
   let left = false;
+
+  // Only for forehead games.
+  let way = store.get('forehead-way', 'tilt');
+  let tilt = null;
+  let answer = null;    // "got" or "pass" while the big answer shows.
+  let count = 0;
+  let pause = null;
 
   setTimer(seconds);
 
@@ -31,6 +42,7 @@ export function renderTurns(root, { game, deck, color }) {
 
   const side = () => board.sides[board.turn];
   const points = () => words.filter((word) => word.got).length;
+  const tilting = () => Boolean(tilt?.working());
 
   function drawReady() {
     box.innerHTML = `
@@ -40,6 +52,11 @@ export function renderTurns(root, { game, deck, color }) {
         ${side().members?.length ? `<p class="turn-members">${esc(side().members.join(', '))}</p>` : ''}
         <p class="cover-text">${esc(deck.cover)}</p>
       </div>
+      ${onForehead ? `
+        <div class="chips" role="group" aria-label="How to answer">
+          <button type="button" class="chip" data-way="tilt" aria-pressed="${way === 'tilt'}">Tilt to answer</button>
+          <button type="button" class="chip" data-way="tap" aria-pressed="${way === 'tap'}">Tap buttons</button>
+        </div>` : ''}
       <div class="score-strip" role="group" aria-label="Whose turn">
         ${board.sides.map((s, i) => `
           <button type="button" data-side="${i}" aria-pressed="${i === board.turn}" style="--side:${esc(s.color)}">
@@ -55,13 +72,39 @@ export function renderTurns(root, { game, deck, color }) {
     });
   }
 
-  function drawPlaying() {
+  function drawCounting() {
+    const how = way === 'tap' || (tilt && !tilting())
+      ? `${way === 'tilt' ? 'Tilting isn\'t working, so use' : 'Use'} the buttons. A friend can tap them for you.`
+      : 'Tilt down when you get it. Tilt up to pass.';
     box.innerHTML = `
-      <div class="card">${cardHtml(deck, words[words.length - 1].card)}</div>
-      <div class="deck-actions">
-        <button type="button" class="second-button wide" data-do="skip">Skip</button>
-        <button type="button" class="pick-button" data-do="got">Got it</button>
+      <div class="card covered">
+        <p class="cover-text">Phone on your forehead, screen facing out!</p>
+        <p class="count-down">${count || ''}</p>
+        <p class="turn-members">${how}</p>
       </div>`;
+  }
+
+  function drawPlaying() {
+    const { card } = words[words.length - 1];
+    if (answer) {
+      box.innerHTML = `<div class="card big-answer ${answer}"><p class="card-word">${answer === 'got' ? 'Got it!' : 'Pass'}</p></div>`;
+      return;
+    }
+    const word = onForehead ? `<p class="card-word fitted" id="word">${esc(card)}</p>` : cardHtml(deck, card);
+    // With tilting there are no buttons, so a finger can't press one by mistake.
+    box.innerHTML = `
+      <div class="card">${word}</div>
+      ${tilting() ? '' : `
+        <div class="deck-actions">
+          <button type="button" class="second-button wide" data-do="skip">${onForehead ? 'Pass' : 'Skip'}</button>
+          <button type="button" class="pick-button" data-do="got">Got it</button>
+        </div>`}`;
+    fit();
+  }
+
+  function fit() {
+    const word = box.querySelector('#word');
+    if (word) fitText(word);
   }
 
   function drawDone() {
@@ -82,14 +125,83 @@ export function renderTurns(root, { game, deck, color }) {
 
   function draw() {
     clock.hidden = stage !== 'playing';
-    ({ ready: drawReady, playing: drawPlaying, done: drawDone })[stage]();
+    screen.classList.toggle('on-turn', onForehead && stage === 'playing');
+    screen.classList.toggle('no-buttons', stage === 'playing' && tilting());
+    ({ ready: drawReady, counting: drawCounting, playing: drawPlaying, done: drawDone })[stage]();
+  }
+
+  function stopTilt() {
+    clearTimeout(pause);
+    tilt?.stop();
+    tilt = null;
+    answer = null;
   }
 
   function finish() {
     if (left) return;
+    stopTilt();
     board = addPoints(game.id, board.turn, points()) ?? board;
     stage = 'done';
     draw();
+  }
+
+  const nextWord = () => words.push({ card: cards.next(), got: false });
+
+  function play() {
+    words = [];
+    nextWord();
+    stage = 'playing';
+    startTimer(finish);
+    draw();
+  }
+
+  function showAnswer(got, byTilt) {
+    words[words.length - 1].got = got;
+    answer = got ? 'got' : 'pass';
+    (got ? good : pass)();
+    navigator.vibrate?.(got ? 120 : [50, 60, 50]);
+    draw();
+    if (!byTilt) pause = setTimeout(hideAnswer, 450);
+  }
+
+  function hideAnswer() {
+    if (stage !== 'playing' || !answer) return;
+    answer = null;
+    nextWord();
+    draw();
+  }
+
+  function onTilt(direction) {
+    if (stage !== 'playing') return;
+    if (direction === 'level') hideAnswer();
+    else if (!answer) showAnswer(direction === 'down', true);
+  }
+
+  async function countDown() {
+    unlockSound();
+    const asking = way === 'tilt' ? watchTilt(onTilt) : null;
+    stage = 'counting';
+    count = 0;
+    draw();
+    const watching = await asking;
+    if (left) {
+      watching?.stop();
+      return;
+    }
+    tilt = watching;
+    count = 4;
+    const step = () => {
+      count -= 1;
+      if (count === 0) {
+        play();
+        return;
+      }
+      tick();
+      draw();
+      pause = setTimeout(step, 1000);
+    };
+    // A moment for the tilt sensor to wake up.
+    pause = setTimeout(step, 400);
   }
 
   async function endGame() {
@@ -107,14 +219,21 @@ export function renderTurns(root, { game, deck, color }) {
       cards.setGroup(Number(dataset.group));
     } else if (dataset.side !== undefined) {
       board = setTurn(game.id, Number(dataset.side));
+    } else if (dataset.way) {
+      way = dataset.way;
+      store.set('forehead-way', way);
     } else if (dataset.do === 'start') {
-      words = [{ card: cards.next(), got: false }];
-      stage = 'playing';
-      startTimer(finish);
+      if (onForehead) countDown();
+      else play();
+      return;
     } else if (dataset.do === 'got' || dataset.do === 'skip') {
-      if (stage !== 'playing') return;
+      if (stage !== 'playing' || answer) return;
+      if (onForehead) {
+        showAnswer(dataset.do === 'got', false);
+        return;
+      }
       words[words.length - 1].got = dataset.do === 'got';
-      words.push({ card: cards.next(), got: false });
+      nextWord();
     } else if (dataset.word !== undefined) {
       const word = words[Number(dataset.word)];
       word.got = !word.got;
@@ -136,11 +255,14 @@ export function renderTurns(root, { game, deck, color }) {
     clock.textContent = clockText(timeLeft());
     clock.classList.toggle('low', timeLeft() <= 10_000);
   });
+  window.addEventListener('resize', fit);
   draw();
 
   return () => {
     left = true;
     stopWatching();
+    stopTilt();
+    window.removeEventListener('resize', fit);
     resetTimer();
   };
 }

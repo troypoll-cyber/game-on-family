@@ -30,6 +30,18 @@ function beep(pitch, delay, length, volume = 0.5) {
 
 export const tick = () => beep(880, 0, 0.08, 0.25);
 
+export function good() {
+  beep(784, 0, 0.12, 0.6);
+  beep(1175, 0.11, 0.25, 0.6);
+}
+export const pass = () => beep(262, 0, 0.25, 0.6);
+
+export function buzz() {
+  [0, 0.16, 0.32, 0.48].forEach((delay) => beep(165, delay, 0.15, 0.9));
+  beep(110, 0.64, 0.8, 0.9);
+  navigator.vibrate?.([700, 100, 700]);
+}
+
 export const cheer = () => [523, 659, 784, 1047].forEach((pitch, i) => beep(pitch, i * 0.13, i === 3 ? 0.6 : 0.2, 0.6));
 
 export function alarm() {

@@ -1,0 +1,19 @@
+{
+  "roles": {
+    "werewolf": { "name": "Werewolf", "icon": "🐺", "text": "Each night, pick someone to chase out of the village. By day, act innocent." },
+    "seer": { "name": "Seer", "icon": "🔮", "text": "Each night, pick one person and learn if they are a werewolf. Be careful who you tell." },
+    "healer": { "name": "Healer", "icon": "💚", "text": "Each night, pick one person to keep safe. You can pick yourself, but not the same person two nights in a row." },
+    "villager": { "name": "Villager", "icon": "🧑‍🌾", "text": "Sleep all night. By day, listen closely and help the village find the werewolves." }
+  },
+  "story": {
+    "test": "Hello, village! Can everyone hear me?",
+    "night": "Night falls on the village. Everyone, close your eyes.",
+    "werewolfWake": "Werewolves, open your eyes. Silently choose who to chase out of the village.",
+    "werewolfSleep": "Werewolves, close your eyes.",
+    "seerWake": "Seer, open your eyes. Choose someone you wonder about.",
+    "seerSleep": "Seer, close your eyes.",
+    "healerWake": "Healer, open your eyes. Choose someone to keep safe tonight.",
+    "healerSleep": "Healer, close your eyes.",
+    "morning": "The sun is up. Good morning! Everyone, open your eyes."
+  }
+}

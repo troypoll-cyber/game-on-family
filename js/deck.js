@@ -13,7 +13,7 @@ export async function renderDeck(root, { id, isCurrent }) {
   if (!isCurrent()) return true;
 
   const color = findMode(game.modes[0])?.color ?? '#FFC928';
-  if (game.play === 'turns') return renderTurns(root, { game, deck, color });
+  if (game.play === 'turns' || game.play === 'tilt') return renderTurns(root, { game, deck, color });
 
   const cards = openDeck(game.deck, deck);
   let shown = [];       // Cards from this sitting, so "Last card" works.

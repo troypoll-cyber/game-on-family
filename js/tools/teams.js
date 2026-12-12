@@ -2,17 +2,8 @@
 import { findGame } from '../data.js';
 import { drawWhoIsPlaying, playingNow } from '../players.js';
 import { getBoard, makeTeams, newBoard } from '../scores.js';
-import { esc } from '../util.js';
+import { esc, shuffle } from '../util.js';
 import { toolHeader } from './list.js';
-
-function shuffle(list) {
-  const items = [...list];
-  for (let i = items.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [items[i], items[j]] = [items[j], items[i]];
-  }
-  return items;
-}
 
 export function renderTeams(root, { query, go }) {
   const game = findGame(query.get('game'));
