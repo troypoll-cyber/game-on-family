@@ -1,0 +1,43 @@
+{
+  "name": "Charades words",
+  "type": "word",
+  "secret": true,
+  "cover": "Pass the phone to whoever is acting. Everyone else, no peeking!",
+  "groups": [
+    {
+      "name": "Easy",
+      "cards": [
+        "Cat", "Dog", "Elephant", "Monkey", "Frog", "Snake", "Penguin", "Chicken", "Kangaroo", "Lion",
+        "Butterfly", "Rabbit", "Shark", "Horse", "Bee", "Crab", "Duck", "Bear", "Giraffe", "Turtle",
+        "Dinosaur", "Owl", "Spider", "Pig", "Fish", "Sleeping", "Swimming", "Dancing", "Brushing your teeth", "Jumping rope",
+        "Eating spaghetti", "Riding a bike", "Crying baby", "Throwing a ball", "Blowing bubbles", "Washing your hands", "Reading a book", "Driving a car", "Climbing a ladder", "Taking a photo",
+        "Sneezing", "Ice cream cone", "Robot", "Airplane", "Train", "Superhero", "Princess", "Pirate", "Ghost", "Zombie",
+        "Clown", "Snowman", "Rain", "Wind", "Tree", "Popcorn", "Banana", "Birthday cake", "Balloon", "Guitar",
+        "Drums", "Piano", "Soccer", "Basketball", "Baseball", "Bowling", "Fishing", "Painting", "Combing your hair", "Putting on socks",
+        "Walking a dog", "Opening a present", "Playing hide and seek", "Building a sandcastle", "Flying a kite", "Giving a hug", "Firefighter", "Doctor", "Astronaut", "King"
+      ]
+    },
+    {
+      "name": "Medium",
+      "cards": [
+        "Walking on the moon", "Changing a diaper", "Milking a cow", "Surfing", "Ice skating", "Skiing", "Juggling", "Tightrope walker", "Magician", "Mime",
+        "Orchestra conductor", "Lifeguard", "Dentist", "Hairdresser", "Chef", "Waiter", "Mail carrier", "Detective", "Ninja", "Cowboy",
+        "Mermaid", "Vampire", "Werewolf", "Dragon", "Scarecrow", "Roller coaster", "Elevator", "Escalator", "Revolving door", "Vending machine",
+        "Washing machine", "Lawn mower", "Vacuum cleaner", "Toaster", "Alarm clock", "Microwave", "Shopping cart", "Traffic jam", "Flat tire", "Car wash",
+        "Camping trip", "Roasting marshmallows", "Campfire story", "Mosquito bite", "Sunburn", "Stepping on a toy brick", "Brain freeze", "Hiccups", "Stubbed toe", "Bad smell",
+        "Spicy food", "Chopsticks", "Flipping pancakes", "Making pizza", "Cracking an egg", "Wrapping a present", "Losing your keys", "Parallel parking", "Walking in mud", "Stuck in a spiderweb",
+        "Haunted house", "Treasure hunt", "Pillow fight", "Arm wrestling", "Limbo", "Tug of war", "Synchronized swimming", "Weightlifting", "Archery", "Karate"
+      ]
+    },
+    {
+      "name": "Tricky",
+      "cards": [
+        "Déjà vu", "Gravity", "Jet lag", "Awkward silence", "Cold feet", "Butterflies in your stomach", "Walking on eggshells", "Time travel", "Invisible", "Stage fright",
+        "Procrastination", "Daydream", "Jealousy", "Patience", "Sarcasm", "Homesick", "Second thoughts", "Peer pressure", "Beginner's luck", "Sibling rivalry",
+        "Raining cats and dogs", "Piece of cake", "Spill the beans", "Couch potato", "Hit the road", "Under the weather", "Break a leg", "Let the cat out of the bag", "Bite your tongue", "Cry over spilled milk",
+        "Early bird", "Night owl", "Bad hair day", "Blind date", "Job interview", "Family reunion", "Tax season", "Wi-Fi is down", "Autocorrect", "Low battery",
+        "Group photo", "Parent-teacher meeting", "Moving day", "Leftovers", "Midnight snack", "Assembling furniture", "Backseat driver", "Lost luggage", "Wrong number", "Surprise party"
+      ]
+    }
+  ]
+}

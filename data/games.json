@@ -1,0 +1,155 @@
+[
+  {
+    "id": "charades",
+    "name": "Charades",
+    "icon": "🎭",
+    "modes": ["family", "party"],
+    "age": 4,
+    "players": { "min": 3, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["home", "outside"],
+    "supplies": [],
+    "win": "Your team guesses the most words from silent acting.",
+    "setup": [
+      "Split into two teams. With 3 players, skip teams and take turns acting for everyone.",
+      "Agree on how many turns each person gets. Two is a good start.",
+      "Open the word deck and pick a level: easy, medium or tricky."
+    ],
+    "steps": [
+      "One player takes the phone and peeks at the word. No one else looks.",
+      "Start a 60-second turn. The actor acts out the word with no talking, no sounds and no pointing at things in the room.",
+      "Teammates shout guesses. The other team watches and enjoys the show.",
+      "Right guess? Score 1 point and go to the next word. Keep going until time is up.",
+      "Pass the phone to the other team and swap roles.",
+      "When everyone has had their turns, the team with the most points wins."
+    ],
+    "variations": [
+      "Little ones who can't read yet: whisper the word to them and let them make sounds.",
+      "All together: no teams. Whoever guesses the word acts next.",
+      "Double trouble: two people act out the same word together."
+    ],
+    "tools": ["deck", "timer", "score", "teams"],
+    "deck": "charades"
+  },
+  {
+    "id": "would-you-rather",
+    "name": "Would You Rather",
+    "icon": "🤔",
+    "modes": ["family", "road-trip", "party", "dinner"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "No winner here. The fun is in hearing why.",
+    "setup": [
+      "Sit where you can all see each other. In the car, a passenger holds the phone.",
+      "Choose someone to read first."
+    ],
+    "steps": [
+      "The reader opens the deck and reads both choices out loud.",
+      "Everyone thinks quietly for a moment, then the reader counts down: 3, 2, 1.",
+      "All together, point up for the first choice or down for the second. In the car, call out \"first\" or \"second.\"",
+      "Go around and share why. You have to pick one. \"Both\" and \"neither\" don't count!",
+      "Pass the phone to the next reader."
+    ],
+    "variations": [
+      "Mind reader: before anyone answers, guess what one person will choose. Score 1 point if you're right.",
+      "Change my mind: after the vote, each side gets 20 seconds to win people over. Then vote again.",
+      "Make your own: skip the deck and invent the choices."
+    ],
+    "tools": ["deck", "first"],
+    "deck": "would-you-rather"
+  },
+  {
+    "id": "go-fish",
+    "name": "Go Fish",
+    "icon": "🐟",
+    "modes": ["cards", "family"],
+    "age": 4,
+    "players": { "min": 2, "max": 6 },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["home", "outside", "out"],
+    "supplies": ["cards"],
+    "win": "Collect the most sets of four matching cards.",
+    "setup": [
+      "Shuffle the deck and leave out the jokers.",
+      "Deal 7 cards each for 2 or 3 players, or 5 cards each for 4 or more.",
+      "Spread the rest face down in the middle. That's the pond."
+    ],
+    "steps": [
+      "On your turn, ask one player for a number or face you already hold. \"Grandma, do you have any sevens?\"",
+      "If they have any, they hand over all of them and you ask again.",
+      "If they have none, they say \"Go fish!\" and you draw one card from the pond.",
+      "If you draw exactly what you asked for, show it and take another turn. If not, the player on your left goes next.",
+      "When you have all four of a kind, lay them face up in front of you.",
+      "If you run out of cards, draw one from the pond and keep playing.",
+      "When all 13 sets are down, the player with the most sets wins."
+    ],
+    "variations": [
+      "Quick pairs: collect pairs instead of sets of four. Great for little kids.",
+      "Good memory: asking a player for something you already asked them for costs you your next turn."
+    ],
+    "tools": ["first", "score"]
+  },
+  {
+    "id": "20-questions",
+    "name": "20 Questions",
+    "icon": "🔎",
+    "modes": ["road-trip", "family", "dinner"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "Guess the secret before you run out of questions.",
+    "setup": [
+      "One player thinks of a secret person, animal, place or thing that everyone knows.",
+      "Choose someone to count the questions on their fingers."
+    ],
+    "steps": [
+      "The secret keeper says which kind it is: person, animal, place or thing.",
+      "Take turns asking questions that can be answered yes or no.",
+      "The secret keeper answers \"yes,\" \"no\" or \"sort of.\" Be honest!",
+      "Every question counts, and so does every guess at the answer.",
+      "Guess it within 20 and the guesser keeps the next secret.",
+      "Nobody got it? The secret keeper tells everyone and goes again."
+    ],
+    "variations": [
+      "For little kids: only use animals and don't limit the questions.",
+      "Family edition: the secret has to be someone you all know or a memory you share.",
+      "Tougher: don't say what kind of secret it is."
+    ],
+    "tools": ["first"]
+  },
+  {
+    "id": "high-low-buffalo",
+    "name": "High-Low-Buffalo",
+    "icon": "🦬",
+    "modes": ["dinner", "family", "road-trip", "date-night"],
+    "age": 4,
+    "players": { "min": 2, "max": null },
+    "minutes": { "min": 5, "max": 30 },
+    "places": ["home", "car", "outside", "out"],
+    "supplies": [],
+    "win": "Everyone wins when everyone gets heard.",
+    "setup": [
+      "Get everyone around the table, or just start where you are.",
+      "Put all the phones away, including this one, once you know the steps."
+    ],
+    "steps": [
+      "Choose someone to go first.",
+      "Share your high: the best part of your day.",
+      "Share your low: the hardest or most annoying part.",
+      "Share your buffalo: anything random, surprising or funny.",
+      "Let everyone else ask one question about what you shared.",
+      "Go around until everyone has had a turn."
+    ],
+    "variations": [
+      "Week in review: do it on Sunday night for the whole week.",
+      "Whose buffalo? Everyone whispers a buffalo to one person, who reads them out while the rest guess whose it is.",
+      "Add a thank-you: finish by thanking someone at the table for something."
+    ],
+    "tools": ["first"]
+  }
+]

@@ -1,4 +1,8 @@
+import { modes, games } from './data.js';
+import { clearFilters, describeFilters, pickGame } from './filters.js';
 import { setUpInstall } from './install.js';
+import { paintOfflineStatus } from './offline.js';
+import { esc } from './util.js';
 
 const ticks = Array.from({ length: 12 }, (_, i) =>
   `<line x1="256" y1="150" x2="256" y2="${i % 3 === 0 ? 178 : 166}" transform="rotate(${i * 30} 256 286)"/>`
@@ -21,22 +25,71 @@ const stopwatch = `
     <circle cx="256" cy="286" r="20" fill="#07363B"/>
   </svg>`;
 
-export function renderHome(root, config) {
+let firstVisit = true;
+
+function filterLine() {
+  const words = describeFilters();
+  return words
+    ? `<a class="quiet-button" href="#/games/all?filters=open">${esc(words)}</a>
+       <button type="button" class="quiet-button" data-clear>Clear</button>`
+    : '<a class="quiet-button" href="#/games/all?filters=open">Set age, players, time and place</a>';
+}
+
+function modeTile(mode) {
+  const count = games.filter((game) => game.modes.includes(mode.id)).length;
+  return `
+    <a class="mode-tile" href="#/games/${esc(mode.id)}" style="--accent:${esc(mode.color)}">
+      <span class="mode-icon" aria-hidden="true">${esc(mode.icon)}</span>
+      <span class="mode-name">${esc(mode.name)}</span>
+      <span class="mode-count">${count} ${count === 1 ? 'game' : 'games'}</span>
+    </a>`;
+}
+
+export function renderHome(root, { config, go }) {
   root.innerHTML = `
-    <header class="hero">
+    <header class="hero${firstVisit ? ' first-visit' : ''}">
       <div class="hero-inner">
-        <h1 class="app-name"></h1>
-        <p class="tagline"></p>
+        <h1 class="app-name">${esc(config.name)}</h1>
+        <p class="tagline">${esc(config.tagline)}</p>
         ${stopwatch}
+        <div class="hero-actions">
+          <button type="button" class="pick-button" id="pick">Pick a game for us</button>
+          <div class="filter-line" id="filter-line">${filterLine()}</div>
+        </div>
       </div>
     </header>
     <div class="below">
-      <p class="lead">Games arrive in the next update. First, let's get this on everyone's phone.</p>
+      <nav class="mode-tiles" aria-label="Kinds of games">${modes.map(modeTile).join('')}</nav>
       <section class="install" id="install" hidden></section>
-      <p class="offline" id="offline-status" role="status">Getting ready for offline use. Keep this open.</p>
+      <p class="offline" id="offline-status" role="status"></p>
     </div>`;
+  firstVisit = false;
 
-  root.querySelector('.app-name').textContent = config.name;
-  root.querySelector('.tagline').textContent = config.tagline;
+  const pickButton = root.querySelector('#pick');
+  pickButton.addEventListener('click', async () => {
+    const game = pickGame();
+    if (!game) {
+      go('#/games/all?filters=open');
+      return;
+    }
+    pickButton.disabled = true;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      root.querySelector('.watch-hand').animate(
+        [{ transform: 'rotate(45deg)' }, { transform: 'rotate(1125deg)' }],
+        { duration: 900, easing: 'cubic-bezier(.4, 0, .2, 1)' }
+      );
+      await new Promise((resolve) => setTimeout(resolve, 900));
+    }
+    // Skip the jump if someone tapped something else during the spin.
+    if (pickButton.isConnected) go(`#/game/${game.id}?pick=all`);
+  });
+
+  root.querySelector('#filter-line').addEventListener('click', (event) => {
+    if (!event.target.closest('[data-clear]')) return;
+    clearFilters();
+    root.querySelector('#filter-line').innerHTML = filterLine();
+  });
+
   setUpInstall(root.querySelector('#install'));
+  paintOfflineStatus();
 }

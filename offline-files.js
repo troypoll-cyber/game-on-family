@@ -1,9 +1,13 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = 'cbda47c22b64';
+self.OFFLINE_VERSION = 'd2110e1c18f0';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
   'css/style.css',
+  'data/decks/charades.json',
+  'data/decks/would-you-rather.json',
+  'data/games.json',
+  'data/modes.json',
   'img/apple-touch-icon.png',
   'img/icon-192.png',
   'img/icon-512.png',
@@ -11,7 +15,14 @@ self.OFFLINE_FILES = [
   'index.html',
   'js/app.js',
   'js/config.js',
+  'js/data.js',
+  'js/deck.js',
+  'js/filters.js',
+  'js/game.js',
   'js/home.js',
   'js/install.js',
+  'js/list.js',
   'js/offline.js',
+  'js/util.js',
+  'js/words.js',
 ];

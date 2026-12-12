@@ -1,9 +1,16 @@
 // Saves the app on the phone (through sw.js) and offers updates.
-function showStatus(text, ready) {
+let latest = { text: 'Getting ready for offline use. Keep this open.', ready: false };
+
+export function paintOfflineStatus() {
   const status = document.getElementById('offline-status');
   if (!status) return;
-  status.textContent = text;
-  status.dataset.ready = String(ready);
+  status.textContent = latest.text;
+  status.dataset.ready = String(latest.ready);
+}
+
+function showStatus(text, ready) {
+  latest = { text, ready };
+  paintOfflineStatus();
 }
 
 function offerUpdate(worker) {

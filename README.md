@@ -12,12 +12,34 @@ Open `app.webmanifest` and edit the first three settings:
 
 Then publish again (below).
 
+## Add or change a game
+
+Every game is one block in `data/games.json`. Copy a block, paste it after
+another one (with a comma between them), and change the words.
+
+| Setting | What to put |
+| --- | --- |
+| `id` | A unique short name: small letters, numbers and dashes |
+| `modes` | Any of `family`, `road-trip`, `party`, `dinner`, `cards`, `date-night` |
+| `age` | Youngest age: `4`, `8`, `12` or `18` |
+| `players` | `min` and `max`. Use `null` for no maximum |
+| `minutes` | `min` and `max`. Use `60` for an hour or more |
+| `places` | Any of `home`, `car`, `outside`, `out` |
+| `supplies` | `[]` for nothing, or `paper`, `cards` |
+| `tools` | Any of `deck`, `score`, `timer`, `first`, `teams` |
+| `deck` | Only with the `deck` tool: a file name in `data/decks`, without `.json` |
+
+Cards live in `data/decks`. Add a new line to the list, in quotes, with a comma
+between cards. The preparation step below finds most mistakes and says where
+they are.
+
 ## What's in this folder
 
 | File or folder | What it does |
 | --- | --- |
 | `index.html` | The one page the app runs in |
 | `app.webmanifest` | App name, tagline, colors and icons |
+| `data/` | The games, kinds of games and card decks |
 | `css/`, `js/` | The look and the behavior |
 | `img/` | App icons |
 | `sw.js`, `offline-files.js` | Keep a copy on the phone for offline use |
@@ -46,7 +68,7 @@ Then publish again (below).
 ## Build progress
 
 - [x] 1. App shell, install, offline and hosting: https://troypoll-cyber.github.io/game-on-family/
-- [ ] 2. Game format, home, filters and game screen with 5 games
+- [x] 2. Game format, home, filters, game screen and card decks, with 5 games
 - [ ] 3. Scorekeeper, timer and pickers
 - [ ] 4. Family streak, Memory Log, export and import
 - [ ] 5. Special game screens

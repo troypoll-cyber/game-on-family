@@ -1,0 +1,8 @@
+[
+  { "id": "family", "name": "Family", "icon": "🏡", "color": "#FF9A4D" },
+  { "id": "road-trip", "name": "Road Trip", "icon": "🚗", "color": "#45C9B9" },
+  { "id": "party", "name": "Party", "icon": "🎉", "color": "#C9E265" },
+  { "id": "dinner", "name": "Dinner Table", "icon": "🍽️", "color": "#FFC928" },
+  { "id": "cards", "name": "Card Games", "icon": "🃏", "color": "#8AD0F5" },
+  { "id": "date-night", "name": "Spouse & Date Night", "icon": "💛", "color": "#FFA9BC" }
+]

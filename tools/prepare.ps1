@@ -20,6 +20,40 @@ foreach ($file in $files | Where-Object { $_ -match '\.(json|webmanifest)$' }) {
     catch { throw "$file has a typo in it: $($_.Exception.Message)" }
 }
 
+# Look for mistakes in the games, modes and decks.
+function Read-Data([string]$Name) { Get-Content (Join-Path $root "data/$Name") -Raw -Encoding UTF8 | ConvertFrom-Json }
+$modes = Read-Data 'modes.json'
+$games = Read-Data 'games.json'
+$problems = @()
+
+foreach ($group in $games | Group-Object id | Where-Object Count -gt 1) { $problems += "Two games share the id '$($group.Name)'." }
+foreach ($game in $games) {
+    $name = "Game '$($game.id)'"
+    foreach ($field in 'id', 'name', 'icon', 'modes', 'age', 'players', 'minutes', 'places', 'supplies', 'win', 'setup', 'steps', 'variations', 'tools') {
+        if ($game.PSObject.Properties.Name -notcontains $field) { $problems += "$name is missing '$field'." }
+    }
+    if ($game.id -notmatch '^[a-z0-9-]+$') { $problems += "$name needs an id with only small letters, numbers and dashes." }
+    if (@($game.modes).Count -eq 0 -or @($game.steps).Count -eq 0) { $problems += "$name needs at least one mode and one step." }
+    if ($game.age -notin 4, 8, 12, 18) { $problems += "$name needs an age of 4, 8, 12 or 18." }
+    foreach ($mode in $game.modes) { if ($mode -notin $modes.id) { $problems += "$name uses an unknown mode: $mode" } }
+    foreach ($place in $game.places) { if ($place -notin 'home', 'car', 'outside', 'out') { $problems += "$name uses an unknown place: $place" } }
+    foreach ($item in $game.supplies) { if ($item -notin 'paper', 'cards') { $problems += "$name uses an unknown supply: $item" } }
+    if ('deck' -in $game.tools -and -not $game.deck) { $problems += "$name has the deck tool but doesn't say which deck." }
+    if ($game.deck -and -not (Test-Path (Join-Path $root "data/decks/$($game.deck).json"))) { $problems += "$name uses a missing deck: $($game.deck)" }
+}
+
+foreach ($file in Get-ChildItem (Join-Path $root 'data/decks') -Filter *.json) {
+    $deck = Read-Data "decks/$($file.Name)"
+    $groups = if ($deck.groups) { $deck.groups } else { @([pscustomobject]@{ name = 'All'; cards = $deck.cards }) }
+    foreach ($group in $groups) {
+        if (@($group.cards).Count -eq 0) { $problems += "Deck $($file.Name) has no cards in '$($group.name)'." }
+        $same = $group.cards | ForEach-Object { if ($deck.type -eq 'choice') { "$($_.a) / $($_.b)" } else { $_ } } | Group-Object | Where-Object Count -gt 1
+        foreach ($repeat in $same) { $problems += "Deck $($file.Name) repeats: $($repeat.Name)" }
+    }
+}
+if ($problems) { throw ("Please fix these first:`n - " + ($problems -join "`n - ")) }
+"Checked $(@($games).Count) games. No mistakes found."
+
 # sw.js is part of the version too.
 $hashes = (@($files) + 'sw.js') | ForEach-Object { $_ + (Get-FileHash (Join-Path $root $_) -Algorithm SHA256).Hash }
 $bytes = [Text.Encoding]::UTF8.GetBytes($hashes -join "`n")
