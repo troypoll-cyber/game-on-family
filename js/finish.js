@@ -12,9 +12,10 @@ function winnerWords(board) {
 }
 
 // Returns true if the game is over, or false if they went back to playing.
-export async function finishGame(game, board = null) {
+// A game can give its own title, and a note to save with the memory.
+export async function finishGame(game, board = null, { title, note = '' } = {}) {
   const answer = await ask({
-    title: winnerWords(board),
+    title: title ?? winnerWords(board),
     text: 'Log this as family time?',
     choices: [
       { id: 'yes', label: 'Yes, log it' },
@@ -26,7 +27,7 @@ export async function finishGame(game, board = null) {
   if (answer === 'more') location.hash = `#/log${game ? `?game=${game.id}` : ''}`;
   if (answer === 'yes') {
     try {
-      await saveMemory({ date: today(), title: game?.name ?? 'Game time', gameId: game?.id ?? null });
+      await saveMemory({ date: today(), title: game?.name ?? 'Game time', gameId: game?.id ?? null, note });
       say(`Logged! Your streak is ${weeksWords(getStreak().current)}.`);
     } catch (error) {
       console.error('Could not log the game', error);

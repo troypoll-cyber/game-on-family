@@ -10,6 +10,9 @@ function toolButton(game, id) {
   if (id === 'deck') {
     return `<a class="tool-button main" href="#/deck/${esc(game.id)}"><span aria-hidden="true">🃏</span>${game.play === 'turns' ? 'Play' : 'Cards'}</a>`;
   }
+  if (id === 'play') {
+    return `<a class="tool-button main" href="#/play/${esc(game.id)}"><span aria-hidden="true">▶️</span>Play</a>`;
+  }
   const tool = findTool(id);
   return tool
     ? `<a class="tool-button" href="#/tool/${tool.id}?game=${esc(game.id)}"><span aria-hidden="true">${tool.icon}</span>${esc(tool.short)}</a>`
@@ -45,7 +48,7 @@ export function renderGame(root, { id, query, go }) {
       <ul>${items(game.setup)}</ul>
       <h2>How to play</h2>
       <ol class="steps">${items(game.steps)}</ol>
-      ${game.tools.includes('deck') ? '' : '<p class="look-up">Everyone know the rules? Put the phone down and play.</p>'}
+      ${game.tools.includes('deck') || game.tools.includes('play') ? '' : '<p class="look-up">Everyone know the rules? Put the phone down and play.</p>'}
       ${game.variations.length ? `<h2>Mix it up</h2><ul>${items(game.variations)}</ul>` : ''}
     </article>
     <nav class="action-bar tool-bar" aria-label="Tools for this game">

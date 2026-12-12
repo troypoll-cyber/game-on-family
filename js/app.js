@@ -9,6 +9,7 @@ import { renderHome } from './home.js';
 import { renderList } from './list.js';
 import { loadMemories } from './memories.js';
 import { setUpOffline } from './offline.js';
+import { renderPlay } from './play/index.js';
 import { renderSettings } from './settings.js';
 import { renderLog, renderStreak } from './streak.js';
 import { clockText, isGameTimer, isRunning, timeLeft, watchTimer } from './timer.js';
@@ -32,7 +33,7 @@ const toolScreens = {
 const renderTool = (root, context) => (toolScreens[context.id] ?? (() => false))(root, context);
 const screens = {
   '': renderHome, games: renderList, game: renderGame, deck: renderDeck, tools: renderTools, tool: renderTool,
-  streak: renderStreak, log: renderLog, settings: renderSettings,
+  play: renderPlay, streak: renderStreak, log: renderLog, settings: renderSettings,
 };
 
 let config;

@@ -30,6 +30,8 @@ function beep(pitch, delay, length, volume = 0.5) {
 
 export const tick = () => beep(880, 0, 0.08, 0.25);
 
+export const cheer = () => [523, 659, 784, 1047].forEach((pitch, i) => beep(pitch, i * 0.13, i === 3 ? 0.6 : 0.2, 0.6));
+
 export function alarm() {
   [0, 0.3, 0.6].forEach((delay) => beep(784, delay, 0.22, 0.8));
   beep(1047, 0.9, 0.7, 0.8);

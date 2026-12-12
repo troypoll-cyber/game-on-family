@@ -38,10 +38,12 @@ foreach ($game in $games) {
     foreach ($mode in $game.modes) { if ($mode -notin $modes.id) { $problems += "$name uses an unknown mode: $mode" } }
     foreach ($place in $game.places) { if ($place -notin 'home', 'car', 'outside', 'out') { $problems += "$name uses an unknown place: $place" } }
     foreach ($item in $game.supplies) { if ($item -notin 'paper', 'cards') { $problems += "$name uses an unknown supply: $item" } }
-    foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin') { $problems += "$name uses an unknown tool: $tool" } }
+    foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin', 'play') { $problems += "$name uses an unknown tool: $tool" } }
     if ($game.scoreBy -and $game.scoreBy -notin 'players', 'teams') { $problems += "$name needs scoreBy to be players or teams." }
     if ($null -ne $game.timer -and $game.timer -isnot [int]) { $problems += "$name needs a timer in whole seconds." }
-    if ($game.play -and ($game.play -ne 'turns' -or -not $game.deck)) { $problems += "$name has a play setting that won't work. Use turns, with a deck." }
+    if ($game.play -and $game.play -notin 'turns', 'plates', 'alphabet', 'fancy', 'bingo') { $problems += "$name uses an unknown play setting: $($game.play)" }
+    if ($game.play -eq 'turns' -and -not $game.deck) { $problems += "$name needs a deck to play in turns." }
+    if (('play' -in $game.tools) -ne [bool]($game.play -and $game.play -ne 'turns')) { $problems += "$name needs both the play tool and a play setting." }
     if ('deck' -in $game.tools -and -not $game.deck) { $problems += "$name has the deck tool but doesn't say which deck." }
     if ($game.deck -and -not (Test-Path (Join-Path $root "data/decks/$($game.deck).json"))) { $problems += "$name uses a missing deck: $($game.deck)" }
 }
@@ -55,6 +57,10 @@ foreach ($file in Get-ChildItem (Join-Path $root 'data/decks') -Filter *.json) {
         foreach ($repeat in $same) { $problems += "Deck $($file.Name) repeats: $($repeat.Name)" }
     }
 }
+if (@((Read-Data 'plates.json').states).Count -ne 50) { $problems += 'plates.json needs exactly 50 states.' }
+$bingo = Read-Data 'bingo.json'
+if (@($bingo).Count -lt 24) { $problems += 'bingo.json needs at least 24 items.' }
+foreach ($repeat in $bingo | Group-Object text | Where-Object Count -gt 1) { $problems += "bingo.json repeats: $($repeat.Name)" }
 if ($problems) { throw ("Please fix these first:`n - " + ($problems -join "`n - ")) }
 "Checked $(@($games).Count) games. No mistakes found."
 

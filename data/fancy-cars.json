@@ -1,0 +1,15 @@
+{
+  "goal": 25,
+  "cars": [
+    { "name": "Luxury", "points": 1, "list": ["Mercedes-Benz", "BMW", "Audi", "Lexus", "Cadillac", "Lincoln", "Genesis", "Acura", "Infiniti", "Volvo", "Land Rover or Range Rover", "Tesla"] },
+    { "name": "Sports", "points": 3, "list": ["Porsche", "Corvette", "Maserati", "Jaguar", "Lotus", "Any Mustang, Camaro or Challenger with racing stripes"] },
+    { "name": "Exotic", "points": 10, "list": ["Ferrari", "Lamborghini", "McLaren", "Rolls-Royce", "Bentley", "Aston Martin", "Bugatti"] }
+  ],
+  "colors": [
+    { "name": "Red, blue", "points": 1, "list": ["Red", "Blue"] },
+    { "name": "Bright", "points": 2, "list": ["Yellow", "Orange", "Green", "Purple", "Pink"] },
+    { "name": "Wild", "points": 3, "list": ["Matte", "Chrome", "A wild wrap"] }
+  ],
+  "convertible": 2,
+  "wrong": -1
+}

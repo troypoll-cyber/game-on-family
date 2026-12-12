@@ -154,5 +154,132 @@
       "Add a thank-you: finish by thanking someone at the table for something."
     ],
     "tools": ["first"]
+  },
+  {
+    "id": "plate-hunt",
+    "name": "50 States Plate Hunt",
+    "icon": "🗺️",
+    "modes": ["road-trip"],
+    "age": 4,
+    "players": { "min": 1, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["car"],
+    "supplies": [],
+    "win": "Find a license plate from all 50 states, as a team.",
+    "setup": [
+      "Give the phone to a passenger. The driver can call out plates but never marks them.",
+      "Tap Play. The family map keeps every plate you ever find, across all your trips.",
+      "Want a fresh start for this drive? Tap Start a list for this trip at the bottom."
+    ],
+    "steps": [
+      "Watch the cars, trucks and campers around you, moving or parked.",
+      "When you spot a plate from a new state, call out the state.",
+      "Someone else has to see it too, or everyone trusts you.",
+      "The phone keeper taps the state. The date is saved with it.",
+      "Find all 50 for a celebration. Washington, DC and Canada are bonuses."
+    ],
+    "variations": [
+      "Race: split the car into left side and right side, and see who spots more new plates.",
+      "Say something: whoever finds a plate shares one thing they know about that state.",
+      "Parking lot sweep: walk one lap of a rest stop together and see how many new ones you find."
+    ],
+    "tools": ["play"],
+    "play": "plates"
+  },
+  {
+    "id": "alphabet-hunt",
+    "name": "Alphabet Hunt",
+    "icon": "🔤",
+    "modes": ["road-trip"],
+    "age": 4,
+    "players": { "min": 1, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["car"],
+    "supplies": [],
+    "win": "Find every letter of the alphabet in order.",
+    "setup": [
+      "Give the phone to a passenger and tap Play.",
+      "Choose to hunt as a team or race each other.",
+      "Agree on the rules before you start: which signs count, and whether license plates do."
+    ],
+    "steps": [
+      "Look for the first letter on signs outside the car.",
+      "When you see it, say the letter and the word out loud: \"A, in Gas!\"",
+      "Tap your card to move to the next letter. Letters have to be found in order.",
+      "Racing? A sign only counts for the first person to call it.",
+      "The first player, or the whole team, to finish the alphabet wins."
+    ],
+    "variations": [
+      "Backwards: start at Z and work back to A.",
+      "Starts with: the word has to start with your letter. Q, X and Z can be anywhere in a word, so EXIT works for X.",
+      "Beat the clock: see how far you get before the next stop."
+    ],
+    "tools": ["play"],
+    "play": "alphabet"
+  },
+  {
+    "id": "fancy-cars",
+    "name": "Fancy Car Spotting",
+    "icon": "🏎️",
+    "modes": ["road-trip"],
+    "age": 8,
+    "players": { "min": 2, "max": 8 },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["car"],
+    "supplies": [],
+    "win": "Be first to 25 points, or have the high score when time runs out.",
+    "setup": [
+      "Give the phone to a passenger to keep score.",
+      "Tap Play, choose who's playing, and pick first to 25 or a time limit.",
+      "Look over Which cars count? together so everyone knows the brands."
+    ],
+    "steps": [
+      "Spot a fancy car and be the first to shout \"Fancy!\" plus the brand.",
+      "You have to be able to see the car from yours. Moving and parked cars both count.",
+      "Score it: luxury is 1 point, sports is 3 and exotic is 10.",
+      "Add the color bonus: 1 for red or blue, 2 for yellow, orange, green, purple or pink, and 3 for matte, chrome or a wild wrap.",
+      "Add 2 if it's a convertible with the top down.",
+      "Jackpot: an exotic car in a bonus color scores double.",
+      "Called the wrong brand? Lose 1 point.",
+      "The same car passing again doesn't count, and neither do dealership lots. The driver's call is final."
+    ],
+    "variations": [
+      "Little spotters: skip the brands and give 1 point for any red, yellow or green car.",
+      "Teams: left side of the car against the right side.",
+      "Pick your dream car: each player names one model at the start. Spotting it is worth 5 extra points."
+    ],
+    "tools": ["play"],
+    "play": "fancy"
+  },
+  {
+    "id": "road-trip-bingo",
+    "name": "Road Trip Bingo",
+    "icon": "🎯",
+    "modes": ["road-trip"],
+    "age": 4,
+    "players": { "min": 1, "max": null },
+    "minutes": { "min": 15, "max": 60 },
+    "places": ["car"],
+    "supplies": [],
+    "win": "Spot five things in a row: across, down or corner to corner.",
+    "setup": [
+      "Tap Play to get a random card.",
+      "Share one card as a team, or have each person play on their own phone.",
+      "The driver plays by calling things out, never by looking at the phone."
+    ],
+    "steps": [
+      "Look out the window for anything on the card.",
+      "Call it out so everyone can look, then tap the square.",
+      "One thing can only fill one square.",
+      "Get five in a row and shout \"Bingo!\" The star in the middle is free.",
+      "Keep going and try to fill the whole card."
+    ],
+    "variations": [
+      "Four corners: the first to fill all four corners wins.",
+      "Blackout: skip the rows and race to fill the whole card.",
+      "Spot and tell: whoever finds something makes up a quick story about it."
+    ],
+    "tools": ["play"],
+    "play": "bingo"
   }
 ]

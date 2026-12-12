@@ -12,6 +12,9 @@ export async function loadData() {
   [games, modes] = await Promise.all([loadJson('data/games.json'), loadJson('data/modes.json')]);
 }
 
+// Loads a list that only one game needs, such as the 50 states.
+export const loadList = (name) => loadJson(`data/${name}.json`);
+
 export const findGame = (id) => games.find((game) => game.id === id);
 export const findMode = (id) => modes.find((mode) => mode.id === id);
 

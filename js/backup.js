@@ -1,5 +1,6 @@
 // Backups: everything on this phone in one JSON file, photos included.
 import { addMemories, allMemories, getPhoto, today } from './memories.js';
+import { combinePlates } from './play/plates.js';
 import { store } from './util.js';
 
 const APP = 'game-on-family';
@@ -106,6 +107,9 @@ export async function useBackup(backup, { replace }) {
   const names = new Set(mine.map((player) => player.name.toLowerCase()));
   const ids = new Set(mine.map((player) => player.id));
   store.set('players', [...mine, ...backup.players.filter((player) => !names.has(player.name.toLowerCase()) && !ids.has(player.id))]);
+  if (backup.settings.plates) {
+    store.set('plates', combinePlates(store.get('plates', { life: {}, trip: null }), backup.settings.plates));
+  }
   const here = store.all();
   Object.entries(backup.settings).forEach(([key, value]) => { if (!(key in here)) store.set(key, value); });
 }

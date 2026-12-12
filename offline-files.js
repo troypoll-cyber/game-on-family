@@ -1,13 +1,16 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '744ba1338e05';
+self.OFFLINE_VERSION = 'ec0e92628a13';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
   'css/style.css',
+  'data/bingo.json',
   'data/decks/charades.json',
   'data/decks/would-you-rather.json',
+  'data/fancy-cars.json',
   'data/games.json',
   'data/modes.json',
+  'data/plates.json',
   'img/apple-touch-icon.png',
   'img/icon-192.png',
   'img/icon-512.png',
@@ -18,6 +21,7 @@ self.OFFLINE_FILES = [
   'js/awake.js',
   'js/backup.js',
   'js/cards.js',
+  'js/celebrate.js',
   'js/config.js',
   'js/data.js',
   'js/deck.js',
@@ -30,6 +34,12 @@ self.OFFLINE_FILES = [
   'js/memories.js',
   'js/offline.js',
   'js/photo.js',
+  'js/play/alphabet.js',
+  'js/play/bingo.js',
+  'js/play/fancy.js',
+  'js/play/index.js',
+  'js/play/plates.js',
+  'js/play/shared.js',
   'js/players.js',
   'js/scores.js',
   'js/settings.js',
