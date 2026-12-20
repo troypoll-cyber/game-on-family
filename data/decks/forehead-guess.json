@@ -67,11 +67,21 @@
     {
       "name": "Christmas",
       "cards": [
-        "Santa Claus", "Mrs. Claus", "Sleigh", "Chimney", "Elf on a shelf", "Tinsel", "Holly", "Mistletoe", "Eggnog", "Peppermint",
+        "Santa Claus", "Mrs. Claus", "Sleigh", "Chimney", "Santa's helper", "Tinsel", "Holly", "Mistletoe", "Eggnog", "Peppermint",
         "Gingerbread house", "Snow globe", "Nutcracker", "Toy soldier", "Christmas lights", "Advent calendar", "Ugly sweater", "Fruitcake", "Yule log", "Poinsettia",
         "Sugar cookie", "Hot cocoa", "Marshmallow", "Candy cane", "Stocking", "Wreath", "Ornament", "Tree topper", "Wrapping paper", "Gift tag",
         "Snowplow", "Ice skates", "Earmuffs", "Snow boots", "Icicle", "Igloo", "Polar bear", "Snowman", "Snowball fight", "Sled",
-        "Reindeer", "North Pole", "Workshop", "Naughty list", "Christmas carol", "Jingle bells", "Fireplace", "Nativity", "Angel", "Christmas morning"
+        "Reindeer", "North Pole", "Workshop", "Naughty list", "Christmas carol", "Jingle bells", "Fireplace", "Nativity", "Angel", "Christmas morning",
+        "Christmas tree", "Gingerbread man", "Bow", "Ribbon", "Bell", "Star", "Candle", "Snowflake", "Mittens", "Scarf",
+        "Santa hat", "Santa's beard", "Sack of toys", "Wish list", "Letter to Santa", "Milk and cookies", "Carrots for reindeer", "Christmas Eve", "Elf hat", "Elf costume",
+        "Toy train", "Teddy bear", "Rocking horse", "Jack-in-the-box", "Dollhouse", "Drummer boy", "Shepherd", "Wise men", "Manger", "Donkey",
+        "Camel", "Sheep", "Choir", "Church bells", "Christmas pageant", "Christmas card", "Envelope", "Stamp", "Mail carrier", "Package on the porch",
+        "Snow angel", "Snow fort", "Snow day", "Snow shovel", "Blizzard", "Frozen pond", "Skiing", "Snowboarding", "Hockey", "Snowshoes",
+        "Pine cone", "Evergreen", "Garland", "Tangled lights", "Inflatable snowman", "Paper chain", "Paper snowflake", "Popcorn garland", "Glitter", "Holiday parade",
+        "Marching band", "Ice sculpture", "Cookie cutter", "Rolling pin", "Oven mitt", "Apron", "Sprinkles", "Gumdrop", "Fudge", "Peppermint bark",
+        "Cinnamon roll", "Roast turkey", "Christmas ham", "Mashed potatoes", "Cranberry sauce", "Pumpkin pie", "Apple cider", "Whipped cream", "Chocolate coins", "S'mores",
+        "Matching pajamas", "Fuzzy socks", "Slippers", "Bathrobe", "Cozy blanket", "Family photo", "Grandma's house", "Cousins", "Thermos", "Foggy breath",
+        "Runny nose", "Penguin", "Moose", "Arctic fox", "Snowy owl", "Cardinal", "Shopping mall", "Gift card", "Returning a gift", "New Year's Eve"
       ]
     }
   ]
