@@ -63,6 +63,16 @@
         "Sneezing", "Snoring", "Crying", "Laughing", "Tiptoeing", "Moonwalking", "Arm wrestling", "Giving a high five", "Blowing out candles", "Opening a present",
         "Flipping pancakes", "Eating spaghetti", "Painting a wall", "Building a snowman", "Having a snowball fight", "Putting on socks", "Tying a shoe", "Looking for lost keys", "Stepping on a toy brick", "Driving a car"
       ]
+    },
+    {
+      "name": "Christmas",
+      "cards": [
+        "Santa Claus", "Mrs. Claus", "Sleigh", "Chimney", "Elf on a shelf", "Tinsel", "Holly", "Mistletoe", "Eggnog", "Peppermint",
+        "Gingerbread house", "Snow globe", "Nutcracker", "Toy soldier", "Christmas lights", "Advent calendar", "Ugly sweater", "Fruitcake", "Yule log", "Poinsettia",
+        "Sugar cookie", "Hot cocoa", "Marshmallow", "Candy cane", "Stocking", "Wreath", "Ornament", "Tree topper", "Wrapping paper", "Gift tag",
+        "Snowplow", "Ice skates", "Earmuffs", "Snow boots", "Icicle", "Igloo", "Polar bear", "Snowman", "Snowball fight", "Sled",
+        "Reindeer", "North Pole", "Workshop", "Naughty list", "Christmas carol", "Jingle bells", "Fireplace", "Nativity", "Angel", "Christmas morning"
+      ]
     }
   ]
 }

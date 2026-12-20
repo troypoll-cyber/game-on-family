@@ -1,5 +1,5 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '796876853ab0';
+self.OFFLINE_VERSION = '3c4acd19bf0a';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
