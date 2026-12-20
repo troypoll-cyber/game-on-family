@@ -1,11 +1,14 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '0b3ec835b23c';
+self.OFFLINE_VERSION = '796876853ab0';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
   'css/style.css',
   'data/bingo.json',
   'data/decks/charades.json',
+  'data/decks/christmas-questions.json',
+  'data/decks/christmas-words.json',
+  'data/decks/christmas-would-you-rather.json',
   'data/decks/chuck-norris-facts.json',
   'data/decks/dad-jokes.json',
   'data/decks/deep-questions.json',

@@ -1,0 +1,24 @@
+{
+  "name": "Christmas words",
+  "type": "word",
+  "secret": true,
+  "cover": "Pass the phone to whoever is acting or drawing. No peeking!",
+  "groups": [
+    {
+      "name": "Easy",
+      "cards": [
+        "Snowman", "Reindeer", "Christmas tree", "Present", "Candy cane", "Stocking", "Elf", "Star", "Bell", "Snowball",
+        "Mittens", "Cookie", "Sled", "Ornament", "Penguin", "Hot cocoa", "Gingerbread man", "Wreath", "Candle", "Polar bear",
+        "Scarf", "Snowflake", "Angel", "Drum", "Chimney", "Teddy bear", "Train set", "Milk and cookies", "Ice skating", "Hat"
+      ]
+    },
+    {
+      "name": "Harder",
+      "cards": [
+        "Wrapping presents", "Building a snowman", "Decorating the tree", "Caroling", "Opening presents", "Shoveling snow", "Sledding down a hill", "Baking cookies", "Hanging lights", "Snowball fight",
+        "Sleigh ride", "Writing a wish list", "Toy workshop", "Making a snow angel", "Kissing under mistletoe", "Untangling lights", "Gingerbread house", "Ugly sweater", "Nutcracker", "Fruitcake",
+        "Snow globe", "Fireplace", "North Pole", "Waiting for midnight", "Wrapping paper", "Jingle bells", "Nativity scene", "Christmas morning", "Hot chocolate mustache", "Shaking a present"
+      ]
+    }
+  ]
+}

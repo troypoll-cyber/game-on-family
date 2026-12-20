@@ -21,7 +21,7 @@ another one (with a comma between them), and change the words.
 | Setting | What to put |
 | --- | --- |
 | `id` | A unique short name: small letters, numbers and dashes |
-| `modes` | Any of `family`, `road-trip`, `party`, `dinner`, `cards`, `date-night` |
+| `modes` | Any of `family`, `road-trip`, `party`, `dinner`, `cards`, `date-night`, `seasonal` |
 | `age` | Youngest age: `4`, `8`, `12` or `18` |
 | `players` | `min` and `max`. Use `null` for no maximum |
 | `minutes` | `min` and `max`. Use `60` for an hour or more |
@@ -37,6 +37,8 @@ another one (with a comma between them), and change the words.
 Bingo squares are in `data/bingo.json`, and the fancy car brands and points are in
 `data/fancy-cars.json`. The Werewolf roles and story are in `data/werewolf.json`,
 and Simon's commands are in `data/simon-says.json`.
+Seasonal games only come up in "Pick a game for us" from November 15 to January 6,
+and their tile moves to the top of Home during that time.
 The joke buttons on Home are in `data/jokes.json`. In Dad Jokes, put " | " before
 the punch line so it stays hidden until someone taps.
 Cards live in `data/decks`. Add a new line to the list, in quotes, with a comma

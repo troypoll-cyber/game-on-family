@@ -78,13 +78,22 @@ export function matchingGames(modeId = 'all') {
   return games.filter((game) => (modeId === 'all' || game.modes.includes(modeId)) && fits(game));
 }
 
+// Christmas games are in season from November 15 to January 6.
+export function inSeason(now = new Date()) {
+  const month = now.getMonth() + 1;
+  const day = now.getDate();
+  return (month === 11 && day >= 15) || month === 12 || (month === 1 && day <= 6);
+}
+
 // Games for adults only come up when someone asks for them, so a child who taps
 // "Pick a game for us" never lands on a date night game.
 export function pickable(modeId = 'all') {
   const matches = matchingGames(modeId);
-  if (modeId !== 'all' || chosen.age) return matches;
-  const forEveryone = matches.filter((game) => game.age < 18);
-  return forEveryone.length ? forEveryone : matches;
+  if (modeId !== 'all') return matches;
+  const inTime = inSeason() ? matches : matches.filter((game) => !game.modes.includes('seasonal'));
+  if (chosen.age) return inTime.length ? inTime : matches;
+  const forEveryone = inTime.filter((game) => game.age < 18);
+  return forEveryone.length ? forEveryone : inTime.length ? inTime : matches;
 }
 
 // Picks at random, giving every matching game a turn before any repeats.

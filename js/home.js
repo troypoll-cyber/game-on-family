@@ -1,5 +1,5 @@
 import { games, jokes, modes } from './data.js';
-import { clearFilters, describeFilters, pickGame } from './filters.js';
+import { clearFilters, describeFilters, inSeason, pickGame } from './filters.js';
 import { setUpInstall } from './install.js';
 import { paintOfflineStatus } from './offline.js';
 import { streakCard } from './streak.js';
@@ -36,6 +36,13 @@ function filterLine() {
     : '<a class="quiet-button" href="#/games/all?filters=open">Set age, players, time and place</a>';
 }
 
+// In season, the Seasonal tile comes first. The rest of the year it goes last.
+function orderedModes() {
+  const seasonal = modes.filter((mode) => mode.id === 'seasonal');
+  const others = modes.filter((mode) => mode.id !== 'seasonal');
+  return inSeason() ? [...seasonal, ...others] : [...others, ...seasonal];
+}
+
 function modeTile(mode) {
   const count = games.filter((game) => game.modes.includes(mode.id)).length;
   return `
@@ -67,7 +74,7 @@ export function renderHome(root, { config, go }) {
     </header>
     <div class="below">
       ${streakCard()}
-      <nav class="mode-tiles" aria-label="Kinds of games">${modes.map(modeTile).join('')}</nav>
+      <nav class="mode-tiles" aria-label="Kinds of games">${orderedModes().map(modeTile).join('')}</nav>
       <section>
         <h2 class="section-title">Need a laugh?</h2>
         <div class="mode-tiles">${jokes.map(jokeTile).join('')}</div>

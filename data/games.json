@@ -1577,5 +1577,460 @@
     ],
     "tools": ["deck"],
     "deck": "twenty-dollar-dates"
+  },
+  {
+    "id": "christmas-charades",
+    "name": "Christmas Charades",
+    "icon": "🎅",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 3,
+      "max": null
+    },
+    "minutes": {
+      "min": 15,
+      "max": 60
+    },
+    "places": [
+      "home",
+      "outside"
+    ],
+    "supplies": [],
+    "win": "Your team guesses the most Christmas words from silent acting.",
+    "setup": [
+      "Split into two teams. Tap Teams if you want the phone to choose.",
+      "Little ones can play on Easy. Pair them with a grown-up for the Harder words."
+    ],
+    "steps": [
+      "Tap Play. The actor takes the phone and starts the 60-second turn.",
+      "Act out the word with no talking and no sounds. Pointing at things in the room is fine.",
+      "Your team shouts guesses. Got it? Tap Got it and act the next word.",
+      "Stuck? Tap Skip and try another.",
+      "When time is up, pass the phone to the other team.",
+      "After everyone has acted, the team with the most points wins."
+    ],
+    "variations": [
+      "Sound effects: allow one sound per word, like a jingle or a ho-ho-ho.",
+      "Pairs: two people act the word together.",
+      "Everyone guesses: no teams, and whoever guesses acts next."
+    ],
+    "tools": [
+      "deck",
+      "score",
+      "teams"
+    ],
+    "deck": "christmas-words",
+    "play": "turns",
+    "timer": 60,
+    "scoreBy": "teams"
+  },
+  {
+    "id": "christmas-sketch",
+    "name": "Christmas Sketch",
+    "icon": "🖍️",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 8,
+    "players": {
+      "min": 4,
+      "max": null
+    },
+    "minutes": {
+      "min": 15,
+      "max": 60
+    },
+    "places": [
+      "home"
+    ],
+    "supplies": [
+      "paper"
+    ],
+    "win": "Your team guesses the most Christmas drawings.",
+    "setup": [
+      "Split into two teams. Give each team paper and a marker.",
+      "Choose Easy or Harder words."
+    ],
+    "steps": [
+      "Tap Play. The artist takes the phone and starts the 60-second turn.",
+      "Draw the word for your team. No letters, numbers or talking.",
+      "Got it? Tap Got it and start a new drawing.",
+      "Too hard? Tap Skip.",
+      "When time is up, pass the phone to the other team.",
+      "After everyone has drawn, the team with the most points wins."
+    ],
+    "variations": [
+      "Eyes closed: draw without looking at the paper.",
+      "One line: keep your pen on the paper the whole time.",
+      "Family gallery: tape the best drawings to the fridge and log a photo."
+    ],
+    "tools": [
+      "deck",
+      "score",
+      "teams"
+    ],
+    "deck": "christmas-words",
+    "play": "turns",
+    "timer": 60,
+    "scoreBy": "teams"
+  },
+  {
+    "id": "christmas-would-you-rather",
+    "name": "Christmas Would You Rather",
+    "icon": "🎁",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 2,
+      "max": null
+    },
+    "minutes": {
+      "min": 5,
+      "max": 30
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "No winner. The fun is in hearing why.",
+    "setup": [
+      "Gather around, or pass the phone in the car."
+    ],
+    "steps": [
+      "Someone reads the card out loud.",
+      "On the count of three, everyone points left for the first choice or right for the second.",
+      "Each person says why they picked it.",
+      "Pass the phone to the next reader and tap Next."
+    ],
+    "variations": [
+      "Guess first: before anyone points, guess what Grandma or Grandpa will choose.",
+      "Make your own: after five cards, everyone makes up one Christmas question."
+    ],
+    "tools": [
+      "deck",
+      "first"
+    ],
+    "deck": "christmas-would-you-rather"
+  },
+  {
+    "id": "christmas-questions",
+    "name": "Christmas Memories",
+    "icon": "🕯️",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 2,
+      "max": null
+    },
+    "minutes": {
+      "min": 5,
+      "max": 60
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "No winner. Just stories worth keeping.",
+    "setup": [
+      "Put the phone in the middle of the table at Christmas dinner, or by the fire."
+    ],
+    "steps": [
+      "One person reads a question out loud.",
+      "Everyone who wants to answers. It's always fine to pass.",
+      "Ask the oldest person at the table to go last. Their stories are often the best.",
+      "Tap Next and pass the reading to the next person."
+    ],
+    "variations": [
+      "Save a story: when someone tells a great one, tap We played and write it in the note.",
+      "One a night: ask one question every night in December."
+    ],
+    "tools": [
+      "deck"
+    ],
+    "deck": "christmas-questions"
+  },
+  {
+    "id": "name-that-carol",
+    "name": "Name That Carol",
+    "icon": "🎶",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 8,
+    "players": {
+      "min": 3,
+      "max": null
+    },
+    "minutes": {
+      "min": 10,
+      "max": 30
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "Name the most Christmas songs.",
+    "setup": [
+      "Turn off any music and choose the first hummer.",
+      "Any Christmas or winter song counts, old or new."
+    ],
+    "steps": [
+      "The hummer hums a Christmas song. No words!",
+      "Everyone else calls out the name of the song.",
+      "The first right answer gets 1 point, and so does the hummer.",
+      "No one knows it? The hummer sings one word as a hint.",
+      "Whoever guessed it hums next.",
+      "The first player to 10 points wins."
+    ],
+    "variations": [
+      "Kazoo it: hum through a paper towel tube.",
+      "Sing along: once it's guessed, everyone sings the first verse together.",
+      "Teams: hum for your own team and see how many they get in 60 seconds."
+    ],
+    "tools": [
+      "score",
+      "timer"
+    ],
+    "timer": 60,
+    "scoreBy": "players"
+  },
+  {
+    "id": "white-elephant-dice",
+    "name": "Gift Swap Dice",
+    "icon": "🎲",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 4,
+      "max": 20
+    },
+    "minutes": {
+      "min": 15,
+      "max": 30
+    },
+    "places": [
+      "home"
+    ],
+    "supplies": [],
+    "win": "Hold the gift you love most when time runs out.",
+    "setup": [
+      "Everyone brings one small wrapped gift. Agree on a price, such as $5, or wrap something from around the house.",
+      "Put all the gifts in the middle and sit in a circle."
+    ],
+    "steps": [
+      "Take turns rolling one die. Tap Dice to roll on the phone.",
+      "Roll a 6? Take any gift from the middle.",
+      "Roll a 1? Take a gift from anyone.",
+      "Roll a 3? Everyone passes their gift one person to the left.",
+      "Any other number: pass the die. Keep going until every gift is taken.",
+      "Then start a 3-minute timer. Keep rolling, but now only 1s and 3s count.",
+      "When the timer ends, open what you're holding."
+    ],
+    "variations": [
+      "Little kids: no stealing from them, only swapping with their okay.",
+      "Two dice: roll doubles to steal.",
+      "Gag gifts: everyone wraps the funniest thing they can find at home."
+    ],
+    "tools": [
+      "dice",
+      "timer"
+    ],
+    "timer": 180
+  },
+  {
+    "id": "snowball-toss",
+    "name": "Snowball Toss",
+    "icon": "☃️",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 2,
+      "max": null
+    },
+    "minutes": {
+      "min": 5,
+      "max": 15
+    },
+    "places": [
+      "home",
+      "outside"
+    ],
+    "supplies": [
+      "paper"
+    ],
+    "win": "Score the most points by tossing snowballs into the bins.",
+    "setup": [
+      "Crumple paper into 10 snowballs. White paper looks best. Rolled-up socks work too.",
+      "Set out three bowls or baskets: close for 1 point, middle for 2 and far for 3.",
+      "Mark a throwing line with tape. Little kids can stand a big step closer."
+    ],
+    "steps": [
+      "Take turns throwing all 10 snowballs.",
+      "Add up your points and tap Scores to keep track.",
+      "Snowballs that bounce out don't count.",
+      "After three rounds each, the high score wins."
+    ],
+    "variations": [
+      "Trick shots: throw over your shoulder or with your other hand for double points.",
+      "Outside: use real snowballs and a bucket in the snow.",
+      "Team relay: teams race to get all their snowballs in a single bin."
+    ],
+    "tools": [
+      "score",
+      "first"
+    ],
+    "scoreBy": "players"
+  },
+  {
+    "id": "candy-cane-hunt",
+    "name": "Candy Cane Hunt",
+    "icon": "🍬",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 2,
+      "max": null
+    },
+    "minutes": {
+      "min": 10,
+      "max": 30
+    },
+    "places": [
+      "home",
+      "outside"
+    ],
+    "supplies": [],
+    "win": "Find the most hidden candy canes.",
+    "setup": [
+      "One grown-up hides candy canes around the house or yard while everyone waits in another room.",
+      "Count how many you hid, so you know when they're all found.",
+      "Hide some low and easy for the little ones, and some tricky ones for the big kids."
+    ],
+    "steps": [
+      "Start the timer for 5 minutes and let everyone loose.",
+      "Bring every candy cane you find back to the tree.",
+      "The hider can say \"warm\" or \"cold\" to help anyone stuck.",
+      "When time is up, count your candy canes.",
+      "The most candy canes wins, and gets to hide them next time."
+    ],
+    "variations": [
+      "Golden cane: hide one special cane worth a small prize.",
+      "Team colors: everyone looks for one color of cane only.",
+      "Clue hunt: write clues on paper that lead from one cane to the next."
+    ],
+    "tools": [
+      "timer",
+      "score"
+    ],
+    "timer": 300,
+    "scoreBy": "players"
+  },
+  {
+    "id": "mitten-wrap-race",
+    "name": "Mitten Wrap Race",
+    "icon": "🧤",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 8,
+    "players": {
+      "min": 2,
+      "max": null
+    },
+    "minutes": {
+      "min": 10,
+      "max": 30
+    },
+    "places": [
+      "home"
+    ],
+    "supplies": [],
+    "win": "Wrap the neatest present while wearing oven mitts.",
+    "setup": [
+      "Give each player a box or book, some wrapping paper, tape and a bow.",
+      "Everyone puts on oven mitts or thick winter mittens."
+    ],
+    "steps": [
+      "Start the 2-minute timer and begin wrapping. Mittens stay on the whole time!",
+      "When time is up, everyone stops and holds up their present.",
+      "Vote for the best one. You can't vote for your own.",
+      "The winner gets 1 point. Play three rounds."
+    ],
+    "variations": [
+      "Partners: one person holds the paper, the other tapes, both in mittens.",
+      "Real gifts: wrap actual presents for the family this way.",
+      "Little kids: skip the mittens and race the clock instead."
+    ],
+    "tools": [
+      "timer",
+      "score"
+    ],
+    "timer": 120,
+    "scoreBy": "players"
+  },
+  {
+    "id": "snowman-wrap",
+    "name": "Wrap the Snowman",
+    "icon": "🧻",
+    "modes": [
+      "seasonal"
+    ],
+    "age": 4,
+    "players": {
+      "min": 4,
+      "max": null
+    },
+    "minutes": {
+      "min": 10,
+      "max": 15
+    },
+    "places": [
+      "home"
+    ],
+    "supplies": [],
+    "win": "Turn a teammate into the best snowman before time runs out.",
+    "setup": [
+      "Split into teams of 2 to 4. Each team chooses one person to be the snowman.",
+      "Give each team one or two rolls of toilet paper, plus a scarf and a hat if you have them."
+    ],
+    "steps": [
+      "Start the 2-minute timer. Wrap your snowman from shoes to shoulders.",
+      "Leave the face clear so they can breathe and smile.",
+      "Add the scarf, hat and any buttons or decorations you can find.",
+      "When time is up, everyone steps back. A grown-up judges the best snowman.",
+      "Take a picture, then unwrap and play again with a new snowman."
+    ],
+    "variations": [
+      "Snowman says: the snowman can only give directions, not help.",
+      "Reindeer: make antlers out of paper and wrap a reindeer instead.",
+      "Recycle it: save the paper in a bag for the next round."
+    ],
+    "tools": [
+      "timer",
+      "teams"
+    ],
+    "timer": 120
   }
 ]
