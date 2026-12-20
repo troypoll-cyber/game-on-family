@@ -41,7 +41,7 @@ foreach ($game in $games) {
     foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin', 'play') { $problems += "$name uses an unknown tool: $tool" } }
     if ($game.scoreBy -and $game.scoreBy -notin 'players', 'teams') { $problems += "$name needs scoreBy to be players or teams." }
     if ($null -ne $game.timer -and $game.timer -isnot [int]) { $problems += "$name needs a timer in whole seconds." }
-    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five', 'guess', 'hangman', 'questions', 'know', 'dreams', 'carol') { $problems += "$name uses an unknown play setting: $($game.play)" }
+    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five', 'guess', 'hangman', 'questions', 'know', 'dreams', 'carol', 'survey') { $problems += "$name uses an unknown play setting: $($game.play)" }
     if ($game.play -in 'turns', 'tilt', 'potato', 'five', 'questions', 'know' -and -not $game.deck) { $problems += "$name needs a deck for its play setting." }
     if (('play' -in $game.tools) -ne [bool]($game.play -and $game.play -notin 'turns', 'tilt')) { $problems += "$name needs both the play tool and a play setting." }
     if ($game.picture -and (-not $game.pictureWords -or -not (Test-Path (Join-Path $root "img/$($game.picture)")))) { $problems += "$name needs its picture in img, and pictureWords to describe it." }
@@ -62,6 +62,14 @@ foreach ($file in Get-ChildItem (Join-Path $root 'data/decks') -Filter *.json) {
 }
 $jokes = Read-Data 'jokes.json'
 foreach ($joke in $jokes) { if (-not (Test-Path (Join-Path $root "data/decks/$($joke.id).json"))) { $problems += "jokes.json uses a missing deck: $($joke.id)" } }
+foreach ($group in (Read-Data 'surveys.json').groups) {
+    foreach ($survey in $group.cards) {
+        $points = @($survey.a | ForEach-Object { $_[1] })
+        if (-not $survey.q -or $points.Count -lt 3 -or $points.Count -gt 8) { $problems += "surveys.json, '$($survey.q)': needs a question and 3 to 8 answers." }
+        if (($points | Measure-Object -Sum).Sum -gt 100) { $problems += "surveys.json, '$($survey.q)': the points add up to more than 100." }
+        for ($i = 1; $i -lt $points.Count; $i++) { if ($points[$i] -gt $points[$i - 1]) { $problems += "surveys.json, '$($survey.q)': list the answers from most points to fewest." } }
+    }
+}
 $carols = Read-Data 'carols.json'
 foreach ($carol in $carols) {
     if (-not $carol.title -or $carol.bpm -isnot [int]) { $problems += "carols.json needs a title and a whole-number bpm for every song." }

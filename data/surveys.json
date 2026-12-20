@@ -1,0 +1,73 @@
+{
+  "name": "Survey Showdown",
+  "groups": [
+    {
+      "name": "Christmas",
+      "cards": [
+        { "q": "Name something people leave out for Santa.", "a": [["Cookies", 52], ["Milk", 28], ["Carrots", 9], ["A note", 5], ["Hot cocoa", 3]] },
+        { "q": "Name something you hang on a Christmas tree.", "a": [["Ornaments", 40], ["Lights", 25], ["Tinsel", 12], ["Candy canes", 9], ["A star or angel", 6], ["Garland", 4]] },
+        { "q": "Name a Christmas song everyone knows.", "a": [["Jingle Bells", 38], ["Silent Night", 17], ["Rudolph", 15], ["We Wish You a Merry Christmas", 10], ["Deck the Halls", 7], ["Frosty the Snowman", 6]] },
+        { "q": "Name something kids ask Santa for.", "a": [["Toys", 30], ["Video games", 22], ["A bike", 14], ["A puppy", 12], ["A phone", 8], ["Candy", 5]] },
+        { "q": "Name something people do on Christmas morning.", "a": [["Open presents", 50], ["Eat breakfast", 16], ["Go to church", 10], ["Check stockings", 9], ["Take pictures", 6], ["Sleep in", 4]] },
+        { "q": "Name a food people eat at Christmas dinner.", "a": [["Ham", 34], ["Turkey", 26], ["Mashed potatoes", 12], ["Pie", 9], ["Stuffing", 7], ["Rolls", 5]] },
+        { "q": "Name one of Santa's reindeer.", "a": [["Rudolph", 35], ["Dasher", 18], ["Prancer", 12], ["Comet", 10], ["Blitzen", 9], ["Dancer", 7], ["Cupid", 5]] },
+        { "q": "Name something that's red at Christmas.", "a": [["Santa's suit", 35], ["Rudolph's nose", 20], ["Stockings", 14], ["Bows", 10], ["Candy canes", 8], ["Poinsettias", 6]] },
+        { "q": "Name something you need to build a snowman.", "a": [["Snow", 40], ["A carrot", 22], ["A hat", 12], ["A scarf", 10], ["Coal or buttons", 8], ["Sticks", 5]] },
+        { "q": "Name something people put on their front door or porch for Christmas.", "a": [["A wreath", 55], ["Lights", 18], ["Garland", 8], ["A bow", 6], ["Inflatables", 5], ["Bells", 3]] },
+        { "q": "Name something people lose or break during the holidays.", "a": [["Their patience", 25], ["Ornaments", 22], ["Christmas lights", 15], ["Their diet", 14], ["New toys", 9], ["The remote", 5]] },
+        { "q": "Name a place you might see Santa.", "a": [["The mall", 45], ["The North Pole", 15], ["A parade", 12], ["Your chimney", 10], ["A party", 8], ["On TV", 5]] },
+        { "q": "Name something that can go wrong on Christmas.", "a": [["The food burns", 26], ["The lights don't work", 20], ["The tree falls over", 15], ["Kids wake up too early", 12], ["No batteries", 10], ["Someone gets sick", 7]] },
+        { "q": "Name a Christmas movie.", "a": [["Home Alone", 30], ["Elf", 22], ["A Christmas Story", 14], ["The Grinch", 12], ["The Polar Express", 8], ["Miracle on 34th Street", 5]] },
+        { "q": "Name something people drink at Christmas.", "a": [["Hot cocoa", 42], ["Eggnog", 26], ["Apple cider", 12], ["Coffee", 8], ["Punch", 5], ["Milk", 4]] },
+        { "q": "Name something you'd find in a stocking.", "a": [["Candy", 40], ["Small toys", 18], ["Gift cards", 12], ["Socks", 9], ["An orange", 7], ["Coal", 5]] },
+        { "q": "Name something that's hard to wrap.", "a": [["A bike", 30], ["A ball", 22], ["Clothes", 14], ["A pet", 12], ["A big TV", 10], ["Shoes", 6]] },
+        { "q": "Name a job Santa's elves might have.", "a": [["Making toys", 45], ["Wrapping presents", 20], ["Feeding reindeer", 12], ["Checking the list", 10], ["Baking cookies", 6], ["Delivering mail", 4]] }
+      ]
+    },
+    {
+      "name": "Everyday",
+      "cards": [
+        { "q": "Name something people do right after they wake up.", "a": [["Brush their teeth", 30], ["Use the bathroom", 22], ["Check their phone", 18], ["Make coffee", 12], ["Shower", 9], ["Stretch", 4]] },
+        { "q": "Name something you might forget when you leave the house.", "a": [["Keys", 38], ["Phone", 27], ["Wallet", 15], ["Lunch", 7], ["Glasses", 5], ["To turn off the lights", 4]] },
+        { "q": "Name something that comes in pairs.", "a": [["Shoes", 33], ["Socks", 25], ["Earrings", 12], ["Gloves", 10], ["Twins", 8], ["Eyes", 6]] },
+        { "q": "Name something people are afraid of.", "a": [["Spiders", 32], ["Snakes", 20], ["Heights", 18], ["The dark", 12], ["Clowns", 8], ["Needles", 5]] },
+        { "q": "Name an animal you'd see on a farm.", "a": [["Cow", 35], ["Pig", 22], ["Chicken", 16], ["Horse", 12], ["Sheep", 8], ["Goat", 5]] },
+        { "q": "Name something people do at the beach.", "a": [["Swim", 38], ["Build sandcastles", 20], ["Sunbathe", 18], ["Look for shells", 10], ["Surf", 6], ["Read", 4]] },
+        { "q": "Name a reason you might be late.", "a": [["Traffic", 40], ["Overslept", 25], ["Couldn't find my keys", 10], ["Kids weren't ready", 9], ["Car trouble", 8], ["Lost track of time", 5]] },
+        { "q": "Name a job where you wear a uniform.", "a": [["Police officer", 30], ["Firefighter", 22], ["Nurse", 15], ["Soldier", 12], ["Mail carrier", 8], ["Chef", 6]] },
+        { "q": "Name something with a lot of buttons.", "a": [["A remote control", 38], ["A keyboard", 22], ["A shirt", 15], ["A phone", 10], ["A calculator", 8], ["An elevator", 4]] },
+        { "q": "Name something people pack for a vacation.", "a": [["Clothes", 30], ["Sunscreen", 20], ["A toothbrush", 15], ["A phone charger", 12], ["Snacks", 9], ["A book", 6]] }
+      ]
+    },
+    {
+      "name": "Family and home",
+      "cards": [
+        { "q": "Name a chore kids try to get out of.", "a": [["Cleaning their room", 35], ["Dishes", 25], ["Taking out the trash", 15], ["Laundry", 10], ["Making the bed", 8], ["Feeding the pet", 4]] },
+        { "q": "Name something moms always say.", "a": [["Clean your room", 25], ["Be careful", 20], ["I love you", 18], ["Because I said so", 15], ["Did you brush your teeth?", 9], ["Ask your dad", 6]] },
+        { "q": "Name something dads always do.", "a": [["Tell bad jokes", 30], ["Fall asleep on the couch", 22], ["Grill", 15], ["Fix things", 12], ["Turn down the thermostat", 10], ["Hog the remote", 6]] },
+        { "q": "Name a place where families argue.", "a": [["In the car", 28], ["The kitchen", 24], ["The living room", 20], ["The bathroom", 10], ["The grocery store", 8], ["At dinner", 6]] },
+        { "q": "Name something you find under couch cushions.", "a": [["Coins", 35], ["Crumbs", 25], ["The remote", 18], ["Toys", 9], ["Hair ties", 5], ["Pens", 4]] },
+        { "q": "Name a reason a kid wakes up their parents at night.", "a": [["A bad dream", 40], ["They're sick", 20], ["They need water", 12], ["They're scared", 10], ["Bathroom", 8], ["Can't sleep", 6]] },
+        { "q": "Name something a family might do on a Sunday.", "a": [["Go to church", 30], ["Eat a big breakfast", 20], ["Watch sports", 15], ["Take a nap", 12], ["Visit Grandma", 10], ["Yard work", 6]] },
+        { "q": "Name something every kitchen has.", "a": [["A fridge", 35], ["A stove", 25], ["A sink", 18], ["A microwave", 10], ["A toaster", 6], ["A junk drawer", 4]] },
+        { "q": "Name a pet people keep.", "a": [["Dog", 45], ["Cat", 30], ["Fish", 10], ["Hamster", 6], ["Bird", 4], ["Rabbit", 3]] },
+        { "q": "Name something you say to someone leaving the house.", "a": [["Goodbye", 30], ["I love you", 25], ["Be careful", 18], ["See you later", 12], ["Have a good day", 9], ["Drive safe", 4]] }
+      ]
+    },
+    {
+      "name": "Food",
+      "cards": [
+        { "q": "Name a pizza topping.", "a": [["Pepperoni", 45], ["Sausage", 15], ["Mushrooms", 12], ["Extra cheese", 9], ["Pineapple", 7], ["Onions", 5]] },
+        { "q": "Name a food people eat at the movies.", "a": [["Popcorn", 60], ["Candy", 18], ["Nachos", 9], ["Hot dogs", 5], ["Pretzels", 4], ["Ice cream", 2]] },
+        { "q": "Name something you put on a hot dog.", "a": [["Ketchup", 35], ["Mustard", 30], ["Relish", 12], ["Onions", 9], ["Chili", 7], ["Cheese", 4]] },
+        { "q": "Name a breakfast food.", "a": [["Eggs", 30], ["Pancakes", 22], ["Cereal", 18], ["Bacon", 12], ["Waffles", 8], ["Toast", 6]] },
+        { "q": "Name a fruit that's red.", "a": [["Apple", 40], ["Strawberry", 30], ["Cherry", 15], ["Raspberry", 6], ["Watermelon", 5], ["Tomato", 3]] },
+        { "q": "Name a food kids refuse to eat.", "a": [["Broccoli", 35], ["Brussels sprouts", 20], ["Spinach", 15], ["Peas", 12], ["Liver", 6], ["Mushrooms", 5]] },
+        { "q": "Name something you eat with a spoon.", "a": [["Soup", 40], ["Cereal", 30], ["Ice cream", 12], ["Yogurt", 9], ["Pudding", 5], ["Oatmeal", 3]] },
+        { "q": "Name a flavor of ice cream.", "a": [["Chocolate", 38], ["Vanilla", 30], ["Strawberry", 12], ["Cookies and cream", 9], ["Mint chocolate chip", 6], ["Rocky road", 3]] },
+        { "q": "Name a food you'd bring to a picnic.", "a": [["Sandwiches", 35], ["Watermelon", 18], ["Chips", 15], ["Fried chicken", 12], ["Potato salad", 9], ["Hot dogs", 6]] },
+        { "q": "Name something you put on a salad.", "a": [["Dressing", 40], ["Croutons", 18], ["Tomatoes", 14], ["Cheese", 12], ["Cucumbers", 8], ["Bacon bits", 5]] }
+      ]
+    }
+  ]
+}

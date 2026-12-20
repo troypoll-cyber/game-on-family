@@ -31,7 +31,7 @@ another one (with a comma between them), and change the words.
 | `deck` | Only with the `deck` tool: a file name in `data/decks`, without `.json` |
 | `timer` | Optional: seconds to set the timer to, such as `60` |
 | `scoreBy` | Optional: `teams` or `players` |
-| `play` | Optional: `turns` shows the cards in timed team turns with scores, and `tilt` is the same with the phone on a forehead. Some games have a special screen: `plates`, `alphabet`, `fancy`, `bingo`, `fishbowl`, `potato`, `werewolf`, `freeze`, `simon`, `lights`, `five`, `guess`, `hangman`, `questions`, `know`, `dreams`, `carol` |
+| `play` | Optional: `turns` shows the cards in timed team turns with scores, and `tilt` is the same with the phone on a forehead. Some games have a special screen: `plates`, `alphabet`, `fancy`, `bingo`, `fishbowl`, `potato`, `werewolf`, `freeze`, `simon`, `lights`, `five`, `guess`, `hangman`, `questions`, `know`, `dreams`, `carol`, `survey` |
 | `picture` | Optional: a drawing in `img`, with `pictureWords` to describe it for anyone who can't see it |
 
 Bingo squares are in `data/bingo.json`, and the fancy car brands and points are in
@@ -39,6 +39,9 @@ Bingo squares are in `data/bingo.json`, and the fancy car brands and points are 
 and Simon's commands are in `data/simon-says.json`.
 Seasonal games only come up in "Pick a game for us" from November 15 to January 6,
 and their tile moves to the top of Home during that time.
+The Survey Showdown surveys are in `data/surveys.json`, in groups. Each survey is a
+question and up to 8 answers, each with its points: `["Cookies", 52]`. List answers
+from most points to fewest, with the points adding up to 100 or less.
 The tunes for Name That Carol are in `data/carols.json`. Each note is written like
 `E4:1`: the note, its octave (4 is middle C's octave), and how many beats it lasts.
 Use `F#4` for sharps, `Bb4` for flats, and `R:1` for a rest. `bpm` sets the speed.

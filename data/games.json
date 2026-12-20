@@ -2031,5 +2031,54 @@
       "teams"
     ],
     "timer": 120
+  },
+  {
+    "id": "survey-showdown",
+    "name": "Survey Showdown",
+    "icon": "📋",
+    "modes": [
+      "party",
+      "family",
+      "dinner"
+    ],
+    "age": 8,
+    "players": {
+      "min": 5,
+      "max": null
+    },
+    "minutes": {
+      "min": 30,
+      "max": 60
+    },
+    "places": [
+      "home",
+      "outside"
+    ],
+    "supplies": [],
+    "win": "Your team is the first to 300 points by finding the most popular survey answers.",
+    "setup": [
+      "Split into two teams and stand or sit facing each other, like on a TV game show.",
+      "Choose a host to hold the phone. The host can see the answers, so they don't play.",
+      "Tap Play, type your team names and choose a survey group, such as Christmas."
+    ],
+    "steps": [
+      "The host reads the survey question. The board shows how many answers there are, but not what they are.",
+      "Face-off: one player from each team slaps the table. Whoever slaps first answers first.",
+      "If their answer is on the board, the host taps it. The team with the higher answer chooses to play, and the host taps their team.",
+      "That team takes turns giving answers. The host taps each right one, and its points go in the bank.",
+      "Wrong answer? The host taps Wrong answer for a strike. Three strikes, and the other team can steal.",
+      "To steal, the other team talks it over and gives one answer. If it's on the board, they win the whole bank. If not, the playing team keeps it.",
+      "Find every answer before three strikes and your team wins the bank. Round 4 is double points, and every round after is triple.",
+      "The first team to 300 points wins."
+    ],
+    "variations": [
+      "Little kids: let them whisper an answer to a teammate, or skip strikes in the first round.",
+      "Fast finish: the winning team picks two players. Each answers five surveys alone, and the host adds up the points.",
+      "Make your own: ask everyone at a party one question, then add it to the surveys file."
+    ],
+    "tools": [
+      "play"
+    ],
+    "play": "survey"
   }
 ]

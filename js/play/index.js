@@ -14,6 +14,7 @@ import { renderKnow } from './know.js';
 import { renderPlates } from './plates.js';
 import { renderPotato } from './potato.js';
 import { renderQuestions } from './questions.js';
+import { renderSurvey } from './survey.js';
 import { renderWerewolf } from './werewolf.js';
 
 const playScreens = {
@@ -21,7 +22,7 @@ const playScreens = {
   fishbowl: renderFishbowl, potato: renderPotato, werewolf: renderWerewolf,
   freeze: renderCaller, simon: renderCaller, lights: renderCaller, five: renderFive,
   guess: renderGuess, hangman: renderHangman, questions: renderQuestions,
-  know: renderKnow, dreams: renderDreams, carol: renderCarol,
+  know: renderKnow, dreams: renderDreams, carol: renderCarol, survey: renderSurvey,
 };
 
 export function renderPlay(root, context) {

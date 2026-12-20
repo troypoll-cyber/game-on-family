@@ -211,6 +211,29 @@ button:disabled { opacity: .45; cursor: default; }
 .carol .chip { flex: 1; min-width: 0; padding: 0; }
 .carol .score-strip button:disabled { opacity: 1; cursor: default; }
 
+.deck-screen.survey-screen { --accent: #1B4F8F; background: #1B4F8F; color: #FFFFFF; --text: #FFFFFF; --button: var(--sun); --button-text: var(--ink); --focus: var(--sun); }
+.survey-screen .deck-top h1 { color: var(--sun); }
+.survey-question { display: flex; align-items: center; gap: .75rem; padding: .9rem 1rem; border-radius: 1.25rem; background: #FFFFFF; color: var(--ink); font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
+.survey-question p:first-child { flex: 1; }
+.survey-bank { flex: none; min-width: 4.5rem; padding: .4rem .6rem; border-radius: .9rem; background: var(--ink); color: var(--sun); font-size: 1.9rem; font-weight: 900; text-align: center; font-variant-numeric: tabular-nums; }
+.survey-board { display: grid; grid-auto-flow: column; grid-template-rows: repeat(var(--rows), 1fr); grid-template-columns: 1fr 1fr; gap: .45rem; }
+.tile { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; min-height: 4rem; padding: .3rem .5rem; border: 3px solid var(--sun); border-radius: .9rem; background: #0E3566; color: #FFFFFF; line-height: 1.1; }
+.tile:disabled { opacity: 1; cursor: default; }
+.tile-number { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--sun); color: var(--ink); font-size: 1.3rem; font-weight: 900; }
+.tile-peek { margin-top: .2rem; font-size: .95rem; font-weight: 700; opacity: .75; overflow-wrap: anywhere; }
+.tile.open { flex-direction: row; justify-content: space-between; gap: .4rem; background: var(--sun); color: var(--ink); text-align: left; }
+.tile.open.missed { background: #C9D6E8; }
+.tile-answer { font-size: 1.1rem; font-weight: 900; overflow-wrap: anywhere; }
+.tile.open strong { flex: none; font-size: 1.5rem; font-weight: 900; }
+.survey-status { font-size: 1.35rem; font-weight: 800; line-height: 1.25; text-align: center; }
+.strikes { color: #FF6B5E; font-size: 1.6rem; letter-spacing: .1em; }
+.survey-screen .second-button { flex: 1; border-color: var(--sun); color: #FFFFFF; }
+.survey-screen .score-strip button { color: var(--ink); }
+.survey-screen .score-strip button:disabled { opacity: 1; cursor: default; }
+.survey-screen .quiet-button { color: #FFFFFF; }
+.strike-flash { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: rgb(4 24 27 / .55); color: #FF3B2F; font-size: clamp(7rem, 40vw, 16rem); font-weight: 900; letter-spacing: .05em; pointer-events: none; animation: strike .25s ease-out; }
+@keyframes strike { from { transform: scale(1.6); opacity: 0; } }
+
 /* Top of the list and game screens */
 .bar-header {
   padding: calc(.75rem + env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 1.5rem max(1.25rem, env(safe-area-inset-left));
@@ -541,7 +564,7 @@ input {
 @media (prefers-reduced-motion: reduce) {
   .first-visit .watch-hand { animation: none; }
   .splash, .coin, .finger { transition: none; }
-  .flash, .potato { animation: none; }
+  .flash, .potato, .strike-flash { animation: none; }
   .paper { display: none; }
 }
 
@@ -750,6 +773,9 @@ label.second-button:focus-within { outline: 4px solid var(--focus); outline-offs
   .letter-keys { grid-template-columns: repeat(13, 1fr); }
   .note-dots i { width: 2.4rem; height: 2.4rem; font-size: 1.6rem; }
   .carol .chip { min-height: 2.75rem; }
+  .survey-board { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(4, 1fr); }
+  .tile { min-height: 3rem; }
+  .survey-question { font-size: 1.1rem; padding: .5rem .8rem; }
   .potato { font-size: 5rem; }
   .role-icon { font-size: 2.5rem; }
   .who-grid { grid-template-columns: repeat(4, 1fr); }

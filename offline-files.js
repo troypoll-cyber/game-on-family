@@ -1,5 +1,5 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '9a2227cd613e';
+self.OFFLINE_VERSION = 'c78d30ca9182';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
@@ -31,6 +31,7 @@ self.OFFLINE_FILES = [
   'data/modes.json',
   'data/plates.json',
   'data/simon-says.json',
+  'data/surveys.json',
   'data/werewolf.json',
   'img/apple-touch-icon.png',
   'img/couch-game.svg',
@@ -73,6 +74,7 @@ self.OFFLINE_FILES = [
   'js/play/potato.js',
   'js/play/questions.js',
   'js/play/shared.js',
+  'js/play/survey.js',
   'js/play/werewolf.js',
   'js/players.js',
   'js/scores.js',

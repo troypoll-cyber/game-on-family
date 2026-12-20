@@ -164,3 +164,14 @@ export function playMelody({ notes, bpm }, count = Infinity, onNote = () => {}) 
   stop.done = done;
   return stop;
 }
+
+// The game-show sounds: a bright ding for a right answer, a buzzer for a strike.
+export function ding() {
+  beep(1319, 0, 0.5, 0.6);
+  beep(1760, 0.08, 0.7, 0.45);
+}
+export function strike() {
+  beep(140, 0, 0.7, 0.9);
+  beep(147, 0, 0.7, 0.9);
+  navigator.vibrate?.(500);
+}
