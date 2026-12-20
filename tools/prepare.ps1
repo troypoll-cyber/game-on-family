@@ -41,7 +41,7 @@ foreach ($game in $games) {
     foreach ($tool in $game.tools) { if ($tool -notin 'deck', 'score', 'timer', 'first', 'teams', 'dice', 'coin', 'play') { $problems += "$name uses an unknown tool: $tool" } }
     if ($game.scoreBy -and $game.scoreBy -notin 'players', 'teams') { $problems += "$name needs scoreBy to be players or teams." }
     if ($null -ne $game.timer -and $game.timer -isnot [int]) { $problems += "$name needs a timer in whole seconds." }
-    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five', 'guess', 'hangman', 'questions', 'know', 'dreams') { $problems += "$name uses an unknown play setting: $($game.play)" }
+    if ($game.play -and $game.play -notin 'turns', 'tilt', 'plates', 'alphabet', 'fancy', 'bingo', 'fishbowl', 'potato', 'werewolf', 'freeze', 'simon', 'lights', 'five', 'guess', 'hangman', 'questions', 'know', 'dreams', 'carol') { $problems += "$name uses an unknown play setting: $($game.play)" }
     if ($game.play -in 'turns', 'tilt', 'potato', 'five', 'questions', 'know' -and -not $game.deck) { $problems += "$name needs a deck for its play setting." }
     if (('play' -in $game.tools) -ne [bool]($game.play -and $game.play -notin 'turns', 'tilt')) { $problems += "$name needs both the play tool and a play setting." }
     if ($game.picture -and (-not $game.pictureWords -or -not (Test-Path (Join-Path $root "img/$($game.picture)")))) { $problems += "$name needs its picture in img, and pictureWords to describe it." }
@@ -62,6 +62,11 @@ foreach ($file in Get-ChildItem (Join-Path $root 'data/decks') -Filter *.json) {
 }
 $jokes = Read-Data 'jokes.json'
 foreach ($joke in $jokes) { if (-not (Test-Path (Join-Path $root "data/decks/$($joke.id).json"))) { $problems += "jokes.json uses a missing deck: $($joke.id)" } }
+$carols = Read-Data 'carols.json'
+foreach ($carol in $carols) {
+    if (-not $carol.title -or $carol.bpm -isnot [int]) { $problems += "carols.json needs a title and a whole-number bpm for every song." }
+    foreach ($token in "$($carol.notes)".Trim() -split '\s+') { if ($token -notmatch '^([A-G][#b]?\d|R):\d+(\.\d+)?$') { $problems += "carols.json, $($carol.title): '$token' should look like E4:1 or R:0.5" } }
+}
 if (@((Read-Data 'plates.json').states).Count -ne 50) { $problems += 'plates.json needs exactly 50 states.' }
 $bingo = Read-Data 'bingo.json'
 if (@($bingo).Count -lt 24) { $problems += 'bingo.json needs at least 24 items.' }

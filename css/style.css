@@ -204,6 +204,13 @@ button:disabled { opacity: .45; cursor: default; }
 .joke .choice { display: block; }
 .joke .choice-a { margin-top: 1.5rem; }
 
+.note-dots { display: flex; justify-content: center; gap: .4rem; font-size: 2.4rem; line-height: 1; }
+.note-dots i { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border: 3px solid currentColor; border-radius: 50%; font-style: normal; opacity: .35; transition: background .1s, opacity .1s; }
+.note-dots i.on { background: var(--sun); color: var(--ink); border-color: var(--sun); opacity: 1; }
+.carol .chips { flex-wrap: nowrap; gap: .4rem; }
+.carol .chip { flex: 1; min-width: 0; padding: 0; }
+.carol .score-strip button:disabled { opacity: 1; cursor: default; }
+
 /* Top of the list and game screens */
 .bar-header {
   padding: calc(.75rem + env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 1.5rem max(1.25rem, env(safe-area-inset-left));
@@ -741,6 +748,8 @@ label.second-button:focus-within { outline: 4px solid var(--focus); outline-offs
   .count-down { font-size: 4rem; }
   .not-words { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 1.2rem; font-size: 1.4rem; }
   .letter-keys { grid-template-columns: repeat(13, 1fr); }
+  .note-dots i { width: 2.4rem; height: 2.4rem; font-size: 1.6rem; }
+  .carol .chip { min-height: 2.75rem; }
   .potato { font-size: 5rem; }
   .role-icon { font-size: 2.5rem; }
   .who-grid { grid-template-columns: repeat(4, 1fr); }

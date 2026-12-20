@@ -108,3 +108,59 @@ export function alarm() {
   beep(1047, 0.9, 0.7, 0.8);
   navigator.vibrate?.([300, 120, 300, 120, 600]);
 }
+
+// Plays a tune like "E4:1 G4:0.5 R:1": a note and how many beats it lasts,
+// with R for a rest. Plays only the first `count` notes, and calls onNote(i)
+// as each one starts. Returns a function that stops the music at once.
+const STEPS = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+export function pitchOf(name) {
+  const [, letter, mark, octave] = name.match(/^([A-G])([#b]?)(\d)$/);
+  const midi = 12 * (Number(octave) + 1) + STEPS[letter] + (mark === '#' ? 1 : mark === 'b' ? -1 : 0);
+  return 440 * 2 ** ((midi - 69) / 12);
+}
+
+export function playMelody({ notes, bpm }, count = Infinity, onNote = () => {}) {
+  if (audio?.state !== 'running') return () => {};
+  const out = audio.createGain();
+  out.gain.value = 0.9;
+  out.connect(audio.destination);
+  const beat = 60 / bpm;
+  const timers = [];
+  let at = audio.currentTime + 0.08;
+  let played = 0;
+
+  for (const token of notes.trim().split(/\s+/)) {
+    if (played >= count) break;
+    const [name, beats] = token.split(':');
+    const length = Number(beats) * beat;
+    if (name !== 'R') {
+      const pitch = pitchOf(name);
+      // A music-box sound: a clear note with a softer one an octave up.
+      [[1, 0.55], [2, 0.12]].forEach(([times, volume]) => {
+        const tone = audio.createOscillator();
+        const gain = audio.createGain();
+        tone.type = times === 1 ? 'triangle' : 'sine';
+        tone.frequency.value = pitch * times;
+        gain.gain.setValueAtTime(0.0001, at);
+        gain.gain.exponentialRampToValueAtTime(volume, at + 0.015);
+        gain.gain.exponentialRampToValueAtTime(volume * 0.5, at + Math.min(0.25, length * 0.6));
+        gain.gain.exponentialRampToValueAtTime(0.0001, at + Math.max(0.12, length * 0.95));
+        tone.connect(gain).connect(out);
+        tone.start(at);
+        tone.stop(at + length + 0.05);
+      });
+      const which = played;
+      timers.push(setTimeout(() => onNote(which), (at - audio.currentTime) * 1000));
+      played += 1;
+    }
+    at += length;
+  }
+  const done = new Promise((resolve) => timers.push(setTimeout(resolve, (at - audio.currentTime) * 1000)));
+  const stop = () => {
+    timers.forEach(clearTimeout);
+    out.gain.cancelScheduledValues(audio.currentTime);
+    out.disconnect();
+  };
+  stop.done = done;
+  return stop;
+}

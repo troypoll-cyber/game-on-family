@@ -1771,7 +1771,7 @@
     ],
     "age": 8,
     "players": {
-      "min": 3,
+      "min": 2,
       "max": null
     },
     "minutes": {
@@ -1785,30 +1785,29 @@
       "out"
     ],
     "supplies": [],
-    "win": "Name the most Christmas songs.",
+    "win": "Name the carol in fewer notes than anyone else.",
     "setup": [
-      "Turn off any music and choose the first hummer.",
-      "Any Christmas or winter song counts, old or new."
+      "Tap Play and choose who's playing. Add team names, such as Kids and Grown-ups, to play in teams.",
+      "Turn the phone's volume up and set it where everyone can hear."
     ],
     "steps": [
-      "The hummer hums a Christmas song. No words!",
-      "Everyone else calls out the name of the song.",
-      "The first right answer gets 1 point, and so does the hummer.",
-      "No one knows it? The hummer sings one word as a hint.",
-      "Whoever guessed it hums next.",
-      "The first player to 10 points wins."
+      "A new carol is hidden. Bid like the TV quiz: \"I can name that carol in 4 notes.\" \"I can name it in 3!\"",
+      "Keep bidding lower until someone says, \"Name that carol!\" The lowest bid wins.",
+      "Tap that number of notes, then tap Play. The phone plays only that many.",
+      "The bidder gets one guess. Then tap Answer to hear the song and see the title.",
+      "Got it? Tap their name. Fewer notes earn more points: 1 note is worth 7, and 7 notes are worth 1.",
+      "Wrong? Everyone else can try once more at 7 notes, or tap Nobody got it.",
+      "The first player to 20 points wins."
     ],
     "variations": [
-      "Kazoo it: hum through a paper towel tube.",
-      "Sing along: once it's guessed, everyone sings the first verse together.",
-      "Teams: hum for your own team and see how many they get in 60 seconds."
+      "No bidding: start at 1 note and add one at a time. The first to shout the answer wins the points.",
+      "Hum it back: the winner also has to hum the next line.",
+      "Sing along: after each answer, everyone sings the first line together."
     ],
     "tools": [
-      "score",
-      "timer"
+      "play"
     ],
-    "timer": 60,
-    "scoreBy": "players"
+    "play": "carol"
   },
   {
     "id": "white-elephant-dice",

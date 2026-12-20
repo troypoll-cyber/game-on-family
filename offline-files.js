@@ -1,10 +1,11 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '74ff7438a2b1';
+self.OFFLINE_VERSION = '9a2227cd613e';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
   'css/style.css',
   'data/bingo.json',
+  'data/carols.json',
   'data/decks/charades.json',
   'data/decks/christmas-questions.json',
   'data/decks/christmas-words.json',
@@ -59,6 +60,7 @@ self.OFFLINE_FILES = [
   'js/play/alphabet.js',
   'js/play/bingo.js',
   'js/play/caller.js',
+  'js/play/carol.js',
   'js/play/dreams.js',
   'js/play/fancy.js',
   'js/play/fishbowl.js',
