@@ -102,7 +102,7 @@ export async function renderLog(root, { id, query, go, goBack, isCurrent }) {
     </header>
     <form class="page tool-page log-form" id="log">
       <div><label for="title">What did you do together?</label>
-        <input id="title" required maxlength="60" autocomplete="off" autocapitalize="sentences" value="${esc(old?.title ?? game?.name ?? '')}" placeholder="Evening walk"></div>
+        <input id="title" required maxlength="60" autocomplete="off" autocapitalize="sentences" value="${esc(old?.title ?? game?.name ?? query.get('title') ?? '')}" placeholder="Evening walk"></div>
       <div><label for="date">When?</label>
         <input id="date" type="date" required max="${today()}" value="${esc(old?.date ?? today())}"></div>
       <div><label for="note">Anything to remember? (optional)</label>

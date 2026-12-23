@@ -70,6 +70,17 @@ foreach ($group in (Read-Data 'surveys.json').groups) {
         for ($i = 1; $i -lt $points.Count; $i++) { if ($points[$i] -gt $points[$i - 1]) { $problems += "surveys.json, '$($survey.q)': list the answers from most points to fewest." } }
     }
 }
+$dateData = Read-Data 'dates.json'
+$budgetIds = @($dateData.budgets | ForEach-Object { $_[0] })
+$typeIds = @($dateData.types | ForEach-Object { $_[0] })
+foreach ($date in $dateData.dates) {
+    if (-not $date.title -or -not $date.how -or -not $date.talk) { $problems += "dates.json, '$($date.title)': needs a title, how and talk." }
+    if ($budgetIds -notcontains $date.cost) { $problems += "dates.json, '$($date.title)': cost should be one of $($budgetIds -join ', ')." }
+    if ($typeIds -notcontains $date.type) { $problems += "dates.json, '$($date.title)': type should be one of $($typeIds -join ', ')." }
+    if (@('home', 'out') -notcontains $date.place) { $problems += "dates.json, '$($date.title)': place should be home or out." }
+    if ($date.minutes -isnot [int] -or $date.minutes -lt 5) { $problems += "dates.json, '$($date.title)': minutes should be a whole number." }
+}
+if (@($dateData.dates | Group-Object title | Where-Object Count -gt 1).Count) { $problems += 'dates.json has two ideas with the same title.' }
 $carols = Read-Data 'carols.json'
 foreach ($carol in $carols) {
     if (-not $carol.title -or $carol.bpm -isnot [int]) { $problems += "carols.json needs a title and a whole-number bpm for every song." }

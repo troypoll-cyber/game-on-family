@@ -44,6 +44,15 @@ function orderedModes() {
 }
 
 function modeTile(mode) {
+  // The spouse games live inside Just Us, with the date ideas.
+  if (mode.id === 'date-night') {
+    return `
+    <a class="mode-tile" href="#/us" style="--accent:${esc(mode.color)}">
+      <span class="mode-icon" aria-hidden="true">${esc(mode.icon)}</span>
+      <span class="mode-name">Just Us</span>
+      <span class="mode-count">Dates and games for two</span>
+    </a>`;
+  }
   const count = games.filter((game) => game.modes.includes(mode.id)).length;
   return `
     <a class="mode-tile" href="#/games/${esc(mode.id)}" style="--accent:${esc(mode.color)}">

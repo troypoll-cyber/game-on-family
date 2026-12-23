@@ -20,6 +20,7 @@ import { renderTools } from './tools/list.js';
 import { renderPlayers } from './tools/players.js';
 import { renderScore } from './tools/score.js';
 import { renderTeams } from './tools/teams.js';
+import { renderUs } from './us.js';
 import { renderTimer } from './tools/timer.js';
 
 const SPLASH_MS = 1100;
@@ -34,7 +35,7 @@ const toolScreens = {
 const renderTool = (root, context) => (toolScreens[context.id] ?? (() => false))(root, context);
 const screens = {
   '': renderHome, games: renderList, game: renderGame, deck: renderDeck, tools: renderTools, tool: renderTool,
-  play: renderPlay, jokes: renderJokes, streak: renderStreak, log: renderLog, settings: renderSettings,
+  play: renderPlay, jokes: renderJokes, streak: renderStreak, log: renderLog, settings: renderSettings, us: renderUs,
 };
 
 let config;

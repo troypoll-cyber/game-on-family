@@ -39,6 +39,9 @@ Bingo squares are in `data/bingo.json`, and the fancy car brands and points are 
 and Simon's commands are in `data/simon-says.json`.
 Seasonal games only come up in "Pick a game for us" from November 15 to January 6,
 and their tile moves to the top of Home during that time.
+The date ideas in Just Us are in `data/dates.json`. Each idea has a `title`, a `cost`
+(`free`, `low` or `any`), a `type` from the `types` list, a `place` (`home` or `out`),
+about how many `minutes` it takes, `how` to do it, and a question to `talk` about.
 The Survey Showdown surveys are in `data/surveys.json`, in groups. Each survey is a
 question and up to 8 answers, each with its points: `["Cookies", 52]`. List answers
 from most points to fewest, with the points adding up to 100 or less.

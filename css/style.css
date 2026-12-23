@@ -234,6 +234,22 @@ button:disabled { opacity: .45; cursor: default; }
 .strike-flash { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: rgb(4 24 27 / .55); color: #FF3B2F; font-size: clamp(7rem, 40vw, 16rem); font-weight: 900; letter-spacing: .05em; pointer-events: none; animation: strike .25s ease-out; }
 @keyframes strike { from { transform: scale(1.6); opacity: 0; } }
 
+.us-menu { display: grid; gap: 1rem; }
+.us-link { display: flex; align-items: center; gap: 1rem; min-height: 6.5rem; padding: 1rem 1.25rem; border-radius: 1.25rem; background: var(--panel); text-decoration: none; }
+.us-icon { flex: none; font-size: 2.75rem; line-height: 1; }
+.us-name { display: block; font-size: 1.6rem; font-weight: 900; line-height: 1.15; }
+.us-note { display: block; margin-top: .2rem; font-size: 1.05rem; line-height: 1.3; }
+.date-filters { margin-top: 1rem; }
+.date-filters summary::first-letter { text-transform: uppercase; }
+.date-card summary { display: flex; align-items: center; gap: 1rem; min-height: 5.5rem; padding: .75rem 0; list-style: none; cursor: pointer; }
+.date-card summary::-webkit-details-marker { display: none; }
+.date-card.picked { margin-top: 1rem; padding: 0 1rem 1rem; border: 3px solid var(--button); border-radius: 1.25rem; }
+.date-body { display: grid; gap: .75rem; padding: 0 0 1.25rem; font-size: 1.15rem; line-height: 1.4; }
+.date-body .add-row { display: flex; gap: .75rem; }
+.date-body .add-row > * { flex: 1; min-height: 3.5rem; padding-inline: .5rem; font-size: 1.15rem; }
+.date-done { font-size: 1rem; font-weight: 800; white-space: nowrap; }
+.date-list:empty { display: none; }
+
 /* Top of the list and game screens */
 .bar-header {
   padding: calc(.75rem + env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 1.5rem max(1.25rem, env(safe-area-inset-left));

@@ -1,0 +1,1041 @@
+{
+ "budgets": [
+  [
+   "free",
+   "Free"
+  ],
+  [
+   "low",
+   "Low cost"
+  ],
+  [
+   "any",
+   "Bigger plans"
+  ]
+ ],
+ "types": [
+  [
+   "cozy",
+   "Cozy nights",
+   "🕯️"
+  ],
+  [
+   "outdoors",
+   "Outdoors",
+   "🌲"
+  ],
+  [
+   "food",
+   "Food",
+   "🍝"
+  ],
+  [
+   "creative",
+   "Creative",
+   "🎨"
+  ],
+  [
+   "adventure",
+   "Adventure",
+   "🎳"
+  ],
+  [
+   "learn",
+   "Learn together",
+   "📚"
+  ],
+  [
+   "serve",
+   "Help others",
+   "🤲"
+  ],
+  [
+   "memory",
+   "Memory lane",
+   "💞"
+  ]
+ ],
+ "dates": [
+  {
+   "title": "Living room picnic",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 60,
+   "how": "Spread a blanket on the floor, light a candle and eat dinner picnic-style after the kids are in bed.",
+   "talk": "What's a small thing that made you smile this week?"
+  },
+  {
+   "title": "Backyard stargazing",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "home",
+   "minutes": 45,
+   "how": "On a clear night, take blankets outside, turn off the porch light and look for shapes in the stars.",
+   "talk": "If we could live anywhere for a year, where would you pick?"
+  },
+  {
+   "title": "Blanket fort movie night",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 120,
+   "how": "Build a blanket fort big enough for two, bring snacks and a flashlight, and watch a movie inside it.",
+   "talk": "What did you love doing most as a kid?"
+  },
+  {
+   "title": "Old photos night",
+   "cost": "free",
+   "type": "memory",
+   "place": "home",
+   "minutes": 60,
+   "how": "Dig out old photos or videos from your early years together and go through them slowly.",
+   "talk": "What do you remember most about that time in our life?"
+  },
+  {
+   "title": "Wedding album night",
+   "cost": "free",
+   "type": "memory",
+   "place": "home",
+   "minutes": 45,
+   "how": "Look through your wedding photos or video and tell each other your favorite moments.",
+   "talk": "What's one thing about our wedding day that only you noticed?"
+  },
+  {
+   "title": "Love letter swap",
+   "cost": "free",
+   "type": "creative",
+   "place": "home",
+   "minutes": 45,
+   "how": "Each write a letter to the other. Swap and read them out loud, or seal them to open on your anniversary.",
+   "talk": "What's a quality in me you hope our kids pick up?"
+  },
+  {
+   "title": "Sunrise walk",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 60,
+   "how": "Set an early alarm, grab something warm to drink and watch the sun come up together.",
+   "talk": "What are you looking forward to this month?"
+  },
+  {
+   "title": "Sunset drive",
+   "cost": "free",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 60,
+   "how": "Drive somewhere with a view, roll the windows down and watch the sunset.",
+   "talk": "What's a place you've always wanted to show me?"
+  },
+  {
+   "title": "Game night for two",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 60,
+   "how": "Pull out a board or card game and play just the two of you. The loser makes dessert.",
+   "talk": "What game did your family play when you were growing up?"
+  },
+  {
+   "title": "Hike a new trail",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 120,
+   "how": "Find a trail near home you've never walked. Pack water and a snack, and take your time.",
+   "talk": "What's a hard season you're proud we got through together?"
+  },
+  {
+   "title": "Library date",
+   "cost": "free",
+   "type": "learn",
+   "place": "out",
+   "minutes": 60,
+   "how": "Wander the library, each pick a book for the other, then read a chapter side by side.",
+   "talk": "What book changed the way you think?"
+  },
+  {
+   "title": "Bucket list night",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 45,
+   "how": "Each write ten things you'd love to do together someday. Compare lists and circle the ones that match.",
+   "talk": "Which one should we do first?"
+  },
+  {
+   "title": "Pantry cook-off",
+   "cost": "free",
+   "type": "food",
+   "place": "home",
+   "minutes": 60,
+   "how": "Make a meal using only what's already in the kitchen, like a cooking show challenge.",
+   "talk": "What's your favorite meal that I make?"
+  },
+  {
+   "title": "Backyard campout",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "home",
+   "minutes": 180,
+   "how": "Pitch a tent or lay out sleeping bags in the yard. Tell stories and listen to the night sounds.",
+   "talk": "What's your favorite camping or vacation memory?"
+  },
+  {
+   "title": "Kitchen slow dance",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 30,
+   "how": "Play the songs from when you were dating and slow dance in the kitchen.",
+   "talk": "What song always reminds you of us?"
+  },
+  {
+   "title": "Recreate your first date",
+   "cost": "free",
+   "type": "memory",
+   "place": "home",
+   "minutes": 90,
+   "how": "Recreate your first date at home as closely as you can: the same food, the same music, maybe the same outfits.",
+   "talk": "What were you really thinking on our first date?"
+  },
+  {
+   "title": "Free museum day",
+   "cost": "free",
+   "type": "learn",
+   "place": "out",
+   "minutes": 120,
+   "how": "Many museums have a free day each month. Check yours and go explore.",
+   "talk": "Which piece here would you hang in our house?"
+  },
+  {
+   "title": "Volunteer together",
+   "cost": "free",
+   "type": "serve",
+   "place": "out",
+   "minutes": 120,
+   "how": "Sign up for a few hours at a food bank, shelter or community clean-up.",
+   "talk": "What cause matters most to you, and why?"
+  },
+  {
+   "title": "Bake for a neighbor",
+   "cost": "free",
+   "type": "serve",
+   "place": "home",
+   "minutes": 90,
+   "how": "Bake cookies or bread together and drop them off with a kind note.",
+   "talk": "Who has been a good neighbor or friend to us?"
+  },
+  {
+   "title": "Puzzle night",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 90,
+   "how": "Work on a jigsaw puzzle together with quiet music on.",
+   "talk": "What's a dream we've put on hold that we could pick back up?"
+  },
+  {
+   "title": "Photo walk",
+   "cost": "free",
+   "type": "creative",
+   "place": "out",
+   "minutes": 60,
+   "how": "Walk around town and each take photos of ten beautiful things. Compare your favorites at the end.",
+   "talk": "What do you notice that I usually miss?"
+  },
+  {
+   "title": "Learn a dance",
+   "cost": "free",
+   "type": "learn",
+   "place": "home",
+   "minutes": 45,
+   "how": "Find a free video lesson and learn a swing or line dance in the living room.",
+   "talk": "What's something new you'd like to learn this year?"
+  },
+  {
+   "title": "Candlelight questions",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 30,
+   "how": "Open the Deep Question Deck in this app and take turns answering by candlelight.",
+   "talk": "Which question surprised you the most?"
+  },
+  {
+   "title": "Bike ride",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 90,
+   "how": "Ride a trail or quiet streets and stop somewhere pretty to rest.",
+   "talk": "Where would you love to ride or walk someday?"
+  },
+  {
+   "title": "Window shopping",
+   "cost": "free",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 60,
+   "how": "Stroll a downtown or market and pick out your dream items without buying anything.",
+   "talk": "If money were no object, what would you change in our home?"
+  },
+  {
+   "title": "Dream vacation plan",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 45,
+   "how": "Pick a place, look up pictures and plan every day of a trip you might take someday.",
+   "talk": "What kind of trip makes you feel most rested?"
+  },
+  {
+   "title": "Thank-you list",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 20,
+   "how": "Each write twenty things you appreciate about the other, then read them out loud.",
+   "talk": "Which one surprised you?"
+  },
+  {
+   "title": "Free outdoor concert",
+   "cost": "free",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 120,
+   "how": "Check your town's calendar for free concerts, movies in the park or festivals.",
+   "talk": "What music did you love when we first met?"
+  },
+  {
+   "title": "Garden together",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "home",
+   "minutes": 60,
+   "how": "Plant flowers, herbs or vegetables together, and give your plants silly names.",
+   "talk": "What's something you'd like us to grow together, besides plants?"
+  },
+  {
+   "title": "Paint night at home",
+   "cost": "free",
+   "type": "creative",
+   "place": "home",
+   "minutes": 60,
+   "how": "Use whatever paints or crayons you have. Paint the same scene, then compare.",
+   "talk": "What's one thing you've always wanted to try making?"
+  },
+  {
+   "title": "Nature scavenger hunt",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 60,
+   "how": "Make a list, such as a heart-shaped rock, a red leaf and a feather, and race to find them all.",
+   "talk": "What's your favorite season, and why?"
+  },
+  {
+   "title": "Read aloud together",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 30,
+   "how": "Choose a short novel and read a chapter to each other every night this week.",
+   "talk": "Which character are you most like?"
+  },
+  {
+   "title": "Gratitude walk",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 30,
+   "how": "Take a walk and take turns naming things you're thankful for until you get home.",
+   "talk": "What's a blessing this year we haven't talked about?"
+  },
+  {
+   "title": "Tour your own town",
+   "cost": "free",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 90,
+   "how": "Visit the spots you always drive past but never stop at: an old marker, an overlook, a tiny park.",
+   "talk": "What's your favorite thing about where we live?"
+  },
+  {
+   "title": "Breakfast in bed",
+   "cost": "free",
+   "type": "food",
+   "place": "home",
+   "minutes": 30,
+   "how": "Take turns surprising each other with breakfast in bed on a weekend morning.",
+   "talk": "How do you like to spend a perfect Saturday?"
+  },
+  {
+   "title": "Our love story playlist",
+   "cost": "free",
+   "type": "creative",
+   "place": "home",
+   "minutes": 30,
+   "how": "Make a playlist of fifteen songs that tell your story in order, from meeting to now.",
+   "talk": "Which season of our story has been your favorite so far?"
+  },
+  {
+   "title": "Teach me something",
+   "cost": "free",
+   "type": "learn",
+   "place": "home",
+   "minutes": 45,
+   "how": "Each teach the other a skill you're good at, like a card trick, a recipe or how to check the oil.",
+   "talk": "What's something you've always wanted me to teach you?"
+  },
+  {
+   "title": "Memory lane drive",
+   "cost": "free",
+   "type": "memory",
+   "place": "out",
+   "minutes": 90,
+   "how": "Drive past the places from your story: where you met, your first home, where you got married.",
+   "talk": "If we could relive one day together, which would it be?"
+  },
+  {
+   "title": "Time capsule",
+   "cost": "free",
+   "type": "memory",
+   "place": "home",
+   "minutes": 60,
+   "how": "Fill a box with notes, photos and guesses about the future, and seal it to open in five or ten years.",
+   "talk": "Where do you hope we'll be in ten years?"
+  },
+  {
+   "title": "Porch storm watching",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 30,
+   "how": "Sit on the porch and watch a storm roll in, or the clouds drift by.",
+   "talk": "What helps you feel calm when life gets busy?"
+  },
+  {
+   "title": "Workout date",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 45,
+   "how": "Exercise together: a run, a walk, a free yoga video or a playground workout race.",
+   "talk": "What's one healthy habit we could start together?"
+  },
+  {
+   "title": "Sketch each other",
+   "cost": "free",
+   "type": "creative",
+   "place": "home",
+   "minutes": 30,
+   "how": "Take ten minutes to draw each other's portrait, then reveal them. Or play Blind Portraits in this app.",
+   "talk": "What's your favorite feature of mine, honestly?"
+  },
+  {
+   "title": "Yes night",
+   "cost": "free",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 120,
+   "how": "One of you plans the whole evening and the other says yes to every idea. Next week, switch.",
+   "talk": "What's something fun you've wanted to do but never asked?"
+  },
+  {
+   "title": "Fix-it night",
+   "cost": "free",
+   "type": "learn",
+   "place": "home",
+   "minutes": 60,
+   "how": "Pick a small job around the house, like a squeaky door or a wobbly shelf, and tackle it as a team.",
+   "talk": "What's a project you'd love to finish this year?"
+  },
+  {
+   "title": "Hopes and worries walk",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 30,
+   "how": "Walk together and share what's on your heart for the week ahead. Pray together if that's part of your life.",
+   "talk": "How can I help you most this week?"
+  },
+  {
+   "title": "Open house tour",
+   "cost": "free",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 60,
+   "how": "Walk through an open house just for fun and talk about what you'd change.",
+   "talk": "What would our dream house have that this one doesn't?"
+  },
+  {
+   "title": "Couple vision board",
+   "cost": "free",
+   "type": "creative",
+   "place": "home",
+   "minutes": 60,
+   "how": "Cut pictures and words from old magazines to show your goals as a couple for the next year.",
+   "talk": "What's one goal we should chase together this year?"
+  },
+  {
+   "title": "Cocoa and tea tasting",
+   "cost": "free",
+   "type": "food",
+   "place": "home",
+   "minutes": 30,
+   "how": "Make every tea or cocoa in the cupboard and rate them like judges on a cooking show.",
+   "talk": "What's a comfort food that reminds you of home?"
+  },
+  {
+   "title": "Left or right drive",
+   "cost": "free",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 90,
+   "how": "Take turns calling left or right at each corner and see where you end up.",
+   "talk": "Are you a planner or a go-with-the-flow person? Has that changed?"
+  },
+  {
+   "title": "Write our story",
+   "cost": "free",
+   "type": "memory",
+   "place": "home",
+   "minutes": 45,
+   "how": "Each write the story of how you met from your own side, then read them out loud.",
+   "talk": "What did you think of me the very first time we met?"
+  },
+  {
+   "title": "Thank-you notes together",
+   "cost": "free",
+   "type": "serve",
+   "place": "home",
+   "minutes": 20,
+   "how": "Write thank-you notes to people who helped your marriage, such as parents, mentors and friends.",
+   "talk": "Whose marriage do you look up to, and why?"
+  },
+  {
+   "title": "Dream home sketch",
+   "cost": "free",
+   "type": "creative",
+   "place": "home",
+   "minutes": 45,
+   "how": "Draw the floor plan of your dream house together, right down to the reading nook.",
+   "talk": "Which room would be your favorite?"
+  },
+  {
+   "title": "Park bench talk",
+   "cost": "free",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 45,
+   "how": "Find a bench in a pretty park, put your phones away and just talk.",
+   "talk": "What's been on your mind lately that you haven't said out loud?"
+  },
+  {
+   "title": "Coffee shop date",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 60,
+   "how": "Get coffee or cocoa, find a corner table and leave your phones in the car.",
+   "talk": "What's one thing you'd like more of in our week?"
+  },
+  {
+   "title": "Ice cream stroll",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 45,
+   "how": "Get ice cream cones and walk around downtown or a park.",
+   "talk": "What's your all-time favorite treat?"
+  },
+  {
+   "title": "Bowling night",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 90,
+   "how": "Bowl a game or two. The loser picks the next date.",
+   "talk": "What's something you're surprisingly good at?"
+  },
+  {
+   "title": "Mini golf",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 90,
+   "how": "Play a round of mini golf. The winner gets dessert paid for.",
+   "talk": "Are you competitive? Be honest."
+  },
+  {
+   "title": "Thrift store challenge",
+   "cost": "low",
+   "type": "creative",
+   "place": "out",
+   "minutes": 90,
+   "how": "Each take ten dollars and find the funniest or most useful gift for the other.",
+   "talk": "What's the best gift you've ever received?"
+  },
+  {
+   "title": "Park picnic",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 90,
+   "how": "Pack sandwiches, fruit and a treat, and find a shady spot.",
+   "talk": "What's a simple pleasure you never get tired of?"
+  },
+  {
+   "title": "Cook a new recipe",
+   "cost": "low",
+   "type": "food",
+   "place": "home",
+   "minutes": 90,
+   "how": "Buy ingredients for a dish neither of you has made, from a country you'd love to visit.",
+   "talk": "Which country's food would you eat every day?"
+  },
+  {
+   "title": "Farmers market meal",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 90,
+   "how": "At the market, each buy one ingredient, then go home and make a meal with both.",
+   "talk": "What's a food you hated as a kid but love now?"
+  },
+  {
+   "title": "Paint your own pottery",
+   "cost": "low",
+   "type": "creative",
+   "place": "out",
+   "minutes": 120,
+   "how": "Visit a paint-your-own pottery studio and make matching mugs or plates.",
+   "talk": "What's something handmade you treasure?"
+  },
+  {
+   "title": "Home theater night",
+   "cost": "low",
+   "type": "cozy",
+   "place": "home",
+   "minutes": 120,
+   "how": "Buy real movie snacks, dim the lights and make little tickets for the show.",
+   "talk": "What movie could you watch over and over?"
+  },
+  {
+   "title": "Batting cages or driving range",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 60,
+   "how": "Hit a bucket of balls or a few rounds at the batting cages.",
+   "talk": "What sport did you play or wish you'd played?"
+  },
+  {
+   "title": "Roller skating",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 120,
+   "how": "Go to a skating rink and hold hands for the couples' skate.",
+   "talk": "What's a fun thing from your teenage years we should bring back?"
+  },
+  {
+   "title": "Fly a kite",
+   "cost": "low",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 60,
+   "how": "Buy a cheap kite and fly it together on a windy afternoon.",
+   "talk": "What makes you feel like a kid again?"
+  },
+  {
+   "title": "Fondue night",
+   "cost": "low",
+   "type": "food",
+   "place": "home",
+   "minutes": 60,
+   "how": "Melt chocolate or cheese and dip fruit, bread and marshmallows.",
+   "talk": "What's the most fun meal we've ever had together?"
+  },
+  {
+   "title": "Dessert crawl",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 90,
+   "how": "Split one dessert at three different places, then vote on the winner.",
+   "talk": "What's a sweet memory from our dating days?"
+  },
+  {
+   "title": "Afternoon movie",
+   "cost": "low",
+   "type": "cozy",
+   "place": "out",
+   "minutes": 150,
+   "how": "See a movie at an afternoon showing, which usually costs less, and share a big popcorn.",
+   "talk": "Which movie character would you want as a friend?"
+  },
+  {
+   "title": "Go fishing",
+   "cost": "low",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 180,
+   "how": "Get licenses and bait, and spend a slow morning by the water.",
+   "talk": "What's something you're patient about, and something you're not?"
+  },
+  {
+   "title": "Early diner breakfast",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 60,
+   "how": "Have breakfast at a diner before the day starts.",
+   "talk": "What's your perfect breakfast?"
+  },
+  {
+   "title": "Homemade pizza night",
+   "cost": "low",
+   "type": "food",
+   "place": "home",
+   "minutes": 90,
+   "how": "Make pizza from scratch together, from the dough to the toppings.",
+   "talk": "What's the strangest pizza topping you'd try?"
+  },
+  {
+   "title": "Plant a tree",
+   "cost": "low",
+   "type": "outdoors",
+   "place": "home",
+   "minutes": 60,
+   "how": "Buy a young tree and plant it together to mark this year of your marriage.",
+   "talk": "What do you hope this year will be remembered for?"
+  },
+  {
+   "title": "Paddle boat or canoe",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 90,
+   "how": "Rent a paddle boat or canoe for an hour at a lake or park.",
+   "talk": "Do you remember our first trip together?"
+  },
+  {
+   "title": "World snack taste test",
+   "cost": "low",
+   "type": "food",
+   "place": "out",
+   "minutes": 60,
+   "how": "At an international grocery store, pick three snacks you've never tried and taste-test them.",
+   "talk": "Where in the world would you most like to go together?"
+  },
+  {
+   "title": "Arcade date",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 60,
+   "how": "Take ten dollars each in tokens and see who wins the most tickets.",
+   "talk": "What video or arcade game did you love as a kid?"
+  },
+  {
+   "title": "Craft night",
+   "cost": "low",
+   "type": "creative",
+   "place": "home",
+   "minutes": 90,
+   "how": "Buy supplies for a simple craft, like candles or a birdhouse, and make it together.",
+   "talk": "What's a creative thing you used to do that you miss?"
+  },
+  {
+   "title": "Fruit picking",
+   "cost": "low",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 120,
+   "how": "Pick apples, berries or pumpkins at a farm in season.",
+   "talk": "What family tradition would you like us to start?"
+  },
+  {
+   "title": "Local sports game",
+   "cost": "low",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 150,
+   "how": "Cheer at a high school or minor league game with cheap seats and stadium snacks.",
+   "talk": "What team did you root for growing up?"
+  },
+  {
+   "title": "Botanical garden",
+   "cost": "low",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 120,
+   "how": "Stroll a botanical garden or arboretum and pick a favorite flower each.",
+   "talk": "What kind of yard or garden would you love someday?"
+  },
+  {
+   "title": "Car wash and dinner",
+   "cost": "low",
+   "type": "cozy",
+   "place": "out",
+   "minutes": 60,
+   "how": "Run the car through a car wash together, then eat take-out dinner at a scenic spot.",
+   "talk": "What's the best road trip we've taken?"
+  },
+  {
+   "title": "Bake-off",
+   "cost": "low",
+   "type": "food",
+   "place": "home",
+   "minutes": 90,
+   "how": "Each bake a dessert from the same ingredients and let the kids judge at breakfast.",
+   "talk": "What's a recipe from your family we should keep making?"
+  },
+  {
+   "title": "Five-dollar surprise",
+   "cost": "low",
+   "type": "creative",
+   "place": "out",
+   "minutes": 60,
+   "how": "Each spend five dollars at a dollar store on things for a surprise mini date, then do both.",
+   "talk": "What's a small surprise that always makes your day?"
+  },
+  {
+   "title": "Cooking class",
+   "cost": "any",
+   "type": "learn",
+   "place": "out",
+   "minutes": 180,
+   "how": "Take a cooking class together and learn a dish to make at home.",
+   "talk": "What dish would you love to master?"
+  },
+  {
+   "title": "Weekend getaway",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 2880,
+   "how": "Spend a night or two at a cabin or bed and breakfast a few hours from home.",
+   "talk": "What helps you truly rest?"
+  },
+  {
+   "title": "Fancy dinner out",
+   "cost": "any",
+   "type": "food",
+   "place": "out",
+   "minutes": 120,
+   "how": "Dress up and go to a restaurant you'd usually save for a special occasion.",
+   "talk": "What are you most proud of in our marriage?"
+  },
+  {
+   "title": "Concert or show",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 180,
+   "how": "See a favorite band, a musical or a live show.",
+   "talk": "What concert or show would be on your dream list?"
+  },
+  {
+   "title": "Hot air balloon ride",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 240,
+   "how": "Watch the sunrise from a hot air balloon.",
+   "talk": "What's the bravest thing you've ever done?"
+  },
+  {
+   "title": "Spa day",
+   "cost": "any",
+   "type": "cozy",
+   "place": "out",
+   "minutes": 180,
+   "how": "Book a spa morning with massages, a sauna or a pool, and relax side by side.",
+   "talk": "What's one thing I could take off your plate this month?"
+  },
+  {
+   "title": "Dance lessons",
+   "cost": "any",
+   "type": "learn",
+   "place": "out",
+   "minutes": 60,
+   "how": "Sign up for a series of ballroom, salsa or swing lessons.",
+   "talk": "What's a skill you'd love us to learn together?"
+  },
+  {
+   "title": "Horseback riding",
+   "cost": "any",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 120,
+   "how": "Take a guided trail ride through woods or along a beach.",
+   "talk": "What's an adventure you've always wanted to try?"
+  },
+  {
+   "title": "Food tour",
+   "cost": "any",
+   "type": "food",
+   "place": "out",
+   "minutes": 180,
+   "how": "Join a guided food tour of a nearby city's neighborhoods.",
+   "talk": "What's the best thing you've ever eaten?"
+  },
+  {
+   "title": "Kayak or rafting trip",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 240,
+   "how": "Book a guided kayak or rafting trip on a river or lake.",
+   "talk": "When do you feel most alive?"
+  },
+  {
+   "title": "Theater or ballet",
+   "cost": "any",
+   "type": "creative",
+   "place": "out",
+   "minutes": 180,
+   "how": "Dress up for a play, ballet or symphony.",
+   "talk": "What's something beautiful that moved you lately?"
+  },
+  {
+   "title": "Recreate your honeymoon",
+   "cost": "any",
+   "type": "memory",
+   "place": "out",
+   "minutes": 480,
+   "how": "Go back to your honeymoon spot, or bring its food and music home for a night.",
+   "talk": "What's your favorite memory from our honeymoon?"
+  },
+  {
+   "title": "Great seats at a game",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 240,
+   "how": "Splurge on good seats at a pro or college game.",
+   "talk": "What's the most exciting game you've ever seen?"
+  },
+  {
+   "title": "Scenic train ride",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 240,
+   "how": "Ride a scenic or historic train through the countryside.",
+   "talk": "Where would you go on a trip with no time limit?"
+  },
+  {
+   "title": "Hometown hotel stay",
+   "cost": "any",
+   "type": "cozy",
+   "place": "out",
+   "minutes": 1440,
+   "how": "Book a hotel in your own town for a night. Swim, sleep in and order room service.",
+   "talk": "What would a perfect day off look like for you?"
+  },
+  {
+   "title": "Class series together",
+   "cost": "any",
+   "type": "learn",
+   "place": "out",
+   "minutes": 120,
+   "how": "Sign up for a few weeks of classes together, like painting, photography or a new language.",
+   "talk": "What would you study if you could go back to school?"
+  },
+  {
+   "title": "Renew your vows",
+   "cost": "any",
+   "type": "memory",
+   "place": "out",
+   "minutes": 240,
+   "how": "Hold a small vow renewal, or take a trip just for the two of you to say them again.",
+   "talk": "What would you add to your vows now?"
+  },
+  {
+   "title": "Zip line or ropes course",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 180,
+   "how": "Try a zip line or treetop ropes course together.",
+   "talk": "What fear would you like to face together?"
+  },
+  {
+   "title": "Afternoon tea",
+   "cost": "any",
+   "type": "food",
+   "place": "out",
+   "minutes": 90,
+   "how": "Dress up for afternoon tea with tiny sandwiches and treats.",
+   "talk": "What's an old-fashioned tradition you'd bring back?"
+  },
+  {
+   "title": "Surprise day",
+   "cost": "any",
+   "type": "cozy",
+   "place": "out",
+   "minutes": 480,
+   "how": "One of you plans a full surprise day. The other just shows up.",
+   "talk": "What's the best surprise anyone has ever given you?"
+  },
+  {
+   "title": "Unplugged cabin",
+   "cost": "any",
+   "type": "outdoors",
+   "place": "out",
+   "minutes": 2880,
+   "how": "Rent a cabin with no internet for a weekend and leave the phones off.",
+   "talk": "What would we do with more quiet time?"
+  },
+  {
+   "title": "Pottery wheel or glassblowing class",
+   "cost": "any",
+   "type": "creative",
+   "place": "out",
+   "minutes": 180,
+   "how": "Take a hands-on class and bring home something you made together.",
+   "talk": "What's something we built together that you're proud of?"
+  },
+  {
+   "title": "Clean comedy show",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 120,
+   "how": "See a family-friendly comedian or improv show.",
+   "talk": "What always makes you laugh?"
+  },
+  {
+   "title": "Escape room",
+   "cost": "any",
+   "type": "adventure",
+   "place": "out",
+   "minutes": 90,
+   "how": "Work as a team to solve the puzzles before the clock runs out.",
+   "talk": "What's our best teamwork moment?"
+  },
+  {
+   "title": "Serve on a trip",
+   "cost": "any",
+   "type": "serve",
+   "place": "out",
+   "minutes": 2880,
+   "how": "Join a service or mission trip together, near home or far away.",
+   "talk": "How do you hope our family helps others?"
+  },
+  {
+   "title": "Couple photo session",
+   "cost": "any",
+   "type": "memory",
+   "place": "out",
+   "minutes": 90,
+   "how": "Book a photographer for portraits of just the two of you.",
+   "talk": "Which photo of us is your favorite, and why?"
+  }
+ ]
+}
