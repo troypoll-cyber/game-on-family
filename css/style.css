@@ -279,6 +279,15 @@ button:disabled { opacity: .45; cursor: default; }
 .love-idea[aria-pressed="true"] .love-tick { background: var(--button); color: var(--button-text); }
 .love-credit { font-size: 1rem; line-height: 1.4; }
 
+.connect-page { display: grid; gap: 1.25rem; }
+.connect-card { display: grid; gap: .75rem; padding: 1.25rem; border-radius: 1.25rem; background: var(--panel); font-size: 1.1rem; line-height: 1.4; }
+.connect-card h2 { font-size: 1.35rem; font-weight: 900; }
+.connect-text { font-size: 1.6rem; font-weight: 800; line-height: 1.25; }
+.connect-card .add-row { display: flex; gap: .75rem; }
+.connect-card .add-row > * { flex: 1; min-height: 3.5rem; }
+.connect-steps { display: flex; gap: .75rem; }
+.connect-steps > * { flex: 1; }
+
 /* Top of the list and game screens */
 .bar-header {
   padding: calc(.75rem + env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 1.5rem max(1.25rem, env(safe-area-inset-left));

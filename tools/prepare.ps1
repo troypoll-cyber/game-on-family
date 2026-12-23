@@ -88,6 +88,12 @@ foreach ($way in $love.ways) { if (-not $way.name -or -not $way.about -or @($way
 foreach ($question in $love.questions) {
     foreach ($side in @($question.a, $question.b)) { if (-not $side[0] -or $wayIds -notcontains $side[1]) { $problems += "love.json: '$($side[0])' needs one of these ways: $($wayIds -join ', ')." } }
 }
+$connect = Read-Data 'connect.json'
+foreach ($list in 'questions', 'bedtime', 'notes') {
+    $items = @($connect.$list)
+    if ($items.Count -lt 7 -or @($items | Where-Object { -not "$_".Trim() }).Count) { $problems += "connect.json: '$list' needs at least 7 lines, none of them blank." }
+}
+foreach ($step in $connect.checkin) { if (-not $step.title -or -not $step.prompt) { $problems += 'connect.json: every check-in step needs a title and a prompt.' } }
 $carols = Read-Data 'carols.json'
 foreach ($carol in $carols) {
     if (-not $carol.title -or $carol.bpm -isnot [int]) { $problems += "carols.json needs a title and a whole-number bpm for every song." }

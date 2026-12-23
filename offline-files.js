@@ -1,11 +1,12 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '747c39a8780f';
+self.OFFLINE_VERSION = '24c26b8532e3';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
   'css/style.css',
   'data/bingo.json',
   'data/carols.json',
+  'data/connect.json',
   'data/dates.json',
   'data/decks/charades.json',
   'data/decks/christmas-questions.json',
@@ -48,6 +49,7 @@ self.OFFLINE_FILES = [
   'js/cards.js',
   'js/celebrate.js',
   'js/config.js',
+  'js/connect.js',
   'js/data.js',
   'js/deck.js',
   'js/filters.js',
