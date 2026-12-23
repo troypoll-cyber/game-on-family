@@ -1,0 +1,58 @@
+{
+  "name": "Remember when",
+  "type": "question",
+  "secret": false,
+  "cover": "",
+  "groups": [
+    {
+      "name": "Early days",
+      "cards": [
+        "Remember when we first met? What do you remember about that day?",
+        "What was your first impression of me, honestly?",
+        "What do you remember about our first date?",
+        "When did you first know you wanted to marry me?",
+        "What's the first gift I ever gave you?",
+        "What do you remember about meeting my family?",
+        "What was the hardest part of our dating years?",
+        "What's a silly thing we used to do when we were dating?",
+        "Where was our favorite place to go when we were dating?",
+        "What did you love about me back then that you still love now?",
+        "What do you remember about the day we got engaged?",
+        "What's a funny moment from our wedding day?",
+        "What was going through your mind when you said your vows?",
+        "What do you remember most about our honeymoon?",
+        "What was our first home like?",
+        "What was the first big thing we bought together?",
+        "What's a meal we ate a lot when money was tight?",
+        "What song did we play over and over back then?",
+        "What did our friends think of us as a couple?",
+        "What's one thing from our early days you'd love to do again?"
+      ]
+    },
+    {
+      "name": "Our life together",
+      "cards": [
+        "Remember when we brought our first baby home? What do you remember?",
+        "What's the funniest thing that's ever happened on a family trip?",
+        "What's a hard season we got through together, and what helped?",
+        "When were you most proud of us as a team?",
+        "What's a time I really made you laugh?",
+        "What's the best holiday we've ever had together?",
+        "Remember when something went completely wrong but turned out fine?",
+        "What's a time you felt really cared for by me?",
+        "What's a tradition we started without even meaning to?",
+        "What's a moment with our kids you never want to forget?",
+        "What's a day you wish you could relive?",
+        "What's the best surprise we've ever pulled off?",
+        "What's a time we laughed until we cried?",
+        "What's a risk we took that paid off?",
+        "What's a place we've lived or visited that still feels special?",
+        "What's a small moment that meant more to you than I knew?",
+        "What's a time we helped someone together?",
+        "What's a lesson we learned the hard way?",
+        "What's a favorite photo of us, and what was happening?",
+        "What's a memory from this year you want to keep?"
+      ]
+    }
+  ]
+}

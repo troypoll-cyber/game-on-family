@@ -1,0 +1,167 @@
+{
+  "name": "Couples would you rather",
+  "type": "choice",
+  "secret": false,
+  "cards": [
+    {
+      "a": "go on a road trip with no plan",
+      "b": "plan every minute of a dream vacation"
+    },
+    {
+      "a": "have a picnic at sunrise",
+      "b": "have a picnic under the stars"
+    },
+    {
+      "a": "cook a fancy dinner together at home",
+      "b": "go out to a casual favorite spot"
+    },
+    {
+      "a": "relive our first date",
+      "b": "relive our wedding day"
+    },
+    {
+      "a": "spend a weekend in a cabin in the woods",
+      "b": "spend a weekend in a hotel in a big city"
+    },
+    {
+      "a": "get breakfast in bed",
+      "b": "get a back rub at the end of the day"
+    },
+    {
+      "a": "dance in the kitchen",
+      "b": "sing in the car"
+    },
+    {
+      "a": "have a movie marathon",
+      "b": "have a board game marathon"
+    },
+    {
+      "a": "take a cooking class together",
+      "b": "take a dance class together"
+    },
+    {
+      "a": "go on a hike",
+      "b": "go to a museum"
+    },
+    {
+      "a": "live near the beach",
+      "b": "live near the mountains"
+    },
+    {
+      "a": "have a whole day with no plans",
+      "b": "have a whole day of fun plans"
+    },
+    {
+      "a": "get a long love letter",
+      "b": "get a surprise date"
+    },
+    {
+      "a": "travel back to when we met",
+      "b": "travel ahead 20 years to see our future"
+    },
+    {
+      "a": "hold hands on a walk",
+      "b": "cuddle on the couch"
+    },
+    {
+      "a": "have a big family reunion",
+      "b": "have a quiet holiday with just us"
+    },
+    {
+      "a": "go camping in a tent",
+      "b": "go glamping in a fancy cabin"
+    },
+    {
+      "a": "redo our wedding exactly the same",
+      "b": "redo it completely differently"
+    },
+    {
+      "a": "get a puppy",
+      "b": "get a garden"
+    },
+    {
+      "a": "spend a day at an amusement park",
+      "b": "spend a day at a spa"
+    },
+    {
+      "a": "take a hot air balloon ride",
+      "b": "take a scenic train ride"
+    },
+    {
+      "a": "have our home always clean",
+      "b": "have our fridge always full"
+    },
+    {
+      "a": "watch the sunrise together",
+      "b": "watch the sunset together"
+    },
+    {
+      "a": "write a book together",
+      "b": "build something together"
+    },
+    {
+      "a": "go back to where we got engaged",
+      "b": "go somewhere neither of us has been"
+    },
+    {
+      "a": "have a date night every week",
+      "b": "have a weekend away every few months"
+    },
+    {
+      "a": "have a cozy snow day at home",
+      "b": "have a lazy beach day"
+    },
+    {
+      "a": "eat dessert first",
+      "b": "skip dessert for a fancy appetizer"
+    },
+    {
+      "a": "learn a new language together",
+      "b": "learn a new instrument together"
+    },
+    {
+      "a": "go on a double date",
+      "b": "go on a date just the two of us"
+    },
+    {
+      "a": "plan a surprise for me",
+      "b": "have me plan a surprise for you"
+    },
+    {
+      "a": "live in a tiny house",
+      "b": "live in a big old farmhouse"
+    },
+    {
+      "a": "take our kids on a big trip",
+      "b": "take a trip just the two of us"
+    },
+    {
+      "a": "get matching outfits for a day",
+      "b": "get matching mugs forever"
+    },
+    {
+      "a": "stay up late talking",
+      "b": "wake up early to talk over coffee"
+    },
+    {
+      "a": "have a candlelight dinner",
+      "b": "have a backyard bonfire"
+    },
+    {
+      "a": "go to a concert",
+      "b": "go to a comedy show"
+    },
+    {
+      "a": "renew our vows on a beach",
+      "b": "renew our vows in our backyard"
+    },
+    {
+      "a": "have a perfect memory of every date",
+      "b": "be surprised by each date like new"
+    },
+    {
+      "a": "grow old in this town",
+      "b": "grow old somewhere new"
+    }
+  ]
+}

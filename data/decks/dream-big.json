@@ -1,0 +1,58 @@
+{
+  "name": "Dream big",
+  "type": "question",
+  "secret": false,
+  "cover": "",
+  "groups": [
+    {
+      "name": "This year",
+      "cards": [
+        "What's one thing you want us to do together this year?",
+        "Where should our next trip be?",
+        "What's one habit you'd like us to start this year?",
+        "What's a project around the house you'd love to finish?",
+        "What's something we could save up for together?",
+        "What's a new tradition we could try this year?",
+        "How could we make our evenings more relaxing?",
+        "What's one way we could serve others this year?",
+        "What's a skill you'd like to learn this year?",
+        "What's one thing you'd like to do more of as a family?",
+        "What friendship would you like us to invest in?",
+        "What's a fun date we haven't tried yet?",
+        "What's one thing we could do less of to free up time?",
+        "What would make this the best year of our marriage so far?",
+        "What's one goal you'd like my help with?",
+        "What's something we should celebrate more?",
+        "How do you want to spend your next birthday?",
+        "What's a place nearby we've never explored?",
+        "What's one thing you'd like to say yes to this year?",
+        "What would you like to look back on at the end of this year?"
+      ]
+    },
+    {
+      "name": "Someday",
+      "cards": [
+        "Where do you picture us living in twenty years?",
+        "What does your dream house look like?",
+        "What's the biggest trip you'd love for us to take someday?",
+        "What do you want our family to be known for?",
+        "What do you hope our kids say about our marriage when they're grown?",
+        "What would you love to do when we retire?",
+        "What kind of grandparents do you want to be?",
+        "If money weren't a worry, what would we do differently?",
+        "What's a big dream you've never said out loud?",
+        "What would you want to celebrate on our fiftieth anniversary?",
+        "What's a cause you'd love us to give our time to someday?",
+        "What's something you want to try before you're old?",
+        "What would our perfect ordinary day look like in ten years?",
+        "What's a business or project you'd love to start someday?",
+        "Where would you love to spend a whole month?",
+        "What do you hope never changes about us?",
+        "What do you want to be really good at by the time we're old?",
+        "What's one thing on your lifelong bucket list?",
+        "How do you want to grow as a person in the next ten years?",
+        "What would make you feel we lived a good life together?"
+      ]
+    }
+  ]
+}

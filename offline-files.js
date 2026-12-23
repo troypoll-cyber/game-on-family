@@ -1,5 +1,5 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '24c26b8532e3';
+self.OFFLINE_VERSION = 'fa977b705e77';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
@@ -13,9 +13,12 @@ self.OFFLINE_FILES = [
   'data/decks/christmas-words.json',
   'data/decks/christmas-would-you-rather.json',
   'data/decks/chuck-norris-facts.json',
+  'data/decks/couples-would-you-rather.json',
   'data/decks/dad-jokes.json',
   'data/decks/deep-questions.json',
   'data/decks/dont-say-it.json',
+  'data/decks/dream-big.json',
+  'data/decks/finish-my-sentence.json',
   'data/decks/five-second.json',
   'data/decks/forehead-guess.json',
   'data/decks/hot-potato.json',
@@ -23,6 +26,7 @@ self.OFFLINE_FILES = [
   'data/decks/know-me.json',
   'data/decks/question-game.json',
   'data/decks/question-jar.json',
+  'data/decks/remember-when.json',
   'data/decks/secret-ingredients.json',
   'data/decks/sketch-it.json',
   'data/decks/twenty-dollar-dates.json',

@@ -2080,5 +2080,179 @@
       "play"
     ],
     "play": "survey"
+  },
+  {
+    "id": "remember-when",
+    "name": "Remember When",
+    "icon": "📸",
+    "modes": [
+      "date-night"
+    ],
+    "age": 18,
+    "players": {
+      "min": 2,
+      "max": 2
+    },
+    "minutes": {
+      "min": 10,
+      "max": 45
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "No winner. Just the stories that make you, you.",
+    "setup": [
+      "Sit together somewhere cozy, maybe with your wedding album nearby.",
+      "Tap Cards and start with Early days or Our life together."
+    ],
+    "steps": [
+      "One of you reads a card out loud.",
+      "Both answer. The reader goes second.",
+      "Add details the other one forgot, and enjoy the parts you remember differently.",
+      "Tap Next and switch readers."
+    ],
+    "variations": [
+      "Photo hunt: for each card, find a photo from that time on your phones.",
+      "Write it down: when a story is too good to forget, tap We played and save it as a note."
+    ],
+    "tools": [
+      "deck"
+    ],
+    "deck": "remember-when"
+  },
+  {
+    "id": "couples-would-you-rather",
+    "name": "Would You Rather: Us",
+    "icon": "💑",
+    "modes": [
+      "date-night"
+    ],
+    "age": 18,
+    "players": {
+      "min": 2,
+      "max": 2
+    },
+    "minutes": {
+      "min": 5,
+      "max": 30
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "No winner, unless you guess right. Then you win bragging rights.",
+    "setup": [
+      "Sit across from each other, or play on a drive."
+    ],
+    "steps": [
+      "One of you reads both choices out loud.",
+      "Before answering, each guess what the other will pick.",
+      "Count to three and both say your answer.",
+      "Score a point for each right guess, and say why you picked it.",
+      "Tap Next and switch readers."
+    ],
+    "variations": [
+      "Make it real: pick one card where you both agreed, and plan to do it.",
+      "Speed round: answer ten cards fast with no explaining."
+    ],
+    "tools": [
+      "deck"
+    ],
+    "deck": "couples-would-you-rather"
+  },
+  {
+    "id": "finish-my-sentence",
+    "name": "Finish My Sentence",
+    "icon": "✍️",
+    "modes": [
+      "date-night"
+    ],
+    "age": 18,
+    "players": {
+      "min": 2,
+      "max": 2
+    },
+    "minutes": {
+      "min": 10,
+      "max": 30
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "Get the most sentences right about each other.",
+    "setup": [
+      "Sit together. Keep score in your heads, or tap Scores."
+    ],
+    "steps": [
+      "One of you reads the start of a sentence, like \"My dream vacation is...\"",
+      "The other finishes it the way the reader would.",
+      "The reader says if it's right, close or way off, then gives the real answer.",
+      "A right answer is 2 points and a close one is 1.",
+      "Tap Next and switch readers. The first to 10 points wins."
+    ],
+    "variations": [
+      "Both write it: you both secretly write the ending on paper, then reveal.",
+      "Kids judge: let the kids guess too, and see who knows each parent best."
+    ],
+    "tools": [
+      "deck",
+      "score"
+    ],
+    "deck": "finish-my-sentence"
+  },
+  {
+    "id": "dream-big",
+    "name": "Dream Big",
+    "icon": "🌄",
+    "modes": [
+      "date-night"
+    ],
+    "age": 18,
+    "players": {
+      "min": 2,
+      "max": 2
+    },
+    "minutes": {
+      "min": 15,
+      "max": 60
+    },
+    "places": [
+      "home",
+      "car",
+      "outside",
+      "out"
+    ],
+    "supplies": [],
+    "win": "No winner. You'll leave with a shared dream or two.",
+    "setup": [
+      "Find a quiet hour with something warm to drink.",
+      "Tap Cards and choose This year or Someday."
+    ],
+    "steps": [
+      "One of you reads a card out loud.",
+      "Both answer. Dream freely. This isn't the time to worry about how.",
+      "Listen for where your dreams match.",
+      "When you both love an idea, write it down.",
+      "Tap Next and switch readers."
+    ],
+    "variations": [
+      "Make a plan: pick one dream from tonight and choose a first small step.",
+      "Dream board: pair this with the Dream Board game and make a picture of your shared dreams."
+    ],
+    "tools": [
+      "deck"
+    ],
+    "deck": "dream-big"
   }
 ]
