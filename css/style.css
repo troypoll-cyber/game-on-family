@@ -250,6 +250,35 @@ button:disabled { opacity: .45; cursor: default; }
 .date-done { font-size: 1rem; font-weight: 800; white-space: nowrap; }
 .date-list:empty { display: none; }
 
+.love-page { display: grid; gap: 1.25rem; }
+.love-note { display: grid; gap: .75rem; padding: 1.25rem; border-radius: 1.25rem; background: var(--panel); font-size: 1.1rem; line-height: 1.4; }
+.love-note h2 { font-size: 1.5rem; font-weight: 900; }
+.love-names { display: grid; gap: 1rem; }
+.love-step { font-weight: 800; }
+.love-progress { height: .75rem; border-radius: 1rem; background: var(--panel); overflow: hidden; }
+.love-progress span { display: block; height: 100%; background: var(--button); }
+.love-ask { font-size: 1.75rem; font-weight: 900; line-height: 1.15; }
+.love-choices { display: grid; gap: 1rem; }
+.love-option { min-height: 7rem; padding: 1rem 1.25rem; border: 3px solid var(--button); border-radius: 1.25rem; background: transparent; font-size: 1.35rem; font-weight: 800; line-height: 1.3; text-align: left; }
+.love-option:active { background: var(--button); color: var(--button-text); }
+.love-big { font-size: 1.6rem; font-weight: 900; line-height: 1.25; }
+.love-result { display: grid; gap: .75rem; padding: 1.25rem; border-radius: 1.25rem; background: var(--panel); font-size: 1.1rem; line-height: 1.4; }
+.love-result h2 { font-size: 2rem; font-weight: 900; line-height: 1.1; overflow-wrap: anywhere; }
+.love-result h3 { margin-top: .5rem; font-size: 1.4rem; font-weight: 900; }
+.love-top { font-size: 1.5rem; font-weight: 900; line-height: 1.25; }
+.love-bars, .love-ideas { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.love-bars li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "name score" "bar bar"; align-items: center; gap: .2rem .5rem; font-weight: 700; }
+.love-bar-name { grid-area: name; }
+.love-bar-score { grid-area: score; }
+.love-bars .love-bar { grid-area: bar; }
+.love-bar { height: 1rem; border-radius: 1rem; background: var(--page); overflow: hidden; }
+.love-bar span { display: block; height: 100%; background: var(--button); }
+.love-bar-score { text-align: right; font-variant-numeric: tabular-nums; }
+.love-idea { display: flex; align-items: center; gap: .75rem; width: 100%; min-height: 3.5rem; padding: .5rem .75rem; border: 0; border-radius: .9rem; background: var(--page); font-size: 1.1rem; line-height: 1.3; text-align: left; }
+.love-tick { display: grid; flex: none; place-items: center; width: 2rem; height: 2rem; border: 3px solid var(--button); border-radius: .5rem; font-weight: 900; }
+.love-idea[aria-pressed="true"] .love-tick { background: var(--button); color: var(--button-text); }
+.love-credit { font-size: 1rem; line-height: 1.4; }
+
 /* Top of the list and game screens */
 .bar-header {
   padding: calc(.75rem + env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) 1.5rem max(1.25rem, env(safe-area-inset-left));

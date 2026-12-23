@@ -81,6 +81,13 @@ foreach ($date in $dateData.dates) {
     if ($date.minutes -isnot [int] -or $date.minutes -lt 5) { $problems += "dates.json, '$($date.title)': minutes should be a whole number." }
 }
 if (@($dateData.dates | Group-Object title | Where-Object Count -gt 1).Count) { $problems += 'dates.json has two ideas with the same title.' }
+$love = Read-Data 'love.json'
+$wayIds = @($love.ways | ForEach-Object { $_.id })
+if ($wayIds.Count -ne 5 -or $love.site -notmatch '^https://') { $problems += 'love.json needs 5 ways and an https site link.' }
+foreach ($way in $love.ways) { if (-not $way.name -or -not $way.about -or @($way.ideas).Count -lt 5) { $problems += "love.json, '$($way.id)': needs a name, about and at least 5 ideas." } }
+foreach ($question in $love.questions) {
+    foreach ($side in @($question.a, $question.b)) { if (-not $side[0] -or $wayIds -notcontains $side[1]) { $problems += "love.json: '$($side[0])' needs one of these ways: $($wayIds -join ', ')." } }
+}
 $carols = Read-Data 'carols.json'
 foreach ($carol in $carols) {
     if (-not $carol.title -or $carol.bpm -isnot [int]) { $problems += "carols.json needs a title and a whole-number bpm for every song." }

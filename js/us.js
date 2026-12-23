@@ -1,6 +1,7 @@
 // Just Us: a corner of the app for husband and wife. #/us is the menu,
 // and #/us/dates lists date ideas with filters by budget and type.
 import { ask, say } from './ask.js';
+import { renderLove } from './love.js';
 import { games, loadList } from './data.js';
 import { weeksWords } from './finish.js';
 import { getStreak, saveMemory, today } from './memories.js';
@@ -24,6 +25,11 @@ function renderMenu(root, dates) {
           <span class="us-icon" aria-hidden="true">🌙</span>
           <span><span class="us-name">Date ideas</span>
           <span class="us-note">${dates.dates.length} ideas, from free nights at home to bigger plans</span></span>
+        </a>
+        <a class="us-link" href="#/us/quiz">
+          <span class="us-icon" aria-hidden="true">💞</span>
+          <span><span class="us-name">Love Languages Quiz</span>
+          <span class="us-note">Learn how each of you feels most loved</span></span>
         </a>
         <a class="us-link" href="#/games/date-night">
           <span class="us-icon" aria-hidden="true">🎲</span>
@@ -187,7 +193,11 @@ function renderDates(root, { budgets, types, dates }, { go }) {
 }
 
 export async function renderUs(root, { id, go, isCurrent }) {
-  if (id && id !== 'dates') return false;
+  if (id && id !== 'dates' && id !== 'quiz') return false;
+  if (id === 'quiz') {
+    const love = await loadList('love');
+    return isCurrent() ? renderLove(root, love) : true;
+  }
   const dates = await loadList('dates');
   if (!isCurrent()) return true;
   if (id === 'dates') renderDates(root, dates, { go });

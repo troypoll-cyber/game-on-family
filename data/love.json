@@ -1,0 +1,397 @@
+{
+ "site": "https://5lovelanguages.com/",
+ "ways": [
+  {
+   "id": "words",
+   "name": "Kind words",
+   "icon": "💬",
+   "about": "You feel most loved when love is said out loud: thanks, praise, encouragement and \"I love you.\" Harsh words hurt you more than most.",
+   "ideas": [
+    "Leave a note in their lunch, car or on the mirror.",
+    "Text one thing you love about them in the middle of the day.",
+    "Thank them for something ordinary, like making coffee.",
+    "Tell them exactly what they did well today.",
+    "Praise them in front of the kids.",
+    "Write a letter for no special reason.",
+    "Encourage them before a big or hard day.",
+    "Tell them you're proud of them, and why.",
+    "Say good things about them to friends where they can hear.",
+    "When you disagree, keep your words gentle."
+   ]
+  },
+  {
+   "id": "time",
+   "name": "Time together",
+   "icon": "⏰",
+   "about": "You feel most loved when your spouse gives you their full attention. A phone-free talk or a walk together fills you up.",
+   "ideas": [
+    "Spend 20 phone-free minutes talking each day.",
+    "Plan a weekly date. Try Date ideas in Just Us.",
+    "Take a walk together after dinner.",
+    "Join them in a hobby they love.",
+    "Look them in the eye and listen without trying to fix it.",
+    "Cook a meal together.",
+    "Have coffee together before the kids wake up.",
+    "Plan a whole day around what they enjoy.",
+    "Ask a deep question from the Deep Question Deck.",
+    "Put your phone in another room for the evening."
+   ]
+  },
+  {
+   "id": "gifts",
+   "name": "Thoughtful gifts",
+   "icon": "🎁",
+   "about": "You feel most loved by a gift that shows you were thought of. It's not the price; it's knowing someone remembered you.",
+   "ideas": [
+    "Pick up their favorite snack on the way home.",
+    "Keep a list of things they mention wanting.",
+    "Bring back something small from an errand or trip.",
+    "Give a single flower, or one they'd pick.",
+    "Make a coupon book of things you'll do for them.",
+    "Frame a favorite photo of the two of you.",
+    "Mark birthdays and anniversaries with something personal.",
+    "Make something by hand for them.",
+    "Surprise them with their favorite drink.",
+    "Wrap even small gifts. Showing you took care matters."
+   ]
+  },
+  {
+   "id": "help",
+   "name": "Helping hands",
+   "icon": "🛠️",
+   "about": "You feel most loved when your spouse lightens your load. A chore done without being asked says \"I love you\" loudly.",
+   "ideas": [
+    "Do a chore they dislike without being asked.",
+    "Take over bedtime with the kids for a night.",
+    "Fill up their car with gas.",
+    "Make them breakfast or pack their lunch.",
+    "Ask, \"What's one thing I can take off your plate this week?\"",
+    "Fix the thing they've mentioned more than once.",
+    "Run an errand for them.",
+    "Clean up the kitchen after dinner.",
+    "Plan the week's meals and do the shopping.",
+    "Handle a task they've been dreading."
+   ]
+  },
+  {
+   "id": "touch",
+   "name": "Affection",
+   "icon": "🤗",
+   "about": "You feel most loved through warm, caring closeness: hugs, holding hands and sitting close.",
+   "ideas": [
+    "Give a long hug when you see each other after work.",
+    "Hold hands on walks or in the car.",
+    "Sit close on the couch.",
+    "Kiss hello and goodbye.",
+    "Give a shoulder or back rub after a long day.",
+    "Touch their shoulder as you pass by.",
+    "Hug them when they're stressed, before you say anything.",
+    "Cuddle during a movie.",
+    "Hold hands when you pray or say grace together.",
+    "Slow dance in the kitchen."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "a": [
+    "My spouse tells me they're proud of me.",
+    "words"
+   ],
+   "b": [
+    "My spouse sets aside an evening just for us.",
+    "time"
+   ]
+  },
+  {
+   "a": [
+    "My spouse leaves me a note saying why they love me.",
+    "words"
+   ],
+   "b": [
+    "My spouse takes a long walk with me and really listens.",
+    "time"
+   ]
+  },
+  {
+   "a": [
+    "My spouse thanks me out loud for something I did.",
+    "words"
+   ],
+   "b": [
+    "My spouse puts their phone away and just talks with me.",
+    "time"
+   ]
+  },
+  {
+   "a": [
+    "My spouse says something kind about me in front of others.",
+    "words"
+   ],
+   "b": [
+    "My spouse brings home my favorite treat for no reason.",
+    "gifts"
+   ]
+  },
+  {
+   "a": [
+    "My spouse sends me a sweet text in the middle of my day.",
+    "words"
+   ],
+   "b": [
+    "My spouse surprises me with a small gift that shows they were thinking of me.",
+    "gifts"
+   ]
+  },
+  {
+   "a": [
+    "My spouse writes me a heartfelt card.",
+    "words"
+   ],
+   "b": [
+    "My spouse gives me a present they picked out with care.",
+    "gifts"
+   ]
+  },
+  {
+   "a": [
+    "My spouse tells me I'm doing a great job.",
+    "words"
+   ],
+   "b": [
+    "My spouse does one of my chores without being asked.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse encourages me before a hard day.",
+    "words"
+   ],
+   "b": [
+    "My spouse runs an errand for me so I can rest.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse says \"I love you\" and tells me why.",
+    "words"
+   ],
+   "b": [
+    "My spouse makes dinner so I can take a break.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse tells me how much I mean to them.",
+    "words"
+   ],
+   "b": [
+    "My spouse gives me a long hug when I get home.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse praises something I worked hard on.",
+    "words"
+   ],
+   "b": [
+    "My spouse holds my hand while we walk.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse says kind words when I'm down.",
+    "words"
+   ],
+   "b": [
+    "My spouse puts an arm around me when I'm down.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "We spend a whole Saturday doing something together.",
+    "time"
+   ],
+   "b": [
+    "My spouse brings me back a little souvenir from a trip.",
+    "gifts"
+   ]
+  },
+  {
+   "a": [
+    "My spouse plans a date just for the two of us.",
+    "time"
+   ],
+   "b": [
+    "My spouse gives me a gift on an ordinary day.",
+    "gifts"
+   ]
+  },
+  {
+   "a": [
+    "We sit and talk over coffee with no distractions.",
+    "time"
+   ],
+   "b": [
+    "My spouse remembers something I wanted and gets it for me.",
+    "gifts"
+   ]
+  },
+  {
+   "a": [
+    "My spouse joins me for something I enjoy.",
+    "time"
+   ],
+   "b": [
+    "My spouse fixes something that's been bothering me.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "We take a drive together just to talk.",
+    "time"
+   ],
+   "b": [
+    "My spouse watches the kids so I can have time to myself.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse gives me their full attention when I talk.",
+    "time"
+   ],
+   "b": [
+    "My spouse helps me finish a big project.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "We cook a meal together.",
+    "time"
+   ],
+   "b": [
+    "My spouse rubs my shoulders after a long day.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse stays up late talking with me.",
+    "time"
+   ],
+   "b": [
+    "My spouse cuddles with me on the couch.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "We go for a walk together after dinner.",
+    "time"
+   ],
+   "b": [
+    "My spouse kisses me goodbye every morning.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse buys me flowers or something I love.",
+    "gifts"
+   ],
+   "b": [
+    "My spouse fills up my car with gas.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse gives me a meaningful birthday present.",
+    "gifts"
+   ],
+   "b": [
+    "My spouse takes over my to-do list for a day.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse surprises me with my favorite drink.",
+    "gifts"
+   ],
+   "b": [
+    "My spouse cleans up the kitchen after dinner.",
+    "help"
+   ]
+  },
+  {
+   "a": [
+    "My spouse brings me a little something from the store.",
+    "gifts"
+   ],
+   "b": [
+    "My spouse greets me with a hug and a kiss.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse gives me a keepsake I'll treasure.",
+    "gifts"
+   ],
+   "b": [
+    "My spouse sits close to me during a movie.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse marks our anniversary with a thoughtful gift.",
+    "gifts"
+   ],
+   "b": [
+    "My spouse reaches for my hand when we're out.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse makes my lunch for the day.",
+    "help"
+   ],
+   "b": [
+    "My spouse gives me a back rub.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse takes care of everything when I'm sick.",
+    "help"
+   ],
+   "b": [
+    "My spouse holds me when I'm stressed.",
+    "touch"
+   ]
+  },
+  {
+   "a": [
+    "My spouse helps with a task I've been dreading.",
+    "help"
+   ],
+   "b": [
+    "My spouse gives me a hug for no reason.",
+    "touch"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 // Written by tools/prepare.ps1. Don't edit by hand.
-self.OFFLINE_VERSION = '45231097f0aa';
+self.OFFLINE_VERSION = '747c39a8780f';
 self.OFFLINE_FILES = [
   './',
   'app.webmanifest',
@@ -29,6 +29,7 @@ self.OFFLINE_FILES = [
   'data/fancy-cars.json',
   'data/games.json',
   'data/jokes.json',
+  'data/love.json',
   'data/modes.json',
   'data/plates.json',
   'data/simon-says.json',
@@ -56,6 +57,7 @@ self.OFFLINE_FILES = [
   'js/install.js',
   'js/jokes.js',
   'js/list.js',
+  'js/love.js',
   'js/memories.js',
   'js/offline.js',
   'js/photo.js',
